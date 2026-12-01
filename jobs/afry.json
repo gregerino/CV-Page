@@ -289,6 +289,19 @@
       { "en": "Created internal workshops and learning sessions, including gamification methodology training", "sv": "Skapade interna workshops och lärandetillfällen, inklusive utbildning i gamification-metodik" }
     ],
 
+    "#experience .job:nth-of-type(5) .job-bullets li": [
+      { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+      { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+      { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+      { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+      { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+      { "en": "Drove the programmes towards set targets", "sv": "Drev utbildningarna mot uppsatta resultatmål" },
+      { "en": "Coached and guided students in their career journey into the IT industry", "sv": "Coachade och vägledde studenter i deras karriärresa in i IT-branschen" },
+      { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" },
+      { "en": "Secured internship placements and supported students in transitioning to working life", "sv": "Säkrade praktikplatser och stöttade studenter i övergången till arbetslivet" },
+      { "en": "Improved internal communication flows and developed LMS structure", "sv": "Förbättrade interna kommunikationsflöden och utvecklade LMS-struktur" }
+    ],
+
     "#education .sec-title": { "en": "Education and skills", "sv": "Utbildning och kompetens" },
     "#education .edu-card .edu-desc": [
       {
@@ -424,6 +437,18 @@
         { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
         { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" },
         { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" }
+      ],
+      ".job:nth-of-type(5) .job-bullets li": [
+        { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+        { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+        { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+        { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+        { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+        { "en": "Drove the programmes towards set targets", "sv": "Drev utbildningarna mot uppsatta resultatmål" },
+        { "en": "Coached and guided students in their career journey into the IT industry", "sv": "Coachade och vägledde studenter i deras karriärresa in i IT-branschen" },
+        { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" },
+        { "en": "Secured internship placements and supported students in transitioning to working life", "sv": "Säkrade praktikplatser och stöttade studenter i övergången till arbetslivet" },
+        { "en": "Improved internal communication flows and developed LMS structure", "sv": "Förbättrade interna kommunikationsflöden och utvecklade LMS-struktur" }
       ]
     }
   }
