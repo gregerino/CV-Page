@@ -77,7 +77,7 @@ WORK EXPERIENCE:
    - Drove the programmes towards set targets (resultatmål)
    - Coached and guided students in their career journey into the IT industry
    - Worked with competence supply by matching education to market needs
-   - Participated in recruiting teachers and ensured relevant competence
+   - Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence
    - Built and maintained partnerships with companies and external stakeholders
    - Secured internship placements and supported students in their transition to working life
    - Improved internal communication flows and developed LMS structure
