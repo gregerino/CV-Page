@@ -11,8 +11,8 @@
     "sv": "Konsultrekrytering inom IT och tech"
   },
   "lead": {
-    "en": "I have worked with recruitment for about five years, at consulting and recruitment companies in Gothenburg and mainly for roles in IT and tech. In that work I have searched for candidates and built candidate shortlists based on the clients' competence needs. At an IT consultancy I was a consultant manager and part of the management team, responsible for the company's talent acquisition and the introduction of an ATS. In parallel I develop my own AI tools for recruitment, designed as support for the recruiter, with every decision made by people.",
-    "sv": "Jag har arbetat med rekrytering i ca 5 år, i konsult- och rekryteringsbolag i Göteborg och främst till roller inom IT och tech. I det arbetet har jag sökt upp kandidater och byggt kandidatunderlag utifrån kundernas kompetensbehov. I ett IT-konsultbolag var jag konsultansvarig och ingick i ledningsgruppen, med ansvar för bolagets talent acquisition och införandet av ett ATS. Parallellt utvecklar jag egna AI-verktyg för rekrytering, utformade som ett stöd för rekryteraren där besluten alltid fattas av människor."
+    "en": "I have worked with recruitment for about five years, at consulting and recruitment companies in Gothenburg and mainly for roles in IT and tech. In that work I have searched for candidates and built candidate shortlists based on the clients' competence needs. At an IT consultancy I was a consultant manager and part of the management team, responsible for the company's talent acquisition and the introduction of Teamtailor. In parallel I develop my own AI tools for recruitment, designed as support for the recruiter, with every decision made by people.",
+    "sv": "Jag har arbetat med rekrytering i ca 5 år, i konsult- och rekryteringsbolag i Göteborg och främst till roller inom IT och tech. I det arbetet har jag sökt upp kandidater och byggt kandidatunderlag utifrån kundernas kompetensbehov. I ett IT-konsultbolag var jag konsultansvarig och ingick i ledningsgruppen, med ansvar för bolagets talent acquisition och införandet av Teamtailor. Parallellt utvecklar jag egna AI-verktyg för rekrytering, utformade som ett stöd för rekryteraren där besluten alltid fattas av människor."
   },
   "cta": {
     "en": "See how my experience matches the role",
@@ -230,8 +230,8 @@
     ],
 
     "#built .sec-lead": {
-      "en": "The first section shows what I built with colleagues at work, among them the workflows in an ATS. The second shows tools I have developed myself with AI, among them Recruitment OS and TailorOS.",
-      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat arbetsflödena i ett ATS. Den andra visar verktyg jag själv har utvecklat med AI, bland dem Recruitment OS och TailorOS."
+      "en": "The first section shows what I built with colleagues at work, among them the workflows in Teamtailor. The second shows tools I have developed myself with AI, among them Recruitment OS and TailorOS.",
+      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat arbetsflödena i Teamtailor. Den andra visar verktyg jag själv har utvecklat med AI, bland dem Recruitment OS och TailorOS."
     },
     "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-cat": {
       "en": "AI agents · Teamtailor",
@@ -248,6 +248,15 @@
     "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-text": {
       "en": "An agentic layer on top of Teamtailor that handles parts of the candidate communication. Agents in the background book interviews and remind the recruiter of feedback that needs to go out to candidates. In a visual cockpit the recruiter sees what the agents have done and what is waiting. The assessment builds on Recruitment OS, where the recruiter scores each competency with a written motivation.",
       "sv": "Ett agentiskt lager ovanpå Teamtailor som hanterar delar av kandidatkommunikationen. Agenter i bakgrunden bokar intervjuer och påminner rekryteraren om återkoppling som ska skickas till kandidaterna. I en visuell cockpit ser rekryteraren vad agenterna har gjort och vad som väntar. Bedömningen bygger på Recruitment OS, där rekryteraren sätter betyg per kompetens med en motivering."
+    },
+
+    "#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) .built-title": {
+      "en": "Introducing Teamtailor",
+      "sv": "Införandet av Teamtailor"
+    },
+    "#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) .built-text": {
+      "en": "I led the introduction of Teamtailor and developed the workflows, from how a role was opened to how candidates moved through the process and who did what along the way. It made the recruitment work easier to follow for everyone involved.",
+      "sv": "Jag ledde införandet av Teamtailor och utvecklade arbetsflödena, från hur en roll öppnades till hur kandidater rörde sig genom processen och vem som gjorde vad längs vägen. Det gjorde rekryteringsarbetet lättare att följa för alla inblandade."
     },
 
     "#experience .sec-lead": {
@@ -280,13 +289,13 @@
       { "en": "Designed structured onboarding processes to improve engagement and retention", "sv": "Utformade strukturerade onboardingprocesser för att öka engagemang och retention" }
     ],
     "#experience .job:nth-of-type(4) .job-desc": {
-      "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of an ATS, with HR-related responsibility for a consultant group of 15+ people.",
-      "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av ett ATS, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+      "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of Teamtailor, with HR-related responsibility for a consultant group of 15+ people.",
+      "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av Teamtailor, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
     },
     "#experience .job:nth-of-type(4) .job-bullets li": [
       { "en": "Led the company's talent acquisition strategy, including employer branding and process optimisation", "sv": "Ledde bolagets talent acquisition-strategi, inklusive employer branding och processoptimering" },
       { "en": "Managed recruitment processes end to end for IT consultants working as trainers, from screening and interviewing to onboarding of new employees", "sv": "Drev rekryteringsprocesser från början till slut för IT-konsulter i utbildaruppdrag, från screening och intervjuer till onboarding av nyanställda" },
-      { "en": "Led the introduction of an ATS and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av ett ATS och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
+      { "en": "Led the introduction of Teamtailor and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av Teamtailor och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
       { "en": "Held HR-related responsibility for a consultant group of 15+ people and planned the consultants' schedules around their assignments", "sv": "Hade HR-relaterat ansvar för en konsultgrupp på 15+ personer och planerade konsulternas scheman utifrån uppdragen" },
       { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
       { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" },
@@ -430,13 +439,13 @@
         { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" }
       ],
       ".job:nth-of-type(4) .job-desc": {
-        "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of an ATS, with HR-related responsibility for a consultant group of 15+ people.",
-        "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av ett ATS, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+        "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of Teamtailor, with HR-related responsibility for a consultant group of 15+ people.",
+        "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av Teamtailor, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
       },
       ".job:nth-of-type(4) .job-bullets li": [
         { "en": "Led the company's talent acquisition strategy, including employer branding and process optimisation", "sv": "Ledde bolagets talent acquisition-strategi, inklusive employer branding och processoptimering" },
         { "en": "Managed recruitment processes end to end for IT consultants working as trainers, from screening and interviewing to onboarding of new employees", "sv": "Drev rekryteringsprocesser från början till slut för IT-konsulter i utbildaruppdrag, från screening och intervjuer till onboarding av nyanställda" },
-        { "en": "Led the introduction of an ATS and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av ett ATS och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
+        { "en": "Led the introduction of Teamtailor and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av Teamtailor och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
         { "en": "Held HR-related responsibility for a consultant group of 15+ people and planned the consultants' schedules around their assignments", "sv": "Hade HR-relaterat ansvar för en konsultgrupp på 15+ personer och planerade konsulternas scheman utifrån uppdragen" },
         { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
         { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" }
