@@ -1,0 +1,460 @@
+{
+  "company": "Volvo Financial Services",
+  "roleName": "P&C Partner, Learning & Development",
+
+  "eyebrow": {
+    "en": "Application · P&C Partner, Learning & Development · Volvo Financial Services",
+    "sv": "Ansökan · P&C Partner, Learning & Development · Volvo Financial Services"
+  },
+  "role": {
+    "en": "Learning & Development, AI and digital tools",
+    "sv": "Learning & Development, AI och digitala verktyg"
+  },
+  "lead": {
+    "en": "I have worked with education and competence development for four years, as an education manager at a vocational college in IT and as a course developer in HR. In several roles I have planned training and built up onboarding for new employees. In parallel I build my own digital tools with AI, among them an onboarding platform and my own LMS. I want to help colleagues use AI and digital tools in a way that makes their everyday work simpler.",
+    "sv": "Jag har arbetat med utbildning och kompetensutveckling i fyra år, som utbildningsledare på en yrkeshögskola inom IT och som kursutvecklare inom HR. I flera roller har jag planerat utbildningar och byggt upp onboarding för nyanställda. Parallellt bygger jag egna digitala verktyg med AI, bland dem en onboardingplattform och ett eget LMS. Jag vill hjälpa kollegor att använda AI och digitala verktyg på ett sätt som gör vardagen enklare."
+  },
+  "cta": {
+    "en": "See how my experience matches the role",
+    "sv": "Se hur min erfarenhet matchar rollen"
+  },
+
+  "matchEyebrow": { "en": "How I match", "sv": "Hur jag matchar" },
+  "matchTitle": {
+    "en": "What the role asks for",
+    "sv": "Det rollen efterfrågar"
+  },
+  "matchLead": {
+    "en": "Below are the tasks and requirements in the ad, together with my experience in each area.",
+    "sv": "Nedan följer annonsens arbetsuppgifter och krav, tillsammans med min erfarenhet inom respektive område."
+  },
+
+  "points": [
+    {
+      "title": {
+        "en": "Practical AI through small, testable experiments",
+        "sv": "Praktisk AI genom små, testbara experiment"
+      },
+      "quote": {
+        "en": "Explore practical AI applications for P&C with an experimental mindset, turning ideas into solutions that can be tested and improved.",
+        "sv": "Utforska praktiska AI-tillämpningar för P&C med ett experimentellt förhållningssätt, och omsätta idéer till lösningar som kan testas och förbättras."
+      },
+      "body": {
+        "en": "I build my own tools with AI when a step in the work takes longer than it should. I start with a small version, test it and improve it based on how it works in practice. Recruitment OS started that way and now turns a requirements profile into structured interview questions and scorecards. The tool has been tested in a real recruitment process in an organisation.",
+        "sv": "Jag bygger egna verktyg med AI när ett moment i arbetet tar längre tid än det borde. Jag börjar med en liten version, testar den och förbättrar den utifrån hur den fungerar i praktiken. Recruitment OS började så och gör i dag om en kravprofil till strukturerade intervjufrågor och scorecards. Verktyget har testats i en verklig rekryteringsprocess i en organisation."
+      }
+    },
+    {
+      "title": {
+        "en": "A digital ambassador for colleagues",
+        "sv": "Digital ambassadör för kollegor"
+      },
+      "quote": {
+        "en": "Act as a digital ambassador, encouraging and supporting colleagues to use digital tools and AI more effectively.",
+        "sv": "Agera digital ambassadör som uppmuntrar och stöttar kollegor att använda digitala verktyg och AI mer effektivt."
+      },
+      "body": {
+        "en": "I use AI daily in my work, with Claude Code as my main tool and ChatGPT and Kling AI as complements. I have held workshops on how to teach with different tools. I have created documentation and help material, among other things when I built up onboarding. When I build something I like to teach it, so that more people in the team can use it.",
+        "sv": "Jag använder AI dagligen i mitt arbete, med Claude Code som huvudverktyg och ChatGPT och Kling AI som komplement. Jag har hållit workshops i hur man undervisar med olika verktyg. Jag har tagit fram dokumentation och hjälpmaterial, bland annat när jag byggde upp onboarding. När jag bygger något lär jag gärna ut det, så att fler i teamet kan använda det."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Learning platforms and administration",
+        "sv": "Lärplattformar och administration"
+      },
+      "quote": {
+        "en": "Manage VFS-specific learning programs on learning platforms, including Navigator access and administration.",
+        "sv": "Hantera VFS-specifika lärprogram på lärplattformar, inklusive behörigheter och administration i Navigator."
+      },
+      "body": {
+        "en": "At an IT consultancy I was involved from the start in shaping an internal learning platform, including which needs it should meet and how the content should be structured. The platform worked well enough that it was later sold as a product to other companies. At the vocational college I developed the structure of the learning platform. Right now I am building my own LMS, where courses and learning content are gathered in one place.",
+        "sv": "I ett IT-konsultbolag var jag med från start och utformade en intern lärplattform, bland annat vilka behov den skulle möta och hur innehållet skulle struktureras. Plattformen fungerade så väl att den senare såldes som produkt till andra bolag. På yrkeshögskolan utvecklade jag strukturen i lärplattformen. Just nu bygger jag ett eget LMS, där kurser och lärandeinnehåll samlas på ett ställe."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Competence development and a structure for skills",
+        "sv": "Kompetensutveckling och en struktur för kompetenser"
+      },
+      "quote": {
+        "en": "Help identify, structure and communicate VFS-specific and financial services competences in the House of Skills.",
+        "sv": "Bidra till att identifiera, strukturera och kommunicera VFS-specifika kompetenser och kompetenser inom finansiella tjänster i House of Skills."
+      },
+      "body": {
+        "en": "As an education manager at a vocational college I worked with competence supply and matched the content of the programmes against the competences the companies asked for. At a consultancy focused on education I carried out competence development activities for a consultant group of 15+ people. In Recruitment OS I have built a competency library with level indicators, where each competency is described so that different people can assess it in the same way.",
+        "sv": "Som utbildningsledare på en yrkeshögskola arbetade jag med kompetensförsörjning och matchade utbildningarnas innehåll mot de kompetenser företagen efterfrågade. I ett konsultbolag med fokus på utbildning genomförde jag kompetensutvecklingsinsatser för en konsultgrupp på 15+ personer. I Recruitment OS har jag byggt ett kompetensbibliotek med nivåindikatorer, där varje kompetens beskrivs så att olika personer kan bedöma den på samma sätt."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Learning content, guides and presentations",
+        "sv": "Lärandeinnehåll, guider och presentationer"
+      },
+      "quote": {
+        "en": "Prepare presentations, guides, templates, videos and learning content together with Volvo Group colleagues and stakeholders.",
+        "sv": "Ta fram presentationer, guider, mallar, videor och lärandeinnehåll tillsammans med kollegor och intressenter inom Volvo Group."
+      },
+      "body": {
+        "en": "As a course developer at a Nordic HR tech company I developed courses within HR and Learning & Development. I kept the material up to date and improved the pedagogical structure, in cooperation with subject matter experts to make the training relevant and of high quality. My certification as an education manager focuses on pedagogical planning and course design. For presentations and material I use Canva and Office 365.",
+        "sv": "Som kursutvecklare i ett nordiskt HR-techbolag utvecklade jag kurser inom HR och Learning & Development. Jag höll materialet uppdaterat och förbättrade den pedagogiska strukturen, i samarbete med ämnesexperter för att utbildningen skulle bli relevant och hålla hög kvalitet. Min certifiering som utbildningsledare har fokus på pedagogisk planering och kursupplägg. I arbetet med presentationer och material använder jag Canva och Office 365."
+      },
+      "roles": [
+        { "en": "Course Developer", "sv": "Kursutvecklare" },
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Coordinating and facilitating learning activities",
+        "sv": "Koordinera och facilitera lärandeaktiviteter"
+      },
+      "quote": {
+        "en": "Coordinate competence development initiatives across VFS, such as workshops, Teams sessions and learning activities, including practical arrangements and participant communication. Confidence to facilitate sessions and bring forward new ideas.",
+        "sv": "Koordinera kompetensutvecklingsinsatser inom VFS, som workshops, Teams-sessioner och lärandeaktiviteter, inklusive praktiska arrangemang och kommunikation med deltagare. Trygghet i att facilitera sessioner och komma med nya idéer."
+      },
+      "body": {
+        "en": "I have scheduled training at the vocational college and at a consultancy focused on education, where I delivered training internally and externally. At the vocational college I ran the programmes' steering group work, and at an HR tech company I planned and ran conferences with a focus on participant value. I have developed my own method, Role for Growth, in which a team plays through a real challenge in a roleplay and then follows up over six weeks.",
+        "sv": "Jag har schemalagt utbildningar på yrkeshögskolan och i ett konsultbolag med fokus på utbildning, där jag höll utbildningar internt och externt. På yrkeshögskolan drev jag utbildningarnas ledningsgruppsarbete, och i ett HR-techbolag planerade och genomförde jag konferenser med fokus på deltagarvärde. Jag har tagit fram en egen metod, Role for Growth, där ett team spelar igenom en verklig utmaning i ett rollspel och sedan följer upp under sex veckor."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Course Developer", "sv": "Kursutvecklare" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Onboarding and P&C initiatives",
+        "sv": "Onboarding och P&C-initiativ"
+      },
+      "quote": {
+        "en": "Coordinate and support major P&C initiatives such as onboarding, competence development, health, safety and wellbeing, and engagement.",
+        "sv": "Koordinera och stötta större P&C-initiativ som onboarding, kompetensutveckling, hälsa, säkerhet och välmående samt engagemang."
+      },
+      "body": {
+        "en": "I have developed the onboarding process in several roles and built up onboarding in two companies where none existed before. In parallel I have built an onboarding platform with AI, where new hires find everything about the company in one place and follow a plan for their first two weeks. At an IT consultancy I developed the framework for the systematic work environment management and helped build a career programme for junior talent.",
+        "sv": "Jag har utvecklat onboardingprocessen i flera roller och byggt upp onboarding i två bolag där det inte fanns någon sedan tidigare. Parallellt har jag byggt en onboardingplattform med AI, där nyanställda hittar allt om bolaget på ett ställe och följer en plan för de två första veckorna. I ett IT-konsultbolag tog jag fram ramverket för det systematiska arbetsmiljöarbetet och var med och byggde ett karriärprogram för juniora talanger."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Communication, intranet and P&C sites",
+        "sv": "Kommunikation, intranät och P&C-sidor"
+      },
+      "quote": {
+        "en": "Communicate P&C initiatives through intranet, SharePoint and learning platforms, and keep P&C sites up to date, accessible and easy to navigate.",
+        "sv": "Kommunicera P&C-initiativ via intranät, SharePoint och lärplattformar, och hålla P&C-sidorna aktuella, tillgängliga och lätta att navigera."
+      },
+      "body": {
+        "en": "I have built an intranet where internal information is gathered in one place and is easy to find. At the vocational college I improved the internal communication flows. I have represented companies at trade fairs and customer events, among other things as master of ceremonies.",
+        "sv": "Jag har byggt ett intranät där intern information samlas på ett ställe och är lätt att hitta. På yrkeshögskolan förbättrade jag de interna kommunikationsflödena. Jag har representerat bolag på mässor och kundevent, bland annat som konferencier."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    }
+  ],
+
+  "built": [
+    {
+      "group": "ai",
+      "icon": [
+        "M4 19.5A2.5 2.5 0 0 1 6.5 17H20",
+        "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z",
+        "M9 7h7M9 11h5"
+      ],
+      "title": {
+        "en": "My own LMS, under construction",
+        "sv": "Ett eget LMS, under uppbyggnad"
+      },
+      "text": {
+        "en": "A learning management system I am building myself, where courses and learning content are gathered in one place.",
+        "sv": "Ett lärandesystem som jag bygger själv, där kurser och lärandeinnehåll samlas på ett ställe."
+      }
+    },
+    {
+      "group": "ai",
+      "icon": [
+        "M3 4h18v16H3z",
+        "M3 9h18",
+        "M8 9v11"
+      ],
+      "title": {
+        "en": "An intranet for internal information",
+        "sv": "Ett intranät för intern information"
+      },
+      "text": {
+        "en": "An intranet I have built, where internal information is gathered in one place and is easy to find.",
+        "sv": "Ett intranät som jag har byggt, där intern information samlas på ett ställe och är lätt att hitta."
+      }
+    }
+  ],
+
+  "text": {
+    ".nav-links li:nth-child(2) a": { "en": "How I match", "sv": "Hur jag matchar" },
+    ".nav-mobile a:nth-child(2)": { "en": "How I match", "sv": "Hur jag matchar" },
+
+    "#top .meta-row > span:last-child": {
+      "en": "L&D and education since 2019",
+      "sv": "L&D och utbildning sedan 2019"
+    },
+    "#top .stat-num": ["4", "100", "AI"],
+    "#top .stat-label": [
+      { "en": "Years with education and competence development", "sv": "År med utbildning och kompetensutveckling" },
+      { "en": "Students I coached and guided into working life", "sv": "Studerande jag coachade och vägledde inför arbetslivet" },
+      { "en": "My own digital tools built with AI, among them an LMS and an onboarding platform", "sv": "Egna digitala verktyg byggda med AI, bland dem ett LMS och en onboardingplattform" }
+    ],
+
+    ".ask-title": {
+      "en": "Ask about my L&D experience",
+      "sv": "Fråga om min erfarenhet av L&D"
+    },
+    "#ask-chips .ask-chip": [
+      { "en": "How has he worked with competence development?", "sv": "Hur har han arbetat med kompetensutveckling?" },
+      { "en": "Which tools has he built with AI?", "sv": "Vilka verktyg har han byggt med AI?" },
+      { "en": "How has he worked with onboarding?", "sv": "Hur har han arbetat med onboarding?" }
+    ],
+
+    "#about .sec-title": { "en": "Learning and digital tools", "sv": "Lärande och digitala verktyg" },
+    "#about .about-quote": {
+      "en": "I want to make it easier for people to learn and develop at work.",
+      "sv": "Jag vill göra det enklare för människor att lära sig och utvecklas i jobbet."
+    },
+    "#about .about-body": [
+      {
+        "en": "Since 2019 I have worked with education and competence development in several roles, first as an education manager at a vocational college in IT and later as a course developer at a Nordic HR tech company. In between I worked at a consultancy focused on education, where recruitment was a large part of the role.",
+        "sv": "Sedan 2019 har jag arbetat med utbildning och kompetensutveckling i flera roller, först som utbildningsledare på en yrkeshögskola inom IT och senare som kursutvecklare i ett nordiskt HR-techbolag. Däremellan arbetade jag i ett konsultbolag med fokus på utbildning, där rekrytering var en stor del av rollen."
+      },
+      {
+        "en": "In recent years I have mainly worked with recruitment at consulting and recruitment companies. It has given me a good picture of what new employees need to get started in their work, and I have developed onboarding in several of those roles.",
+        "sv": "De senaste åren har jag främst arbetat med rekrytering i konsult- och rekryteringsbolag. Det har gett mig en god bild av vad nya medarbetare behöver för att komma in i arbetet, och jag har utvecklat onboarding i flera av rollerna."
+      },
+      {
+        "en": "I follow developments in AI closely and build my own tools when something in the work takes longer than it should. I like to test an idea on a small scale and improve it based on how it works for the people who use it. I work best in teams where we develop our ways of working together.",
+        "sv": "Jag följer utvecklingen inom AI noga och bygger egna verktyg när något i arbetet tar längre tid än det borde. Jag testar gärna en idé i liten skala och förbättrar den utifrån hur den fungerar för dem som använder den. Jag arbetar bäst i team där vi utvecklar arbetssätten tillsammans."
+      }
+    ],
+    "#about .brings-list li": [
+      { "en": "Competence development and learning", "sv": "Kompetensutveckling och lärande" },
+      { "en": "Learning content that is clear and easy to take in", "sv": "Lärandeinnehåll som är tydligt och lätt att ta till sig" },
+      { "en": "Onboarding for new employees", "sv": "Onboarding för nyanställda" },
+      { "en": "AI and digital tools in everyday work", "sv": "AI och digitala verktyg i vardagen" },
+      { "en": "Facilitating workshops and learning sessions", "sv": "Att facilitera workshops och lärandetillfällen" }
+    ],
+
+    "#built .sec-lead": {
+      "en": "The first section shows what I built with colleagues at work, among them an internal learning platform and onboarding. The second shows tools I have built on my own, mainly with AI, among them an onboarding platform and my own LMS.",
+      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat en intern lärplattform och onboarding. Den andra visar verktyg jag har byggt på egen hand, främst med AI, bland dem en onboardingplattform och ett eget LMS."
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(6) .built-cat": {
+      "en": "AI platform · Onboarding",
+      "sv": "AI-plattform · Onboarding"
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(1) .built-cat": {
+      "en": "AI tool · Tested in a real process",
+      "sv": "AI-verktyg · Testat i en verklig process"
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(1) .built-sum": {
+      "en": "Started as a small experiment and has been tested in a real recruitment process. It turns a requirements profile into a structured interview package.",
+      "sv": "Började som ett litet experiment och har testats i en verklig rekryteringsprocess. Verktyget gör om en kravprofil till ett strukturerat intervjupaket."
+    },
+
+    "#experience .sec-lead": {
+      "en": "All my positions have been in Gothenburg. Education and competence development were a main task in three of the roles, and I have developed onboarding in several of them.",
+      "sv": "Samtliga tjänster har varit i Göteborg. Utbildning och kompetensutveckling var en huvuduppgift i tre av rollerna, och jag har utvecklat onboarding i flera av dem."
+    },
+    "#experience .job:nth-of-type(2) .job-bullets li": [
+      { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+      { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" },
+      { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+      { "en": "Ensured content was up to date and aligned with current HR trends and needs", "sv": "Säkerställde att innehållet var aktuellt och i linje med nuvarande HR-trender och behov" },
+      { "en": "Planned and ran conferences focused on participant value", "sv": "Planerade och genomförde konferenser med fokus på deltagarvärde" },
+      { "en": "Integrated market insights and research into training content", "sv": "Integrerade marknadsinsikter och forskning i utbildningsinnehållet" }
+    ],
+    "#experience .job:nth-of-type(4) .job-desc": {
+      "en": "Part of the management team at a consultancy focused on education, working with training deliveries and talent acquisition, with HR-related responsibility for a consultant group of 15+ people.",
+      "sv": "Del av ledningsgruppen i ett konsultbolag med fokus på utbildning, med arbete inom utbildningsleveranser och talent acquisition samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+    },
+    "#experience .job:nth-of-type(4) .job-bullets li": [
+      { "en": "Delivered training internally and externally, based on the needs", "sv": "Höll utbildningar internt och externt, utifrån behov" },
+      { "en": "Scheduled training and planned the consultants' schedules around their assignments", "sv": "Schemalade utbildningar och planerade konsulternas scheman utifrån uppdragen" },
+      { "en": "Created internal workshops and learning sessions, including gamification methodology training", "sv": "Skapade interna workshops och lärandetillfällen, inklusive utbildning i gamification-metodik" },
+      { "en": "Helped shape an internal Learning Management System (LMS) from the start, which was later sold as a product to other companies", "sv": "Var med från start och utformade ett internt Learning Management System (LMS), som senare såldes som produkt till andra bolag" },
+      { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+      { "en": "Carried out competence development activities and held HR-related responsibility for a consultant group of 15+ people", "sv": "Genomförde kompetensutvecklingsinsatser och hade HR-relaterat ansvar för en konsultgrupp på 15+ personer" },
+      { "en": "Created documentation and help material", "sv": "Tog fram dokumentation och hjälpmaterial" },
+      { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" },
+      { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" },
+      { "en": "Led the company's talent acquisition, including employer branding and the introduction of Teamtailor", "sv": "Ledde bolagets talent acquisition, inklusive employer branding och införandet av Teamtailor" }
+    ],
+    "#experience .job:nth-of-type(5) .job-bullets li": [
+      { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+      { "en": "Scheduled the training in the programmes I was responsible for", "sv": "Schemalade utbildningarna inom de program jag ansvarade för" },
+      { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+      { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+      { "en": "Developed the structure of the learning platform and improved internal communication flows", "sv": "Utvecklade strukturen i lärplattformen och förbättrade interna kommunikationsflöden" },
+      { "en": "Coached and guided 100 students in their transition into the IT industry", "sv": "Coachade och vägledde 100 studerande i övergången in i IT-branschen" },
+      { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+      { "en": "Drove the programmes towards set targets", "sv": "Drev utbildningarna mot uppsatta resultatmål" },
+      { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+      { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" },
+      { "en": "Secured internship placements and supported students in transitioning to working life", "sv": "Säkrade praktikplatser och stöttade studenter i övergången till arbetslivet" }
+    ],
+
+    "#education .sec-title": { "en": "Education and pedagogy", "sv": "Utbildning och pedagogik" },
+    "#education .edu-card .edu-desc": [
+      {
+        "en": "A bachelor's degree in behavioural science, 180 credits, with a focus on IT environments.",
+        "sv": "Kandidatexamen i beteendevetenskap, 180 hp, med inriktning mot IT-miljöer."
+      },
+      {
+        "en": "Certification in education management for vocational higher education, focused on pedagogical planning and course design.",
+        "sv": "Certifiering i utbildningsledning för yrkeshögskolan, med fokus på pedagogisk planering och kursupplägg."
+      }
+    ],
+    "#education .callout-label": { "en": "Behavioural science", "sv": "Beteendevetenskap" },
+    "#education .callout-title": { "en": "A grounding for learning", "sv": "En grund för lärande" },
+    "#education .callout-text": {
+      "en": "The degree covered how people and groups function in organisations, with a focus on IT environments. I have drawn on that knowledge when I planned training and onboarding, and when I developed learning content.",
+      "sv": "Utbildningen handlade om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer. Den kunskapen har jag använt när jag planerat utbildningar och onboarding, och när jag tagit fram lärandeinnehåll."
+    },
+    "#education .tool-group:nth-of-type(1) .pill": [
+      "Learning & Development",
+      { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
+      "Learning Management Systems (LMS)",
+      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
+      { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+      { "en": "Communication", "sv": "Kommunikation" },
+      "People & Culture",
+      "Gamification",
+      { "en": "Project Management", "sv": "Projektledning" },
+      { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+      "HR",
+      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+      "Employer Branding",
+      { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" }
+    ],
+    "#education .tool-group:nth-of-type(2) .pill": [
+      "Claude Code",
+      "Office 365",
+      "ChatGPT",
+      "Kling AI",
+      "Canva",
+      "Teamtailor",
+      "Monday.com",
+      "Slack",
+      "Winningtemp",
+      "Workbuster"
+    ],
+    "#education .tool-group:nth-of-type(3) .pill": [
+      { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
+      { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+      { "en": "Tests ideas on a small scale", "sv": "Testar idéer i liten skala" },
+      { "en": "Builds from zero", "sv": "Bygger från noll" },
+      { "en": "Comfortable leading groups and workshops", "sv": "Trygg att leda grupper och workshops" },
+      { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" }
+    ],
+
+    "#personal .sec-title": { "en": "The person behind the application", "sv": "Personen bakom ansökan" },
+    "#personal .sec-lead": { "en": "A little about who I am outside work.", "sv": "Lite om vem jag är utanför jobbet." },
+
+    "#contact .contact-facts span": [
+      { "en": "Location: Gothenburg", "sv": "Ort: Göteborg" },
+      { "en": "Languages: Swedish & English", "sv": "Språk: svenska & engelska" },
+      { "en": "Education: BSc. Behavioural Science", "sv": "Utbildning: kand. beteendevetenskap" }
+    ]
+  },
+
+  "cv": {
+    "linkPage": true,
+    "text": {
+      ".cv-card:has(.tool-label[data-sv=\"Expertisområden\"]) .pill": [
+        "Learning & Development",
+        { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
+        "Learning Management Systems (LMS)",
+        { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
+        { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+        { "en": "Communication", "sv": "Kommunikation" },
+        "People & Culture",
+        "Gamification",
+        { "en": "Project Management", "sv": "Projektledning" },
+        { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+        "HR",
+        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"System & verktyg\"]) .pill": [
+        "Claude Code",
+        "Office 365",
+        "ChatGPT",
+        "Kling AI",
+        "Canva",
+        "Teamtailor",
+        "Monday.com",
+        "Slack",
+        "Winningtemp"
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
+        { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
+        { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+        { "en": "Tests ideas on a small scale", "sv": "Testar idéer i liten skala" },
+        { "en": "Builds from zero", "sv": "Bygger från noll" },
+        { "en": "Comfortable leading groups and workshops", "sv": "Trygg att leda grupper och workshops" },
+        { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" }
+      ],
+      ".job:nth-of-type(1) .job-bullets li": [
+        { "en": "Managed full-cycle recruitment processes, from needs analysis to final selection, across multiple roles, varying from developers to engineers", "sv": "Drev fullständiga rekryteringsprocesser, från behovsanalys till slutligt urval, över flera olika roller, från utvecklare till ingenjörer" },
+        { "en": "Coordinated and structured interview processes, including scheduling, preparation and communication with stakeholders", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+        { "en": "Acted as main point of contact for candidates, ensuring a professional, responsive, and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell, responsiv och engagerande kandidatupplevelse" },
+        { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+      ],
+      ".job:nth-of-type(2) .job-bullets li": [
+        { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+        { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" },
+        { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+        { "en": "Ensured content was up to date and aligned with current HR trends and needs", "sv": "Säkerställde att innehållet var aktuellt och i linje med nuvarande HR-trender och behov" },
+        { "en": "Planned and ran conferences focused on participant value", "sv": "Planerade och genomförde konferenser med fokus på deltagarvärde" }
+      ],
+      ".job:nth-of-type(4) .job-desc": {
+        "en": "Part of the management team at a consultancy focused on education, working with training deliveries and talent acquisition, with HR-related responsibility for a consultant group of 15+ people.",
+        "sv": "Del av ledningsgruppen i ett konsultbolag med fokus på utbildning, med arbete inom utbildningsleveranser och talent acquisition samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+      },
+      ".job:nth-of-type(4) .job-bullets li": [
+        { "en": "Delivered training internally and externally, based on the needs", "sv": "Höll utbildningar internt och externt, utifrån behov" },
+        { "en": "Scheduled training and planned the consultants' schedules around their assignments", "sv": "Schemalade utbildningar och planerade konsulternas scheman utifrån uppdragen" },
+        { "en": "Created internal workshops and learning sessions, including gamification methodology training", "sv": "Skapade interna workshops och lärandetillfällen, inklusive utbildning i gamification-metodik" },
+        { "en": "Helped shape an internal Learning Management System (LMS) from the start, which was later sold as a product to other companies", "sv": "Var med från start och utformade ett internt Learning Management System (LMS), som senare såldes som produkt till andra bolag" },
+        { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+        { "en": "Carried out competence development activities and held HR-related responsibility for a consultant group of 15+ people", "sv": "Genomförde kompetensutvecklingsinsatser och hade HR-relaterat ansvar för en konsultgrupp på 15+ personer" },
+        { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" },
+        { "en": "Led the company's talent acquisition, including employer branding and the introduction of Teamtailor", "sv": "Ledde bolagets talent acquisition, inklusive employer branding och införandet av Teamtailor" }
+      ],
+      ".job:nth-of-type(5) .job-bullets li": [
+        { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+        { "en": "Scheduled the training in the programmes I was responsible for", "sv": "Schemalade utbildningarna inom de program jag ansvarade för" },
+        { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+        { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+        { "en": "Developed the structure of the learning platform and improved internal communication flows", "sv": "Utvecklade strukturen i lärplattformen och förbättrade interna kommunikationsflöden" },
+        { "en": "Coached and guided 100 students in their transition into the IT industry", "sv": "Coachade och vägledde 100 studerande i övergången in i IT-branschen" },
+        { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+        { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" }
+      ]
+    }
+  }
+}

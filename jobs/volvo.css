@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* Volvo Financial Services — P&C Partner, Learning & Development
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /volvo and by cv.html?job=volvo, from the head script.
+
+   After volvogroup.com: a white page with light grey bands, near-black
+   headings and text, and Volvo navy on links and filled buttons.
+     #ffffff  the page, #F5F5F5 / #EBEBEB the grey bands
+     #141414  headings and text
+     #182871  navy, on buttons, bars and marks
+     #E6EAF5  a soft navy tint for the band behind How I match
+
+   Their own typeface (Volvo Novum) is not public; Noto Sans stands in.
+   Corners are kept small and buttons are square-ish, as on their site.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:            #ffffff;
+  --bg2:           #F5F5F5;
+  --bg3:           #f5f5f5;
+  --white:         #ffffff;
+
+  --border:        #D0D5DD;
+  --border-light:  #ededed;
+  --border-strong: #b1b1b1;
+
+  --ink:           #141414;
+  --ink-mid:       #1D2939;
+  --ink-light:     #475467;
+  --ink-dim:       #667085;
+
+  --amber:         #141414;
+  --amber-light:   #333333;
+
+  --accent-rgb:    24,40,113;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        255,255,255;
+
+  --shadow:        none;
+  --shadow-sm:     none;
+  --shadow-lg:     0 16px 40px rgba(0,0,0,0.12);
+
+  --radius:        8px;
+  --radius-lg:     16px;
+  --radius-pill:   999px;
+
+  --photo-veil: linear-gradient(90deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.9) 52%, rgba(241,243,249,0.8) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23182871' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Noto Sans', Verdana, Helvetica, Arial, sans-serif;
+  --sans:  'Noto Sans', Verdana, Helvetica, Arial, sans-serif;
+  --mono:  'Noto Sans', Verdana, Helvetica, Arial, sans-serif;
+}
+
+body { background: #ffffff; color: var(--ink-mid); font-family: var(--sans); }
+::selection { background: #E6EAF5; color: #141414; }
+strong, b { font-weight: 700; }
+
+/* Type: Source Sans 600, upright. */
+.hero-name,
+.cv-name,
+.sec-title,
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.job-title,
+.edu-degree,
+.built-title,
+.roles-title {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: -0.01em;
+  color: #141414;
+}
+.hero-role,
+.about-quote,
+.job-about,
+.point-quote { font-style: normal; }
+
+/* Section headings with a short navy bar under them. */
+.sec-title { font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.1; }
+.sec-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin-top: 0.9rem;
+  background: #182871;
+  border-radius: 4px;
+}
+
+.eyebrow,
+.brings-label,
+.callout-label,
+.tool-label,
+.built-sub,
+.point-roles-label {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4a4a4a;
+}
+
+/* Nav: white bar with a hairline, Contact as the black button. */
+.nav {
+  background: rgba(255,255,255,0.92);
+  border-bottom: 1px solid #ededed;
+  box-shadow: none;
+}
+.nav-links a { font-family: var(--sans); color: #141414; font-weight: 500; border-radius: 8px; }
+.nav-links a:hover { color: #141414; background: #f5f5f5; }
+.nav-links a.active { color: #141414; background: #E6EAF5; box-shadow: none; }
+.nav-contact-link a { color: #ffffff; background: #182871; border-radius: 4px; font-weight: 600; }
+.nav-contact-link a:hover { color: #ffffff; background: #141414; }
+.brand { font-family: var(--sans); font-weight: 700; color: #141414; }
+.brand em { font-style: normal; color: #141414; }
+.brand-dot { background: #141414; }
+.lang-toggle { background: transparent; border: 1px solid #141414; border-radius: 4px; color: #141414; font-weight: 700; }
+.lang-toggle:hover { background: #141414; border-color: #141414; color: #ffffff; }
+.nav-hamburger span { background: #141414; }
+.nav-mobile { background: #ffffff; }
+.nav-mobile a { font-family: var(--sans); color: #141414; border-color: #ededed; }
+.nav-mobile a:hover, .nav-mobile a.active { color: #141414; background: #E6EAF5; }
+
+/* Buttons: navy, outlined near-black secondary. */
+.btn { font-family: var(--sans); font-weight: 600; border-radius: 4px; }
+.btn-primary { background: #182871; border: 1px solid #182871; color: #ffffff; box-shadow: none; }
+.btn-primary:hover { background: #141414; border-color: #141414; color: #ffffff; box-shadow: none; }
+.btn-primary svg { fill: currentColor; }
+.btn-ghost { background: #ffffff; border: 1px solid #141414; color: #141414; backdrop-filter: none; }
+.btn-ghost:hover { background: #E6EAF5; border-color: #141414; color: #141414; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #1C3AA9; }
+
+/* Cards: white with a hairline, black edge on hover. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #E4E7EC;
+  border-radius: 8px;
+  box-shadow: none;
+}
+.card:hover { border-color: #141414; box-shadow: none; }
+#experience .card { background: #ffffff; }
+#experience .timeline .job { background: transparent; border-bottom: none; }
+.pill { background: #f5f5f5; border-color: #e9e9e9; color: #1f1f1f; border-radius: 999px; font-weight: 500; }
+.pill--accent { background: #E6EAF5; border-color: #182871; color: #141414; font-weight: 700; }
+.pick { background: #ffffff; border-color: #E4E7EC; border-radius: 8px; }
+.pick b { color: #141414; }
+
+/* Hero. */
+#top { --ink: #141414; --ink-mid: #1f1f1f; --ink-light: #4a4a4a; --ink-dim: #6b6b6b; color: var(--ink-mid); }
+#top .eyebrow { color: #4a4a4a; }
+#top .hero-name { color: #141414; font-size: clamp(2.8rem, 7vw, 4.8rem); line-height: 1.02; }
+#top .hero-role {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  letter-spacing: -0.01em;
+  color: #141414;
+  text-decoration: underline;
+  text-decoration-color: #E6EAF5;
+  text-decoration-thickness: 0.45em;
+  text-underline-offset: -0.2em;
+  text-decoration-skip-ink: none;
+}
+#top .hero-role::before { background: #141414; }
+#top .hero-lead { color: #1f1f1f; font-weight: 400; }
+#top .meta-row, #top .meta-row span { color: #4a4a4a; }
+#top .meta-row .sep { color: #141414; }
+#top .meta-row svg { stroke: #141414; }
+#top .hero-photo { border: 1px solid #E4E7EC; border-radius: 8px; box-shadow: none; overflow: hidden; }
+
+/* Stats as a quick-facts panel on light grey. */
+#top .stat-strip { background: #F5F5F5; backdrop-filter: none; border: 1px solid #E1E1E1; border-radius: 16px; box-shadow: none; }
+#top .stat { border-color: #D6D6D6; }
+#top .stat-num { font-family: var(--sans); font-weight: 700; letter-spacing: -0.03em; color: #141414; }
+#top .stat-label { font-family: var(--sans); font-weight: 500; letter-spacing: 0; text-transform: none; color: #1f1f1f; }
+
+/* Ask bar. */
+.ask { background: #F5F5F5; border-color: #E4E7EC; border-radius: 8px; }
+.ask-title { color: #141414; }
+.ask-input { background: #ffffff; border: 1px solid #b1b1b1; border-radius: 8px; box-shadow: none; color: #141414; }
+.ask-input:focus { border-color: #141414; box-shadow: 0 0 0 3px #E6EAF5; }
+.ask-btn { background: #182871; border-radius: 4px; }
+.ask-btn:hover { background: #141414; }
+.ask-btn svg { stroke: #ffffff; }
+.ask-chip { background: #ffffff; border: 1px solid #E4E7EC; color: #141414; border-radius: 999px; }
+.ask-chip:hover { background: #E6EAF5; border-color: #141414; color: #141414; }
+.ask-out { background: #ffffff; border-color: #E4E7EC; border-radius: 8px; }
+.ask-dot { background: #141414; }
+
+/* About. */
+#about .about-quote {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  line-height: 1.35;
+  color: #141414;
+  padding-left: 1rem;
+  border-left: 4px solid #182871;
+}
+#about .brings { background: #F5F5F5; border: 1px solid #E4E7EC; border-radius: 8px; box-shadow: none; }
+#about .brings-list li { color: #141414; }
+
+/* How I match: on a soft navy band, numbers in a navy circle. */
+#match { background: #F1F3F9; border-top: 1px solid #DCE1EF; border-bottom: 1px solid #DCE1EF; }
+#match .card { background: #ffffff; }
+#match .point-rule { display: none; }
+#match .point-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  background: #182871;
+  border: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+}
+#match .point-title { font-size: 1.15rem; line-height: 1.3; color: #141414; }
+#match .point-quote { font-family: var(--sans); font-size: 0.95rem; color: #475467; border-left: 2px solid #182871; }
+#match .point-body { color: #1f1f1f; }
+#match .point-roles { border-top: 1px solid #ededed; }
+
+/* The four points the application leads with get a navy top edge. */
+#match .card:nth-child(-n+4) { border-top: 3px solid #182871; }
+
+/* Built: learning and onboarding first in both groups.
+     At work: 1 career programme, 2 LMS, 3 onboarding, 4 ATS, 5 course content
+     AI:      1 Recruitment OS, 2 agentic OS, 3 QuestLog, 4 finance tool,
+              5 this site, 6 onboarding platform, 7 more tools,
+              8 Role for Growth, 9 own LMS (pack), 10 intranet (pack) */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(2) { order: 0; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: 1; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: 2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: 3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: 4; }
+
+#built .built-grid:last-of-type .built-card:nth-of-type(6)  { order: 0; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9)  { order: 1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(10) { order: 2; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1)  { order: 3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8)  { order: 4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(5)  { order: 5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2)  { order: 6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(7)  { order: 7; }
+#built .built-grid:last-of-type .built-card:nth-of-type(3)  { order: 8; }
+#built .built-grid:last-of-type .built-card:nth-of-type(4)  { order: 9; }
+
+#built .built-icon { width: 46px; height: 46px; background: #F1F3F9; border: 1px solid #DCE1EF; border-radius: 999px; }
+#built .built-icon svg { stroke: #182871; }
+.built-link { color: #1C3AA9; border-bottom: 1px solid #1C3AA9; font-weight: 600; }
+.built-link:hover { color: #141414; border-bottom-color: #141414; }
+
+/* Experience: filled dots on the three positions where education and
+   competence development were a main task.
+     1 Recruitment Consultant   2 Course Developer
+     3 Business Manager         4 TA Lead / Consultant Manager
+     5 Education Manager */
+.timeline::before { width: 2px; background: linear-gradient(to bottom, #182871, #b1b1b1 60%, #E4E7EC 88%, transparent); }
+.job::before { background: #ffffff; border-color: #141414; }
+#experience .job:nth-of-type(2)::before,
+#experience .job:nth-of-type(4)::before,
+#experience .job:nth-of-type(5)::before { background: #182871; border-color: #182871; }
+.job-company { color: #141414; font-weight: 700; }
+
+#experience .job .job-company > span::after {
+  display: inline-block;
+  margin-left: 0.7rem;
+  padding: 0.16rem 0.65rem 0.12rem;
+  border-radius: 4px;
+  background: #f5f5f5;
+  border: 1px solid #e9e9e9;
+  color: #1f1f1f;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 2px;
+}
+#experience .job:nth-of-type(2) .job-company > span::after,
+#experience .job:nth-of-type(4) .job-company > span::after,
+#experience .job:nth-of-type(5) .job-company > span::after { background: #E6EAF5; border-color: #182871; color: #141414; }
+#experience .job:nth-of-type(1) .job-company > span::after { content: 'Recruitment · Full cycle'; }
+#experience .job:nth-of-type(2) .job-company > span::after { content: 'Course content · L&D'; }
+#experience .job:nth-of-type(3) .job-company > span::after { content: 'Recruitment · Onboarding'; }
+#experience .job:nth-of-type(4) .job-company > span::after { content: 'Training · LMS · Onboarding'; }
+#experience .job:nth-of-type(5) .job-company > span::after { content: 'Education management · Scheduling'; }
+:root:lang(sv) #experience .job:nth-of-type(1) .job-company > span::after { content: 'Rekrytering · Hela processen'; }
+:root:lang(sv) #experience .job:nth-of-type(2) .job-company > span::after { content: 'Kursinnehåll · L&D'; }
+:root:lang(sv) #experience .job:nth-of-type(3) .job-company > span::after { content: 'Rekrytering · Onboarding'; }
+:root:lang(sv) #experience .job:nth-of-type(4) .job-company > span::after { content: 'Utbildning · LMS · Onboarding'; }
+:root:lang(sv) #experience .job:nth-of-type(5) .job-company > span::after { content: 'Utbildningsledning · Schemaläggning'; }
+
+#experience .roles-card { background: #F5F5F5; border-color: #E4E7EC; }
+.roles-group .pill { background: #ffffff; border-color: #E4E7EC; }
+
+/* Education. */
+#education .edu-school { color: #141414; font-weight: 700; }
+#education .callout { background: #F1F3F9; border: 1px solid #DCE1EF; border-left: 4px solid #182871; border-radius: 8px; }
+#education .callout-label { color: #141414; }
+#education .callout-title, #education .callout-text { color: #141414; }
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+2),
+#education .tool-group:nth-of-type(2) .pill:nth-child(-n+2) { background: #E6EAF5; border-color: #182871; color: #141414; font-weight: 700; }
+
+/* Contact: facts as a quick-facts panel. */
+#contact { --ink: #141414; --ink-mid: #1f1f1f; --ink-light: #4a4a4a; --ink-dim: #6b6b6b; }
+#contact::after { background: #141414; }
+#contact .contact-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-top: 2.2rem;
+  padding: 1.1rem 1.5rem;
+  background: #F5F5F5;
+  border: 1px solid #E4E7EC;
+  border-radius: 8px;
+  box-shadow: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+#contact .contact-facts span { padding: 0.2rem 1.5rem; border: none; border-left: 1px solid #b1b1b1; color: #141414; }
+#contact .contact-facts span:first-child { padding-left: 0; border-left: none; }
+
+/* Footer: near-black, as on volvogroup.com. */
+.site-footer { background: #141414; border-top: none; padding: 2.2rem 0 2rem; }
+.site-footer p { font-family: var(--sans); font-size: 0.9rem; color: #c2c1c1; }
+.site-footer a { color: #ffffff; font-weight: 600; border-bottom: 1px solid #182871; }
+.site-footer a:hover { color: #182871; }
+
+/* "Available now" above the name, on the page and on the CV. */
+#top .eyebrow:has(+ .hero-name)::before,
+.eyebrow:has(+ .cv-name)::before {
+  content: 'Available now';
+  display: table;
+  margin-bottom: 0.7rem;
+  padding: 0.3rem 0.85rem 0.3rem 1.7rem;
+  border: 1px solid #182871;
+  border-radius: 999px;
+  background: #E6EAF5 radial-gradient(circle at 0.85rem 50%, #182871 0 0.25rem, transparent 0.27rem);
+  color: #141414;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+:root:lang(sv) #top .eyebrow:has(+ .hero-name)::before,
+:root:lang(sv) .eyebrow:has(+ .cv-name)::before { content: 'Tillgänglig direkt'; }
+
+/* The PDF: the palette is already dark on light, so only the bands go white. */
+@media print {
+  #match, #top .stat-strip, #education .callout { background: #ffffff; }
+  .card { background: #ffffff; border-color: #E4E7EC; }
+  .cv-card .pill, .pill { background: #ffffff; border-color: #b1b1b1; color: #1f1f1f; }
+  .timeline::before { background: #141414; }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Phones: the three stats as rows, the role tags in Experience on their own
+   line, and a smaller badge and eyebrow so the name keeps its room.
+   ───────────────────────────────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  #top .stat-strip { grid-template-columns: minmax(0, 1fr); padding: 0.3rem 1rem; }
+  #top .stat {
+    display: grid;
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+    align-items: center;
+    column-gap: 0.8rem;
+    padding: 0.75rem 0;
+    border: none;
+  }
+  #top .stat + .stat { border-top: 1px solid #D6D6D6; }
+  #top .stat-num { font-size: 1.7rem; line-height: 1; }
+  #top .stat-label { font-size: 0.86rem; line-height: 1.35; }
+
+  #top .eyebrow { font-size: 0.66rem; letter-spacing: 0.04em; line-height: 1.6; }
+  #top .eyebrow:has(+ .hero-name)::before { margin-bottom: 0.55rem; padding: 0.24rem 0.7rem 0.24rem 1.5rem; font-size: 0.74rem; background: #E6EAF5 radial-gradient(circle at 0.75rem 50%, #182871 0 0.22rem, transparent 0.24rem); }
+  #top .hero-role { font-size: 1.05rem; line-height: 1.3; }
+
+  #experience .job .job-company > span::after { display: table; margin: 0.4rem 0 0; }
+
+  #contact .contact-facts { flex-direction: column; gap: 0.35rem; padding: 1rem 1.1rem; }
+  #contact .contact-facts span,
+  #contact .contact-facts span:first-child { padding: 0; border-left: none; }
+
+  .site-footer { padding-bottom: 5.5rem; }
+}
