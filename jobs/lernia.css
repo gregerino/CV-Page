@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* Lernia — Rekryterare Talent Acquisition, Lernia Bemanning & Rekrytering
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /lernia and by cv.html?job=lernia, from the head script.
+
+   Read off lernia.se (its colour tokens):
+     #19725B  green-80, Lernia's green on buttons and links
+     #075144  green-100, the deep green on dark surfaces
+     #152020  gray-100, headings and text
+     #FFFAF5  sand-40, the page, and #F8F0E7 sand-50 for the warm bands
+     #F2F9F8 / #D6E8E3  the pale greens behind cards and highlights
+     #E6FFC6  lime-40, the small highlight
+
+   Their headings are set in Roc Grotesk Bold, a wide grotesk; Archivo at a
+   wider width stands in for it here. Body text is Inter, as on lernia.se.
+   Buttons and chips are fully rounded, cards have soft corners.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:            #FFFAF5;
+  --bg2:           #F8F0E7;
+  --bg3:           #F2F9F8;
+  --white:         #ffffff;
+
+  --border:        #CFD3D3;
+  --border-light:  #EDEEEE;
+  --border-strong: #959D9D;
+
+  --ink:           #152020;
+  --ink-mid:       #314242;
+  --ink-light:     #5A6868;
+  --ink-dim:       #5A6868;
+
+  --amber:         #19725B;
+  --amber-light:   #469E87;
+
+  --accent-rgb:    25,114,91;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        255,250,245;
+
+  --shadow:        none;
+  --shadow-sm:     none;
+  --shadow-lg:     0 16px 40px rgba(21,32,32,0.12);
+
+  --radius:        12px;
+  --radius-lg:     20px;
+  --radius-pill:   999px;
+
+  --photo-veil: linear-gradient(90deg, rgba(255,250,245,0.96) 0%, rgba(255,250,245,0.9) 52%, rgba(248,240,231,0.85) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2319725B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --head:  'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --sans:  'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --mono:  'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body { background: #FFFAF5; color: var(--ink-mid); font-family: var(--sans); }
+::selection { background: #E6FFC6; color: #152020; }
+strong, b { font-weight: 700; }
+
+/* Type: a wide, bold grotesk on the headings, as on lernia.se. */
+.hero-name,
+.cv-name,
+.sec-title,
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.job-title,
+.edu-degree,
+.built-title,
+.roles-title {
+  font-family: var(--head);
+  font-stretch: 112%;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: -0.015em;
+  color: #152020;
+}
+.hero-name, .cv-name, .sec-title { font-weight: 800; letter-spacing: -0.025em; }
+.hero-role,
+.about-quote,
+.job-about,
+.point-quote { font-style: normal; }
+
+.sec-title { font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.08; }
+
+/* Eyebrows as small green labels with a dot in front. */
+.eyebrow:not(:has(+ .hero-name)):not(:has(+ .cv-name))::before {
+  content: '';
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  vertical-align: 1px;
+  background: #19725B;
+}
+
+.eyebrow,
+.brings-label,
+.callout-label,
+.tool-label,
+.built-sub,
+.point-roles-label {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #19725B;
+}
+
+/* Nav: sand bar with a hairline, Contact as the green pill. */
+.nav {
+  background: rgba(255,250,245,0.94);
+  border-bottom: 1px solid #EDEEEE;
+  box-shadow: none;
+}
+.nav-links a { font-family: var(--sans); color: #152020; font-weight: 500; border-radius: 999px; }
+.nav-links a:hover { color: #152020; background: #F2F9F8; }
+.nav-links a.active { color: #075144; background: #D6E8E3; box-shadow: none; }
+.nav-contact-link a { color: #ffffff; background: #19725B; border-radius: 999px; font-weight: 600; }
+.nav-contact-link a:hover { color: #ffffff; background: #075144; }
+.brand { font-family: var(--head); font-stretch: 112%; font-weight: 800; color: #152020; }
+.brand em { font-style: normal; color: #19725B; }
+.brand-dot { background: #19725B; }
+.lang-toggle { background: transparent; border: 1px solid #19725B; border-radius: 999px; color: #19725B; font-weight: 700; }
+.lang-toggle:hover { background: #19725B; border-color: #19725B; color: #ffffff; }
+.nav-hamburger span { background: #152020; }
+.nav-mobile { background: #FFFAF5; }
+.nav-mobile a { font-family: var(--sans); color: #152020; border-color: #EDEEEE; }
+.nav-mobile a:hover, .nav-mobile a.active { color: #075144; background: #D6E8E3; }
+
+/* Buttons: green pills, the secondary one outlined. */
+.btn { font-family: var(--sans); font-weight: 600; border-radius: 999px; }
+.btn-primary { background: #19725B; border: 1px solid #19725B; color: #ffffff; box-shadow: none; }
+.btn-primary:hover { background: #075144; border-color: #075144; color: #ffffff; box-shadow: none; }
+.btn-primary svg { fill: currentColor; }
+.btn-ghost { background: transparent; border: 1px solid #152020; color: #152020; backdrop-filter: none; }
+.btn-ghost:hover { background: #D6E8E3; border-color: #075144; color: #075144; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #19725B; }
+
+/* Cards: white with soft corners and a hairline. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #EDEEEE;
+  border-radius: 20px;
+  box-shadow: none;
+}
+.card:hover { border-color: #469E87; box-shadow: none; }
+#experience .card { background: #ffffff; }
+#experience .timeline .job { background: transparent; border-bottom: none; }
+.pill { background: #F2F9F8; border-color: #D6E8E3; color: #152020; border-radius: 999px; font-weight: 500; }
+.pill--accent { background: #D6E8E3; border-color: #19725B; color: #075144; font-weight: 700; }
+.pick { background: #ffffff; border-color: #EDEEEE; border-radius: 12px; }
+.pick b { color: #152020; }
+
+/* Hero. */
+#top { --ink: #152020; --ink-mid: #314242; --ink-light: #5A6868; --ink-dim: #5A6868; color: var(--ink-mid); }
+#top .eyebrow { color: #19725B; }
+#top .hero-name { color: #152020; font-size: clamp(2.8rem, 7vw, 4.8rem); line-height: 1.02; }
+#top .hero-role {
+  font-family: var(--head);
+  font-stretch: 112%;
+  font-weight: 700;
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  letter-spacing: -0.01em;
+  color: #075144;
+  text-decoration: underline;
+  text-decoration-color: #E6FFC6;
+  text-decoration-thickness: 0.45em;
+  text-underline-offset: -0.2em;
+  text-decoration-skip-ink: none;
+}
+#top .hero-role::before { background: #19725B; }
+#top .hero-lead { color: #314242; font-weight: 400; }
+#top .meta-row, #top .meta-row span { color: #5A6868; }
+#top .meta-row .sep { color: #19725B; }
+#top .meta-row svg { stroke: #19725B; }
+#top .hero-photo { border: 1px solid #EDEEEE; border-radius: 20px; box-shadow: none; overflow: hidden; }
+
+/* Stats on the deep green, as Lernia's dark panels. */
+#top .stat-strip { background: #075144; backdrop-filter: none; border: none; border-radius: 20px; box-shadow: none; }
+#top .stat { border-color: rgba(255,255,255,0.18); }
+#top .stat-num { font-family: var(--head); font-stretch: 112%; font-weight: 800; letter-spacing: -0.02em; color: #E6FFC6; }
+#top .stat-label { font-family: var(--sans); font-weight: 500; letter-spacing: 0; text-transform: none; color: #ffffff; }
+/* The base tile puts the first stat flush left; on a filled panel it needs room. */
+.bento > #top > .wrap .stat-strip { padding: 0.2rem 0.4rem 0.8rem; }
+.bento > #top > .wrap .stat-strip .stat:first-child { padding-left: 0.8rem; }
+
+/* Ask bar. */
+.ask { background: #F2F9F8; border-color: #D6E8E3; border-radius: 20px; }
+.ask-title { color: #152020; }
+.ask-input { background: #ffffff; border: 1px solid #CFD3D3; border-radius: 999px; box-shadow: none; color: #152020; }
+.ask-input:focus { border-color: #19725B; box-shadow: 0 0 0 3px #D6E8E3; }
+.ask-btn { background: #19725B; border-radius: 999px; }
+.ask-btn:hover { background: #075144; }
+.ask-btn svg { stroke: #ffffff; }
+.ask-chip { background: #ffffff; border: 1px solid #D6E8E3; color: #152020; border-radius: 999px; }
+.ask-chip:hover { background: #D6E8E3; border-color: #19725B; color: #075144; }
+.ask-out { background: #ffffff; border-color: #EDEEEE; border-radius: 12px; }
+.ask-dot { background: #19725B; }
+
+/* About. */
+#about .about-quote {
+  font-family: var(--head);
+  font-stretch: 112%;
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  line-height: 1.3;
+  color: #075144;
+  padding-left: 1rem;
+  border-left: 4px solid #19725B;
+}
+#about .brings { background: #F8F0E7; border: none; border-radius: 20px; box-shadow: none; }
+#about .brings-list li { color: #152020; }
+
+/* How I match: on the warm sand band, numbers in a green circle. */
+#match { background: #F8F0E7; border-top: none; border-bottom: none; }
+#match .card { background: #ffffff; }
+#match .point-rule { display: none; }
+#match .point-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 100px;
+  background: #19725B;
+  border: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+}
+#match .point-title { font-size: 1.15rem; line-height: 1.3; color: #152020; }
+#match .point-quote { font-family: var(--sans); font-size: 0.95rem; color: #5A6868; border-left: 2px solid #19725B; }
+#match .point-body { color: #314242; }
+#match .point-roles { border-top: 1px solid #EDEEEE; }
+
+/* In the popup, the two points the application leads with get a green top edge. */
+#match dialog .card:nth-child(-n+2) { box-shadow: inset 0 4px 0 #19725B; }
+
+/* Built: the recruitment work first in both groups.
+     At work: 1 career programme, 2 LMS, 3 onboarding, 4 ATS, 5 course content
+     AI:      1 Recruitment OS, 2 agentic layer on Teamtailor, 3 QuestLog, 4 finance tool,
+              5 this site, 6 onboarding platform, 7 more tools,
+              8 Role for Growth */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: 0; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: 1; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: 2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(2) { order: 3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: 4; }
+
+#built .built-grid:last-of-type .built-card:nth-of-type(2) { order: 0; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: 1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: 2; }
+#built .built-grid:last-of-type .built-card:nth-of-type(5) { order: 3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(7) { order: 4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(3) { order: 5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(4) { order: 6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8) { order: 7; }
+
+#built .built-icon { width: 46px; height: 46px; background: #F2F9F8; border: 1px solid #D6E8E3; border-radius: 100px; }
+#built .built-icon svg { stroke: #19725B; }
+.built-link { color: #19725B; border-bottom: 1px solid #19725B; font-weight: 600; }
+.built-link:hover { color: #075144; border-bottom-color: #075144; }
+
+/* Experience: filled dots on the three positions where recruitment was a main task.
+     1 Recruitment Consultant   2 Course Developer
+     3 Business Manager         4 TA Lead / Consultant Manager
+     5 Education Manager */
+.timeline::before { width: 2px; background: linear-gradient(to bottom, #19725B, #B6E0D4 60%, #EDEEEE 88%, transparent); }
+.job::before { background: #ffffff; border-color: #19725B; }
+#experience .job:nth-of-type(1)::before,
+#experience .job:nth-of-type(3)::before,
+#experience .job:nth-of-type(4)::before { background: #19725B; border-color: #19725B; }
+.job-company { color: #152020; font-weight: 700; }
+
+#experience .job .job-company > span::after {
+  display: inline-block;
+  margin-left: 0.7rem;
+  padding: 0.16rem 0.65rem 0.12rem;
+  border-radius: 999px;
+  background: #F2F9F8;
+  border: 1px solid #D6E8E3;
+  color: #314242;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 2px;
+}
+#experience .job:nth-of-type(1) .job-company > span::after,
+#experience .job:nth-of-type(3) .job-company > span::after,
+#experience .job:nth-of-type(4) .job-company > span::after { background: #E6FFC6; border-color: #19725B; color: #075144; }
+#experience .job:nth-of-type(1) .job-company > span::after { content: 'Full process · Candidate experience'; }
+#experience .job:nth-of-type(2) .job-company > span::after { content: 'HR · Course content'; }
+#experience .job:nth-of-type(3) .job-company > span::after { content: 'Consultants · Placement'; }
+#experience .job:nth-of-type(4) .job-company > span::after { content: 'Talent acquisition · Teamtailor'; }
+#experience .job:nth-of-type(5) .job-company > span::after { content: 'Companies · Working life'; }
+:root:lang(sv) #experience .job:nth-of-type(1) .job-company > span::after { content: 'Hela processen · Kandidatupplevelse'; }
+:root:lang(sv) #experience .job:nth-of-type(2) .job-company > span::after { content: 'HR · Kursinnehåll'; }
+:root:lang(sv) #experience .job:nth-of-type(3) .job-company > span::after { content: 'Konsulter · Tillsättning'; }
+:root:lang(sv) #experience .job:nth-of-type(4) .job-company > span::after { content: 'Talent acquisition · Teamtailor'; }
+:root:lang(sv) #experience .job:nth-of-type(5) .job-company > span::after { content: 'Företag · Arbetsliv'; }
+
+#experience .roles-card { background: #F8F0E7; border-color: #F8F0E7; }
+.roles-group .pill { background: #ffffff; border-color: #EDEEEE; }
+
+/* Education. */
+#education .edu-school { color: #152020; font-weight: 700; }
+#education .callout { background: #F2F9F8; border: 1px solid #D6E8E3; border-left: 4px solid #19725B; border-radius: 12px; }
+#education .callout-label { color: #19725B; }
+#education .callout-title, #education .callout-text { color: #152020; }
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+2),
+#education .tool-group:nth-of-type(2) .pill:nth-child(-n+2) { background: #D6E8E3; border-color: #19725B; color: #075144; font-weight: 700; }
+
+/* Contact: the deep green panel from lernia.se, with white text, a lime
+   primary button and the facts in a translucent strip. */
+#contact { --ink: #ffffff; --ink-mid: #F2F9F8; --ink-light: #D6E8E3; --ink-dim: #B6E0D4; color: #F2F9F8; }
+#contact::after { background: #075144; }
+#contact .sec-title, #contact .eyebrow, #contact h2, #contact h3 { color: #ffffff; }
+#contact .eyebrow::before { background: #E6FFC6; }
+#contact .btn-primary { background: #E6FFC6; border-color: #E6FFC6; color: #075144; }
+#contact .btn-primary:hover { background: #ffffff; border-color: #ffffff; color: #075144; }
+#contact .btn-ghost { background: transparent; border-color: rgba(255,255,255,0.7); color: #ffffff; }
+#contact .btn-ghost:hover { background: rgba(255,255,255,0.12); border-color: #ffffff; color: #ffffff; }
+#contact svg { stroke: currentColor; }
+#contact .contact-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-top: 2.2rem;
+  padding: 1.1rem 1.5rem;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  box-shadow: none;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+#contact .contact-facts span { padding: 0.2rem 1.5rem; border: none; border-left: 1px solid rgba(255,255,255,0.25); color: #ffffff; }
+#contact .contact-facts span:first-child { padding-left: 0; border-left: none; }
+
+/* Footer: Lernia's near-black green, so it stands apart from the contact panel. */
+.site-footer { background: #152020; border-top: none; padding: 2.2rem 0 2rem; }
+.site-footer p { font-family: var(--sans); font-size: 0.9rem; color: #CFD3D3; }
+.site-footer a { color: #ffffff; font-weight: 600; border-bottom: 1px solid #E6FFC6; }
+.site-footer a:hover { color: #E6FFC6; }
+
+/* "Available now" above the name, on the page and on the CV. */
+#top .eyebrow:has(+ .hero-name)::before,
+.eyebrow:has(+ .cv-name)::before {
+  content: 'Available now';
+  display: table;
+  margin-bottom: 0.7rem;
+  padding: 0.3rem 0.85rem 0.3rem 1.7rem;
+  border: 1px solid #19725B;
+  border-radius: 999px;
+  background: #E6FFC6 radial-gradient(circle at 0.85rem 50%, #19725B 0 0.25rem, transparent 0.27rem);
+  color: #075144;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+:root:lang(sv) #top .eyebrow:has(+ .hero-name)::before,
+:root:lang(sv) .eyebrow:has(+ .cv-name)::before { content: 'Tillgänglig direkt'; }
+
+/* The PDF: dark on light, so the bands and the green stat panel go white. */
+@media print {
+  #match, #education .callout, #about .brings { background: #ffffff; }
+  #top .stat-strip { background: #ffffff; border: 1px solid #CFD3D3; }
+  #top .stat-num { color: #19725B; }
+  #top .stat-label { color: #152020; }
+  .card { background: #ffffff; border-color: #EDEEEE; }
+  .cv-card .pill, .pill { background: #ffffff; border-color: #959D9D; color: #152020; }
+  .timeline::before { background: #19725B; }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Phones: the three stats as rows, the role tags in Experience on their own
+   line, and a smaller badge and eyebrow so the name keeps its room.
+   ───────────────────────────────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  #top .stat-strip { grid-template-columns: minmax(0, 1fr); padding: 0.3rem 1rem; }
+  #top .stat {
+    display: grid;
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+    align-items: center;
+    column-gap: 0.8rem;
+    padding: 0.75rem 0;
+    border: none;
+  }
+  #top .stat + .stat { border-top: 1px solid rgba(255,255,255,0.18); }
+  #top .stat-num { font-size: 1.7rem; line-height: 1; }
+  #top .stat-label { font-size: 0.86rem; line-height: 1.35; }
+
+  #top .eyebrow { font-size: 0.66rem; letter-spacing: 0.04em; line-height: 1.6; }
+  #top .eyebrow:has(+ .hero-name)::before { margin-bottom: 0.55rem; padding: 0.24rem 0.7rem 0.24rem 1.5rem; font-size: 0.74rem; background: #E6FFC6 radial-gradient(circle at 0.75rem 50%, #19725B 0 0.22rem, transparent 0.24rem); }
+  #top .hero-role { font-size: 1.05rem; line-height: 1.3; }
+  /* A smaller portrait gives the name and role room on one or two lines. */
+  .bento > #top > .wrap .hero-grid { grid-template-columns: 96px minmax(0, 1fr); gap: 0.9rem; }
+  .bento > #top > .wrap .hero-photo { width: 96px; }
+  .bento > #top > .wrap .hero-name { font-size: 1.85rem; }
+  .bento > #top > .wrap .hero-role { font-size: 0.95rem; line-height: 1.35; margin-top: 0.2rem; }
+
+  #experience .job .job-company > span::after { display: table; margin: 0.4rem 0 0; }
+
+  #contact .contact-facts { flex-direction: column; gap: 0.35rem; padding: 1rem 1.1rem; }
+  #contact .contact-facts span,
+  #contact .contact-facts span:first-child { padding: 0; border-left: none; }
+
+  .site-footer { padding-bottom: 5.5rem; }
+}

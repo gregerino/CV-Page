@@ -1,0 +1,465 @@
+{
+  "company": "Lernia",
+  "roleName": "Rekryterare Talent Acquisition",
+
+  "eyebrow": {
+    "en": "Application · Recruiter, Talent Acquisition · Lernia",
+    "sv": "Ansökan · Rekryterare Talent Acquisition · Lernia"
+  },
+  "role": {
+    "en": "The whole recruitment process, from requirement profile to placement",
+    "sv": "Hela rekryteringsprocessen, från kravprofil till tillsättning"
+  },
+  "lead": {
+    "en": "I have worked with recruitment for about five years, at consulting and recruitment companies in Gothenburg. There I have independently run complete recruitment processes, often several at once, in close dialogue with the hiring managers. At an IT consultancy I was responsible for the company's talent acquisition and led the introduction of Teamtailor. In parallel I develop my own AI tools for recruitment, among them an agentic layer on top of Teamtailor that strengthens the communication with candidates.",
+    "sv": "Jag har arbetat med rekrytering i ca 5 år, i konsult- och rekryteringsbolag i Göteborg. Där har jag självständigt drivit kompletta rekryteringsprocesser, ofta flera samtidigt, i nära dialog med de rekryterande cheferna. I ett IT-konsultbolag ansvarade jag för bolagets talent acquisition och ledde införandet av Teamtailor. Parallellt utvecklar jag egna AI-verktyg för rekrytering, bland dem ett agentiskt lager ovanpå Teamtailor som stärker kommunikationen med kandidaterna."
+  },
+  "cta": {
+    "en": "See how my experience matches the role",
+    "sv": "Se hur min erfarenhet matchar rollen"
+  },
+
+  "matchEyebrow": { "en": "How I match", "sv": "Hur jag matchar" },
+  "matchTitle": {
+    "en": "What the role asks for",
+    "sv": "Det rollen efterfrågar"
+  },
+  "matchLead": {
+    "en": "Below are the tasks, requirements and merits in the ad, together with my experience in each area.",
+    "sv": "Nedan följer annonsens arbetsuppgifter, krav och meriter, tillsammans med min erfarenhet inom respektive område."
+  },
+
+  "points": [
+    {
+      "title": {
+        "en": "Independent responsibility, several processes at once",
+        "sv": "Självständigt ansvar, flera processer samtidigt"
+      },
+      "quote": {
+        "en": "Run recruitment processes independently, from requirement profile to candidate presentation and placement, with several processes in parallel at a high pace.",
+        "sv": "Driva rekryteringsprocesser självständigt, från kravprofil till kandidatpresentation och tillsättning, med flera processer parallellt i högt tempo."
+      },
+      "body": {
+        "en": "I have independently been responsible for complete recruitment processes, often with several recruitments running at the same time. Each process started with a needs analysis together with the hiring manager, and I wrote and published the job ads based on that need. I then handled screening and interviews, took references before the decision and presented the candidates against the assignment. In fast-paced consulting environments I have learned to reprioritise when a new need comes in, while keeping the ongoing processes moving.",
+        "sv": "Jag har självständigt ansvarat för kompletta rekryteringsprocesser, ofta med flera rekryteringar igång samtidigt. Varje process inleddes med en behovsanalys tillsammans med den rekryterande chefen, och utifrån behovet skrev och publicerade jag annonserna. Därefter ansvarade jag för urval och intervjuer, tog referenser inför beslut och presenterade kandidaterna mot uppdraget. I snabbrörliga konsultmiljöer har jag vant mig vid att prioritera om när ett nytt behov kommer in, och samtidigt hålla de pågående processerna igång."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Teamtailor and AI in recruitment",
+        "sv": "Teamtailor och AI i rekryteringen"
+      },
+      "quote": {
+        "en": "A merit: experience of Teamtailor and of AI and digital tools in recruitment. You help develop recruitment processes, ways of working and digital tools.",
+        "sv": "Meriterande: erfarenhet av Teamtailor samt av AI och digitala verktyg i rekrytering. Du bidrar till att utveckla rekryteringsprocesser, arbetssätt och digitala verktyg."
+      },
+      "body": {
+        "en": "At an IT consultancy I led the introduction of Teamtailor and designed the workflows, from how a role was opened to how candidates moved through the process. Alongside that I develop my own AI tools for recruitment. One of them is an agentic layer on top of Teamtailor, where agents support the communication with candidates by booking interviews and reminding the recruiter of feedback that needs to go out. Recruitment OS turns a requirement profile into interview material with a competency analysis, structured questions and scorecards, and it has been tested in a real recruitment process. The assessment and the selection are always made by the recruiter.",
+        "sv": "I ett IT-konsultbolag ledde jag införandet av Teamtailor och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen. Vid sidan av det utvecklar jag egna AI-verktyg för rekrytering. Ett av dem är ett agentiskt lager ovanpå Teamtailor, där agenter stöttar kommunikationen med kandidaterna genom att boka intervjuer och påminna rekryteraren om återkoppling som ska skickas. Recruitment OS gör om en kravprofil till ett intervjuunderlag med kompetensanalys, strukturerade frågor och scorecards, och verktyget har testats i en verklig rekryteringsprocess. Bedömningen och urvalet görs alltid av rekryteraren."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Experience from consulting and recruitment companies",
+        "sv": "Erfarenhet från konsult- och rekryteringsbolag"
+      },
+      "quote": {
+        "en": "A merit: experience from the staffing or recruitment industry.",
+        "sv": "Meriterande: erfarenhet från bemannings- eller rekryteringsbranschen."
+      },
+      "body": {
+        "en": "Since 2020 I have worked at consulting and recruitment companies, where the employees' competence is what the clients buy. At one recruitment company I was responsible for recruiting IT consultants and matching them against the clients' assignments, and at another I ran recruitment processes for clients in technology and engineering. At an IT consultancy I planned the consultants' schedules around their assignments and held HR-related responsibility for a consultant group of 15+ people. I am used to working against the client's timeline, where a placement often needs to happen quickly.",
+        "sv": "Sedan 2020 har jag arbetat i konsult- och rekryteringsbolag, där medarbetarnas kompetens är det kunderna köper. På ett rekryteringsbolag ansvarade jag för rekrytering och matchning av IT-konsulter mot kundernas uppdrag, och på ett annat drev jag rekryteringsprocesser åt kunder inom teknik och ingenjörskonst. I ett IT-konsultbolag planerade jag konsulternas scheman utifrån deras uppdrag och hade HR-relaterat ansvar för en konsultgrupp på 15+ personer. Jag är van att arbeta mot kundens tidsramar, där en tillsättning ofta behöver ske snabbt."
+      },
+      "roles": [
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Ongoing dialogue with hiring managers",
+        "sv": "Löpande dialog med rekryterande chefer"
+      },
+      "quote": {
+        "en": "Ongoing dialogue with internal hiring managers, and building trust with candidates, colleagues and managers.",
+        "sv": "Löpande dialog med interna rekryterande chefer, och förmåga att skapa förtroende hos kandidater, kollegor och chefer."
+      },
+      "body": {
+        "en": "I have advised hiring managers on recruitment processes, timelines and candidate evaluation. Before each recruitment I went through the need with the manager and agreed on how the candidates would be assessed. During the process I kept the manager updated and gave ongoing feedback on the candidates. As a consultant manager at an IT consultancy I was part of the management team and saw recruitment from the business side.",
+        "sv": "Jag har rådgivit rekryterande chefer kring rekryteringsprocesser, tidplaner och kandidatutvärdering. Inför varje rekrytering gick jag igenom behovet med chefen och kom överens om hur kandidaterna skulle bedömas. Under processen höll jag chefen uppdaterad och återkopplade löpande om kandidaterna. Som konsultansvarig i ett IT-konsultbolag ingick jag i ledningsgruppen och såg rekryteringen från verksamhetens sida."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Search and candidate networks",
+        "sv": "Search och kandidatnätverk"
+      },
+      "quote": {
+        "en": "Actively source candidates through search and other channels, and build and maintain candidate networks.",
+        "sv": "Aktivt söka kandidater genom search och andra kanaler, samt bygga och underhålla kandidatnätverk."
+      },
+      "body": {
+        "en": "I have worked proactively with search, with LinkedIn Recruiter as my main tool. Through direct contact with candidates who were not actively looking for a new job, I built candidate shortlists for the assignments. In parallel I maintained a candidate pipeline ahead of upcoming needs. I kept in touch with candidates who did not fit one role but could fit the next.",
+        "sv": "Jag har arbetat proaktivt med search, med LinkedIn Recruiter som huvudverktyg. Genom direkt kontakt med kandidater som inte aktivt sökte nytt jobb byggde jag kandidatunderlag till uppdragen. Parallellt underhöll jag en kandidatpipeline inför kommande behov. Med kandidater som inte passade för en roll men kunde passa för nästa höll jag kontakten."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "A professional candidate experience",
+        "sv": "En professionell kandidatupplevelse"
+      },
+      "quote": {
+        "en": "Ensure a professional and positive candidate experience.",
+        "sv": "Säkerställa en professionell och positiv kandidatupplevelse."
+      },
+      "body": {
+        "en": "I have been the candidates' main point of contact throughout the process, responsible for prompt and clear feedback. I coordinated the interviews and handled the communication with everyone involved. I worked continuously in ATS systems to keep the candidate data accurate throughout the process. It matters to me that a candidate who does not go further also gets a clear and respectful answer.",
+        "sv": "Jag har varit kandidaternas huvudsakliga kontaktperson genom hela processen, med ansvar för snabb och tydlig återkoppling. Jag koordinerade intervjuerna och skötte kommunikationen med alla inblandade. I ATS-systemen arbetade jag löpande för att hålla kandidatdatan korrekt genom hela processen. Det är viktigt för mig att även den som inte går vidare får ett tydligt och respektfullt besked."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Service work as a basis for meeting candidates",
+        "sv": "Servicearbete som grund i mötet med kandidater"
+      },
+      "quote": {
+        "en": "A merit: earlier service-oriented work. The focus is on recruiting skilled workers in industry, production, warehouse and logistics.",
+        "sv": "Meriterande: tidigare serviceinriktat arbete. Fokus ligger på kollektivrekrytering inom industri, produktion, lager och logistik."
+      },
+      "body": {
+        "en": "My recruitments have mainly been for roles in IT and technology. Before I started working with recruitment, I worked for ten years in restaurants and for five years in customer service and store sales at a telecom operator. Those were jobs with shifts, a high pace and the customer in front of me. I have worked in jobs away from a desk myself, and I bring that understanding to my meetings with candidates in production, warehouse and logistics.",
+        "sv": "Mina rekryteringar har främst gällt roller inom IT och teknik. Innan jag började arbeta med rekrytering arbetade jag i tio år inom restaurang och i fem år med kundservice och butiksförsäljning hos en telekomoperatör. Det var arbeten med skift, högt tempo och kunden framför mig. Jag har själv arbetat i yrken där man inte sitter vid ett skrivbord, och den förståelsen tar jag med mig i mötet med kandidater inom produktion, lager och logistik."
+      },
+      "roles": [
+        { "en": "First Line Support / Store Sales", "sv": "First Line Support / butikssäljare" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Education, languages and driving licence",
+        "sv": "Utbildning, språk och körkort"
+      },
+      "quote": {
+        "en": "A university education in HR, personnel science, economics or another relevant field. Very good Swedish and English, good knowledge of Office and a B driving licence.",
+        "sv": "Högskoleutbildning inom HR, personalvetenskap, ekonomi eller annat relevant område. Mycket goda kunskaper i svenska och engelska, goda kunskaper i Office samt B-körkort."
+      },
+      "body": {
+        "en": "I have a bachelor's degree in behavioural science, 180 credits, from Umeå University. The degree covered how people and groups function in organisations, with a focus on IT environments. Swedish is my native language and I speak and write fluent English. I am used to working in Office 365, and I hold a B driving licence.",
+        "sv": "Jag har en kandidatexamen i beteendevetenskap, 180 hp, från Umeå universitet. Utbildningen handlade om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer. Svenska är mitt modersmål och jag talar och skriver flytande engelska. Jag är van att arbeta i Office 365 och har B-körkort."
+      }
+    }
+  ],
+
+  "rolesStat": 3,
+
+  "text": {
+    ".nav-links li:nth-child(2) a": { "en": "How I match", "sv": "Hur jag matchar" },
+    ".nav-mobile a:nth-child(2)": { "en": "How I match", "sv": "Hur jag matchar" },
+
+    "#top .meta-row > span:last-child": {
+      "en": "Recruitment since 2020",
+      "sv": "Rekrytering sedan 2020"
+    },
+    "#top .stat-num": ["~5", "AI", "20+"],
+    "#top .stat-label": [
+      { "en": "Years of recruitment at consulting and recruitment companies", "sv": "År med rekrytering i konsult- och rekryteringsbolag" },
+      { "en": "AI-native, with my own recruitment tools, one of them built on Teamtailor", "sv": "AI-native, med egna rekryteringsverktyg, varav ett byggt på Teamtailor" },
+      { "en": "Different job titles I have recruited for", "sv": "Olika befattningar jag har rekryterat till" }
+    ],
+
+    ".ask-title": {
+      "en": "Ask about my recruitment experience",
+      "sv": "Fråga om min rekryteringserfarenhet"
+    },
+    "#ask-chips .ask-chip": [
+      { "en": "How has he run a recruitment process from start to finish?", "sv": "Hur har han drivit en rekrytering från start till mål?" },
+      { "en": "How has he worked with Teamtailor and AI?", "sv": "Hur har han arbetat med Teamtailor och AI?" },
+      { "en": "How does he work with the candidate experience?", "sv": "Hur arbetar han med kandidatupplevelsen?" }
+    ],
+
+    "#about .sec-title": { "en": "Recruitment with service as a basis", "sv": "Rekrytering med service som grund" },
+    "#about .about-quote": {
+      "en": "Every candidate should feel well treated, whether the answer is yes or no.",
+      "sv": "Varje kandidat ska känna sig väl bemött, oavsett om svaret blir ja eller nej."
+    },
+    "#about .about-body": [
+      {
+        "en": "Over the past five years I have worked with recruitment at consulting and recruitment companies in Gothenburg. I have run the processes myself, from the first conversation with the hiring manager to the candidate who starts. Often several recruitments have been running at the same time, with clients who needed an answer quickly.",
+        "sv": "Under de senaste fem åren har jag arbetat med rekrytering i konsult- och rekryteringsbolag i Göteborg. Jag har drivit processerna själv, från det första samtalet med den rekryterande chefen till kandidaten som börjar. Ofta har flera rekryteringar varit igång samtidigt, med kunder som behövde besked snabbt."
+      },
+      {
+        "en": "Before I started recruiting, I was an education manager at a vocational college in IT. There I matched the programmes against what the companies needed and coached 100 students ahead of their transition to working life. I then developed HR course content at a Nordic HR tech company.",
+        "sv": "Innan jag började rekrytera var jag utbildningsledare på en yrkeshögskola inom IT. Där matchade jag utbildningarna mot företagens behov och coachade 100 studerande inför övergången till arbetslivet. Därefter utvecklade jag kursinnehåll inom HR i ett nordiskt HR-techbolag."
+      },
+      {
+        "en": "I work in a structured way and keep track of many processes at once. I like testing new ways of working, and several of my AI tools started as an attempt to save time in a step of the recruitment. I work best in a team where we share what we learn and develop the ways of working together.",
+        "sv": "Jag arbetar strukturerat och håller ordning på många processer samtidigt. Nya arbetssätt testar jag gärna, och flera av mina AI-verktyg började som ett försök att spara tid i ett moment av rekryteringen. Jag arbetar bäst i ett team där vi delar med oss av det vi lär oss och utvecklar arbetssätten tillsammans."
+      }
+    ],
+    "#about .brings-list li": [
+      { "en": "Independent responsibility for the whole process", "sv": "Självständigt ansvar för hela processen" },
+      { "en": "Structure across many parallel processes", "sv": "Struktur i många parallella processer" },
+      { "en": "Teamtailor and my own AI tools", "sv": "Teamtailor och egna AI-verktyg" },
+      { "en": "A professional candidate experience", "sv": "En professionell kandidatupplevelse" },
+      { "en": "An understanding of jobs with shifts and a high pace", "sv": "Förståelse för yrken med skift och högt tempo" }
+    ],
+
+    "#built .sec-lead": {
+      "en": "The first section shows what I built with colleagues at work, among them the workflows in Teamtailor. The second shows tools I have developed myself with AI, among them an agentic layer on Teamtailor and Recruitment OS.",
+      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat arbetsflödena i Teamtailor. Den andra visar verktyg jag själv har utvecklat med AI, bland dem ett agentiskt lager på Teamtailor och Recruitment OS."
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-cat": {
+      "en": "AI agents · Teamtailor",
+      "sv": "AI-agenter · Teamtailor"
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-title": {
+      "en": "An agentic layer on top of Teamtailor",
+      "sv": "Ett agentiskt lager ovanpå Teamtailor"
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-sum": {
+      "en": "Agents support the candidate communication in Teamtailor, while every decision is made by the recruiter.",
+      "sv": "Agenter stöttar kandidatkommunikationen i Teamtailor, medan alla beslut fattas av rekryteraren."
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-text": {
+      "en": "An agentic layer on top of Teamtailor that handles parts of the candidate communication. Agents in the background book interviews and remind the recruiter of feedback that needs to go out to candidates. In a visual cockpit the recruiter sees what the agents have done and what is waiting. The assessment builds on Recruitment OS, where the recruiter scores each competency with a written motivation.",
+      "sv": "Ett agentiskt lager ovanpå Teamtailor som hanterar delar av kandidatkommunikationen. Agenter i bakgrunden bokar intervjuer och påminner rekryteraren om återkoppling som ska skickas till kandidaterna. I en visuell cockpit ser rekryteraren vad agenterna har gjort och vad som väntar. Bedömningen bygger på Recruitment OS, där rekryteraren sätter betyg per kompetens med en motivering."
+    },
+
+    "#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) .built-title": {
+      "en": "Introducing Teamtailor",
+      "sv": "Införandet av Teamtailor"
+    },
+    "#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) .built-text": {
+      "en": "I led the introduction of Teamtailor and developed the workflows, from how a role was opened to how candidates moved through the process and who did what along the way. It made the recruitment work easier to follow for everyone involved.",
+      "sv": "Jag ledde införandet av Teamtailor och utvecklade arbetsflödena, från hur en roll öppnades till hur kandidater rörde sig genom processen och vem som gjorde vad längs vägen. Det gjorde rekryteringsarbetet lättare att följa för alla inblandade."
+    },
+
+    "#experience .sec-lead": {
+      "en": "All my positions have been in Gothenburg. Recruitment was a main task in three of the roles, all at consulting and recruitment companies.",
+      "sv": "Samtliga tjänster har varit i Göteborg. Rekrytering var en huvuduppgift i tre av rollerna, samtliga i konsult- och rekryteringsbolag."
+    },
+    "#experience .job:nth-of-type(1) .job-bullets li": [
+      { "en": "Managed full-cycle recruitment processes, from needs analysis to final selection, across multiple roles, varying from developers to engineers", "sv": "Drev fullständiga rekryteringsprocesser, från behovsanalys till slutligt urval, över flera olika roller, från utvecklare till ingenjörer" },
+      { "en": "Wrote and published job ads based on client needs, ensuring clarity and relevance", "sv": "Skrev och publicerade jobbannonser utifrån kundens behov, med fokus på tydlighet och relevans" },
+      { "en": "Proactively sourced and engaged candidates, maintaining a strong talent pipeline", "sv": "Sökte och engagerade kandidater proaktivt och underhöll en stark kandidatpipeline" },
+      { "en": "Acted as main point of contact for candidates, ensuring a professional, responsive, and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell, responsiv och engagerande kandidatupplevelse" },
+      { "en": "Advised hiring managers on recruitment processes, timelines, and candidate evaluation", "sv": "Rådgav rekryterande chefer kring rekryteringsprocesser, tidplaner och kandidatutvärdering" },
+      { "en": "Coordinated and structured interview processes, including scheduling, preparation, and stakeholder communication", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+      { "en": "Worked continuously in ATS systems to manage candidate data and ensure accuracy throughout the process", "sv": "Arbetade löpande i ATS-system för att hantera kandidatdata och säkerställa korrekthet genom hela processen" },
+      { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+    ],
+    "#experience .job:nth-of-type(3) .job-desc": {
+      "en": "Responsible for recruiting IT consultants and matching them against the clients' assignments, along with ongoing HR support in a fast-paced consulting environment.",
+      "sv": "Ansvarig för rekrytering och matchning av IT-konsulter mot kundernas uppdrag, samt löpande HR-stöd i en snabbrörlig konsultmiljö."
+    },
+    "#experience .job:nth-of-type(3) .job-bullets li": [
+      { "en": "Managed recruitment processes for IT consultants, ensuring accurate competence matching", "sv": "Drev rekryteringsprocesser för IT-konsulter och säkerställde träffsäker kompetensmatchning" },
+      { "en": "Managed multiple parallel processes in a fast-paced environment", "sv": "Hanterade flera parallella processer i en snabbrörlig miljö" },
+      { "en": "Built candidate shortlists from the clients' competence needs and presented candidates against the assignments", "sv": "Byggde kandidatunderlag utifrån kundernas kompetensbehov och presenterade kandidater mot uppdragen" },
+      { "en": "Coordinated communication between clients and candidates throughout the hiring process", "sv": "Koordinerade kommunikationen mellan kunder och kandidater genom hela rekryteringsprocessen" },
+      { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" },
+      { "en": "Designed structured onboarding processes to improve engagement and retention", "sv": "Utformade strukturerade onboardingprocesser för att öka engagemang och retention" }
+    ],
+    "#experience .job:nth-of-type(4) .job-desc": {
+      "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of Teamtailor, with HR-related responsibility for a consultant group of 15+ people.",
+      "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av Teamtailor, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+    },
+    "#experience .job:nth-of-type(4) .job-bullets li": [
+      { "en": "Managed recruitment processes end to end for IT consultants working as trainers, from screening and interviewing to onboarding of new employees", "sv": "Drev rekryteringsprocesser från början till slut för IT-konsulter i utbildaruppdrag, från screening och intervjuer till onboarding av nyanställda" },
+      { "en": "Led the introduction of Teamtailor and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av Teamtailor och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
+      { "en": "Led the company's talent acquisition strategy, including employer branding and process optimisation", "sv": "Ledde bolagets talent acquisition-strategi, inklusive employer branding och processoptimering" },
+      { "en": "Held HR-related responsibility for a consultant group of 15+ people and planned the consultants' schedules around their assignments", "sv": "Hade HR-relaterat ansvar för en konsultgrupp på 15+ personer och planerade konsulternas scheman utifrån uppdragen" },
+      { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+      { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" },
+      { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" },
+      { "en": "Helped shape an internal Learning Management System (LMS) from the start, which was later sold as a product to other companies", "sv": "Var med från start och utformade ett internt Learning Management System (LMS), som senare såldes som produkt till andra bolag" }
+    ],
+
+    "#education .sec-title": { "en": "Education and skills", "sv": "Utbildning och kompetens" },
+    "#education .edu-card .edu-desc": [
+      {
+        "en": "A bachelor's degree in behavioural science, 180 credits, with a focus on IT environments.",
+        "sv": "Kandidatexamen i beteendevetenskap, 180 hp, med inriktning mot IT-miljöer."
+      },
+      {
+        "en": "Certification in education management for vocational higher education, focused on pedagogical planning and course design.",
+        "sv": "Certifiering i utbildningsledning för yrkeshögskolan, med fokus på pedagogisk planering och kursdesign."
+      }
+    ],
+    "#education .callout-label": { "en": "Behavioural science", "sv": "Beteendevetenskap" },
+    "#education .callout-title": { "en": "A grounding for candidate assessment", "sv": "En grund för kandidatbedömning" },
+    "#education .callout-text": {
+      "en": "The degree gave me a theoretical basis for structured interviews and for assessing behaviour against defined competencies. I use it in every interview, together with a competency-based way of working.",
+      "sv": "Utbildningen gav mig en teoretisk grund för strukturerade intervjuer och för att bedöma beteenden mot definierade kompetenser. Jag använder den i varje intervju, tillsammans med ett kompetensbaserat arbetssätt."
+    },
+    "#education .tool-group:nth-of-type(1) .pill": [
+      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+      { "en": "Search & sourcing", "sv": "Search & sourcing" },
+      { "en": "Competency-based recruitment", "sv": "Kompetensbaserad rekrytering" },
+      { "en": "Candidate experience", "sv": "Kandidatupplevelse" },
+      { "en": "Consultant recruitment", "sv": "Konsultrekrytering" },
+      { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+      "Employer Branding",
+      { "en": "Communication", "sv": "Kommunikation" },
+      "People & Culture",
+      "HR",
+      { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" },
+      { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+      { "en": "Project Management", "sv": "Projektledning" },
+      "Learning & Development",
+      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" }
+    ],
+    "#education .tool-group:nth-of-type(2) .pill": [
+      "Teamtailor",
+      "LinkedIn Recruiter",
+      "Assessio",
+      "Office 365",
+      "Claude Code",
+      "Workbuster",
+      "Slack",
+      "Monday.com",
+      "Canva",
+      "Winningtemp"
+    ],
+    "#education .tool-group:nth-of-type(3) .pill": [
+      { "en": "Takes ownership of the whole process", "sv": "Tar ägarskap för hela processen" },
+      { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
+      { "en": "Service-minded in every candidate contact", "sv": "Servicemedveten i varje kandidatkontakt" },
+      { "en": "Close dialogue with hiring managers", "sv": "Nära dialog med rekryterande chefer" },
+      { "en": "Competency-based in assessment", "sv": "Kompetensbaserad i bedömningen" },
+      { "en": "Builds his own tools", "sv": "Bygger egna verktyg" },
+      { "en": "AI-native day to day", "sv": "AI-native i vardagen" }
+    ],
+    "#education .tool-group:nth-of-type(4) .pill": [
+      { "en": "Swedish, native", "sv": "Svenska, modersmål" },
+      { "en": "English, fluent", "sv": "Engelska, flytande" },
+      { "en": "Driving licence B", "sv": "B-körkort" }
+    ],
+    "#education .tool-group:nth-of-type(4) .tool-label": { "en": "Languages & driving licence", "sv": "Språk & körkort" },
+
+    "#personal .sec-title": { "en": "The person behind the application", "sv": "Personen bakom ansökan" },
+    "#personal .sec-lead": { "en": "A little about who I am outside work.", "sv": "Lite om vem jag är utanför jobbet." },
+
+    "#contact .contact-facts span": [
+      { "en": "Location: Gothenburg", "sv": "Ort: Göteborg" },
+      { "en": "Languages: Swedish & English", "sv": "Språk: svenska & engelska" },
+      { "en": "Education: BSc. Behavioural Science", "sv": "Utbildning: kand. beteendevetenskap" },
+      { "en": "Driving licence: B", "sv": "Körkort: B" }
+    ]
+  },
+
+  "cv": {
+    "linkPage": true,
+    "text": {
+      ".cv-card:has(.tool-label[data-sv=\"Expertisområden\"]) .pill": [
+        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+        { "en": "Search & sourcing", "sv": "Search & sourcing" },
+        { "en": "Competency-based recruitment", "sv": "Kompetensbaserad rekrytering" },
+        { "en": "Candidate experience", "sv": "Kandidatupplevelse" },
+        { "en": "Consultant recruitment", "sv": "Konsultrekrytering" },
+        { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+        "Employer Branding",
+        { "en": "Communication", "sv": "Kommunikation" },
+        "People & Culture",
+        "HR",
+        { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" },
+        { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+        { "en": "Project Management", "sv": "Projektledning" }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"System & verktyg\"]) .pill": [
+        "Teamtailor",
+        "LinkedIn Recruiter",
+        "Assessio",
+        "Office 365",
+        "Claude Code",
+        "Workbuster",
+        "Slack",
+        "Monday.com",
+        "Canva",
+        "Winningtemp"
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
+        { "en": "Takes ownership of the whole process", "sv": "Tar ägarskap för hela processen" },
+        { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
+        { "en": "Service-minded in every candidate contact", "sv": "Servicemedveten i varje kandidatkontakt" },
+        { "en": "Close dialogue with hiring managers", "sv": "Nära dialog med rekryterande chefer" },
+        { "en": "Builds his own tools", "sv": "Bygger egna verktyg" },
+        { "en": "AI-native day to day", "sv": "AI-native i vardagen" }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Språk\"]) .pill": [
+        { "en": "Swedish, native", "sv": "Svenska, modersmål" },
+        { "en": "English, fluent", "sv": "Engelska, flytande" },
+        { "en": "Driving licence B", "sv": "B-körkort" }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Språk\"]) .tool-label": { "en": "Languages & driving licence", "sv": "Språk & körkort" },
+      ".cv-card .edu-card:first-of-type .edu-desc": {
+        "en": "Bachelor's degree, 180 credits, on how people and groups function in organisations: a grounding for structured interviews and competency-based assessment.",
+        "sv": "Kandidatexamen, 180 hp, om hur människor och grupper fungerar i organisationer: en grund för strukturerade intervjuer och kompetensbaserad bedömning."
+      },
+      ".job:nth-of-type(1) .job-bullets li": [
+        { "en": "Managed full-cycle recruitment processes, from needs analysis to final selection, across multiple roles, varying from developers to engineers", "sv": "Drev fullständiga rekryteringsprocesser, från behovsanalys till slutligt urval, över flera olika roller, från utvecklare till ingenjörer" },
+        { "en": "Wrote and published job ads based on client needs, ensuring clarity and relevance", "sv": "Skrev och publicerade jobbannonser utifrån kundens behov, med fokus på tydlighet och relevans" },
+        { "en": "Proactively sourced and engaged candidates, maintaining a strong talent pipeline", "sv": "Sökte och engagerade kandidater proaktivt och underhöll en stark kandidatpipeline" },
+        { "en": "Acted as main point of contact for candidates, ensuring a professional, responsive, and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell, responsiv och engagerande kandidatupplevelse" },
+        { "en": "Advised hiring managers on recruitment processes, timelines, and candidate evaluation", "sv": "Rådgav rekryterande chefer kring rekryteringsprocesser, tidplaner och kandidatutvärdering" },
+        { "en": "Worked continuously in ATS systems to manage candidate data and ensure accuracy throughout the process", "sv": "Arbetade löpande i ATS-system för att hantera kandidatdata och säkerställa korrekthet genom hela processen" }
+      ],
+      ".job:nth-of-type(3) .job-desc": {
+        "en": "Responsible for recruiting IT consultants and matching them against the clients' assignments, along with ongoing HR support in a fast-paced consulting environment.",
+        "sv": "Ansvarig för rekrytering och matchning av IT-konsulter mot kundernas uppdrag, samt löpande HR-stöd i en snabbrörlig konsultmiljö."
+      },
+      ".job:nth-of-type(3) .job-bullets li": [
+        { "en": "Managed recruitment processes for IT consultants, ensuring accurate competence matching", "sv": "Drev rekryteringsprocesser för IT-konsulter och säkerställde träffsäker kompetensmatchning" },
+        { "en": "Managed multiple parallel processes in a fast-paced environment", "sv": "Hanterade flera parallella processer i en snabbrörlig miljö" },
+        { "en": "Built candidate shortlists from the clients' competence needs and presented candidates against the assignments", "sv": "Byggde kandidatunderlag utifrån kundernas kompetensbehov och presenterade kandidater mot uppdragen" },
+        { "en": "Coordinated communication between clients and candidates throughout the hiring process", "sv": "Koordinerade kommunikationen mellan kunder och kandidater genom hela rekryteringsprocessen" },
+        { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" }
+      ],
+      ".job:nth-of-type(4) .job-desc": {
+        "en": "Consultant manager and part of the management team at an IT consultancy, responsible for talent acquisition and the introduction of Teamtailor, with HR-related responsibility for a consultant group of 15+ people.",
+        "sv": "Konsultansvarig och del av ledningsgruppen i ett IT-konsultbolag, med ansvar för talent acquisition och införandet av Teamtailor, samt HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+      },
+      ".job:nth-of-type(4) .job-bullets li": [
+        { "en": "Managed recruitment processes end to end for IT consultants working as trainers, from screening and interviewing to onboarding of new employees", "sv": "Drev rekryteringsprocesser från början till slut för IT-konsulter i utbildaruppdrag, från screening och intervjuer till onboarding av nyanställda" },
+        { "en": "Led the introduction of Teamtailor and designed the workflows, from how a role was opened to how candidates moved through the process", "sv": "Ledde införandet av Teamtailor och utformade arbetsflödena, från hur en roll öppnades till hur kandidaterna rörde sig genom processen" },
+        { "en": "Led the company's talent acquisition strategy, including employer branding and process optimisation", "sv": "Ledde bolagets talent acquisition-strategi, inklusive employer branding och processoptimering" },
+        { "en": "Held HR-related responsibility for a consultant group of 15+ people and planned the consultants' schedules around their assignments", "sv": "Hade HR-relaterat ansvar för en konsultgrupp på 15+ personer och planerade konsulternas scheman utifrån uppdragen" },
+        { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" }
+      ],
+      ".job:nth-of-type(6) .job-desc": {
+        "en": "Customer service and sales in first line support and in store, a service job with a high pace and many customer meetings every day, where I also supported the onboarding of new colleagues.",
+        "sv": "Kundservice och försäljning i first line support och i butik, ett serviceyrke med högt tempo och många kundmöten varje dag, där jag även stöttade onboardingen av nya medarbetare."
+      },
+      ".job:nth-of-type(6) .job-bullets li": [
+        { "en": "Worked with customer service by phone, chat and email, and with customers in store", "sv": "Arbetade med kundservice via telefon, chatt och mejl samt med kunder i butik" },
+        { "en": "Supported the onboarding of new employees through coaching and by taking part in recruitment", "sv": "Stöttade onboardingen av nya medarbetare genom coachning och deltagande i rekrytering" },
+        { "en": "Contributed to improved knowledge sharing and ways of working within support", "sv": "Bidrog till förbättrad kunskapsdelning och förbättrade arbetssätt inom supporten" },
+        { "en": "Developed strong communication and problem-solving skills", "sv": "Utvecklade en stark kommunikativ förmåga och problemlösningsförmåga" }
+      ]
+    }
+  }
+}
