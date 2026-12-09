@@ -339,12 +339,12 @@
       "Winningtemp"
     ],
     "#education .tool-group:nth-of-type(3) .pill": [
-      { "en": "Advisory to managers and stakeholders", "sv": "Rådgivande mot chefer och intressenter" },
-      { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" },
-      { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+      { "en": "Advises and challenges managers", "sv": "Rådgivande och utmanande mot chefer" },
+      { "en": "Competency-based in assessments", "sv": "Kompetensbaserad i bedömningar" },
+      { "en": "Structured and thorough", "sv": "Strukturerad och noggrann" },
       { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
-      { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
-      { "en": "Builds from zero", "sv": "Bygger från noll" }
+      { "en": "AI as a support for equal assessment", "sv": "AI som stöd för likvärdig bedömning" },
+      { "en": "Follows up and improves processes", "sv": "Följer upp och förbättrar processer" }
     ],
 
     "#personal .sec-title": { "en": "The person behind the application", "sv": "Personen bakom ansökan" },
@@ -395,12 +395,12 @@
         "Canva"
       ],
       ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
-        { "en": "Advisory to managers and stakeholders", "sv": "Rådgivande mot chefer och intressenter" },
-        { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" },
-        { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+        { "en": "Advises and challenges managers", "sv": "Rådgivande och utmanande mot chefer" },
+        { "en": "Competency-based in assessments", "sv": "Kompetensbaserad i bedömningar" },
+        { "en": "Structured and thorough", "sv": "Strukturerad och noggrann" },
         { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
-        { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
-        { "en": "Builds from zero", "sv": "Bygger från noll" }
+        { "en": "AI as a support for equal assessment", "sv": "AI som stöd för likvärdig bedömning" },
+        { "en": "Follows up and improves processes", "sv": "Följer upp och förbättrar processer" }
       ],
       ".job:nth-of-type(1) .job-bullets li": [
         { "en": "Advisor to hiring managers through the whole recruitment process, from needs analysis to hire", "sv": "Rådgivare till rekryterande chefer genom hela rekryteringsprocessen, från behovsanalys till anställning" },
