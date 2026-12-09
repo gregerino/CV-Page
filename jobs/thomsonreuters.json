@@ -1,0 +1,495 @@
+{
+  "company": "Thomson Reuters",
+  "roleName": "Customer Success Manager, e-invoicing",
+
+  "eyebrow": {
+    "en": "Application · Customer Success Manager, e-invoicing · Thomson Reuters",
+    "sv": "Ansökan · Customer Success Manager, e-fakturering · Thomson Reuters"
+  },
+  "role": {
+    "en": "Helping people get started with something new and get value from it",
+    "sv": "Jag hjälper människor att komma igång med något nytt och få ut värde av det"
+  },
+  "lead": {
+    "en": "Since 2020 I have mostly worked in client-facing consulting roles in Gothenburg, as an advisor to managers and decision-makers at the companies I worked with. Before that I led vocational IT programmes, where I onboarded and trained students and drove the programmes towards set targets. I hold a bachelor's degree in behavioural science with a focus on IT environments. I am interested in software and build my own tools with AI.",
+    "sv": "Sedan 2020 har jag främst arbetat i kundnära konsultroller i Göteborg, som rådgivare till chefer och beslutsfattare hos de bolag jag arbetat med. Innan dess ledde jag yrkeshögskoleutbildningar inom IT, där jag introducerade och utbildade studerande och drev utbildningarna mot uppsatta resultatmål. Jag har en kandidatexamen i beteendevetenskap med inriktning mot IT-miljöer. Jag är intresserad av mjukvara och bygger egna verktyg med AI."
+  },
+  "cta": {
+    "en": "See how my experience matches the role",
+    "sv": "Se hur min erfarenhet matchar rollen"
+  },
+
+  "matchEyebrow": { "en": "How I match", "sv": "Hur jag matchar" },
+  "matchTitle": {
+    "en": "What the role asks for",
+    "sv": "Det rollen efterfrågar"
+  },
+  "matchLead": {
+    "en": "The role is about making sure customers of ONESOURCE Pagero get started with the product and get value from it over time. Below are the responsibilities and requirements in the ad, together with my experience in each area.",
+    "sv": "Rollen handlar om att kunderna till ONESOURCE Pagero kommer igång med produkten och får ut värde av den över tid. Nedan följer annonsens ansvarsområden och krav, tillsammans med min erfarenhet inom respektive område."
+  },
+
+  "points": [
+    {
+      "title": {
+        "en": "Onboarding and training",
+        "sv": "Onboarding och utbildning"
+      },
+      "quote": {
+        "en": "Lead onboarding and training so that customers reach value quickly.",
+        "sv": "Leda onboarding och utbildning så att kunderna snabbt når värde."
+      },
+      "body": {
+        "en": "As an education manager at a vocational IT college I was responsible for a class of 30 students, and I coached and guided 100 students ahead of working life. In an IT consultancy I designed and ran a structured onboarding for new hires, and I held trainings and workshops for internal and external participants. At a Nordic HR tech company I developed and improved course content within HR together with subject matter experts. On my own I have built an onboarding platform where a new hire follows a plan for the first two weeks. I have also developed Role for Growth, a training method where a team practises a real challenge through roleplay and then follows up over six weeks.",
+        "sv": "Som utbildningsledare på en yrkeshögskola inom IT ansvarade jag för en klass på 30 studerande, och jag coachade och vägledde 100 studerande inför arbetslivet. I ett IT-konsultbolag utformade och genomförde jag en strukturerad onboarding för nyanställda, och jag höll utbildningar och workshops för interna och externa deltagare. I ett nordiskt HR-techbolag utvecklade och förbättrade jag kursinnehåll inom HR tillsammans med ämnesexperter. På egen hand har jag byggt en onboardingplattform där en nyanställd följer en plan för sina två första veckor. Jag har också tagit fram Role for Growth, en utbildningsmetod där ett team övar på en verklig utmaning genom rollspel och därefter följer upp under sex veckor."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Course Developer", "sv": "Kursutvecklare" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Long-term relationships with decision-makers",
+        "sv": "Långsiktiga relationer med beslutsfattare"
+      },
+      "quote": {
+        "en": "Build trusted, long-term relationships with key stakeholders at multiple levels.",
+        "sv": "Bygga förtroendefulla, långsiktiga relationer med nyckelpersoner på flera nivåer."
+      },
+      "body": {
+        "en": "Since 2020 I have worked in client-facing roles at three consulting companies, where I was an advisor to managers and decision-makers at the clients. Each assignment started with understanding what the client needed. I then kept an ongoing dialogue with the client through the whole assignment and reported back along the way. With several clients the relationship continued over many assignments. In an IT consulting firm I gave the consultants ongoing support and designed a structured onboarding to improve engagement and retention.",
+        "sv": "Sedan 2020 har jag arbetat i kundnära roller i tre konsultbolag, där jag var rådgivare till chefer och beslutsfattare hos kunderna. Varje uppdrag inleddes med att förstå vad kunden behövde. Därefter förde jag en löpande dialog med kunden genom hela uppdraget och återkopplade under arbetets gång. Med flera kunder fortsatte samarbetet över många uppdrag. I ett IT-konsultföretag gav jag konsulterna löpande stöd och utformade en strukturerad onboarding för att öka engagemang och retention."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Adoption starts with behaviour",
+        "sv": "Användning börjar med beteende"
+      },
+      "quote": {
+        "en": "Monitor usage and adoption, identify barriers and drive feature use and customer health.",
+        "sv": "Följa användning och adoption, identifiera hinder och driva användningen av funktioner och kundens hälsa."
+      },
+      "body": {
+        "en": "My bachelor's degree is in behavioural science with a focus on IT environments. In practice I studied how people act around technology, and what makes them take up a new system or leave it aside. When a customer is slow to use a product, the cause is often that the people there need to change how they work. I want to bring that perspective to finding out what holds a customer back, and to planning the steps that help them move forward.",
+        "sv": "Min kandidatexamen är i beteendevetenskap med inriktning mot IT-miljöer. I praktiken studerade jag hur människor agerar kring teknik, och vad som får dem att ta till sig ett nytt system eller låta bli. När en kund är långsam med att använda en produkt beror det ofta på att människorna där behöver ändra hur de arbetar. Det perspektivet vill jag använda för att ta reda på vad som håller en kund tillbaka, och för att planera de steg som hjälper kunden vidare."
+      }
+    },
+    {
+      "title": {
+        "en": "Five years of consulting and client-facing work",
+        "sv": "Fem år av konsultarbete och kundnära roller"
+      },
+      "quote": {
+        "en": "3–5 years of experience in Customer Success, Account Management, Consulting or another client-facing role.",
+        "sv": "3–5 års erfarenhet av Customer Success, Account Management, konsultroller eller annan kundnära roll."
+      },
+      "body": {
+        "en": "My titles have been recruitment consultant, business manager and consultant manager, and in each of those roles I worked directly with clients. I advised the clients' managers and stayed in contact with them until the assignment was finished. I have had client contact and led projects in every role I have had. Before that I worked for several years at a telecom operator, in first line support and store sales, with customer service by phone, chat and email. I also have ten years in the restaurant industry, with the customer right in front of me.",
+        "sv": "Mina titlar har varit rekryteringskonsult, affärsansvarig och konsultansvarig, och i var och en av de rollerna arbetade jag direkt med kunder. Jag rådgav kundernas chefer och höll kontakten med dem tills uppdraget var slutfört. Jag har haft kundkontakt och lett projekt i alla roller jag haft. Innan dess arbetade jag i flera år hos en telekomoperatör, i first line support och butiksförsäljning, med kundservice via telefon, chatt och mejl. Jag har dessutom tio år inom restaurangbranschen, med kunden direkt framför mig."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "SaaS from the user's side and the builder's",
+        "sv": "SaaS från både användarens och byggarens håll"
+      },
+      "quote": {
+        "en": "An interest in technology and software, and eagerness to learn new products.",
+        "sv": "Intresse för teknik och mjukvara, och vilja att lära sig nya produkter."
+      },
+      "body": {
+        "en": "I have been an advanced user of the recruitment systems Teamtailor and Workbuster. In an IT consultancy I led the introduction of Teamtailor and designed the workflows in it, so that colleagues could work in the system from the start. I use AI every day and build my own tools with Claude Code, among them Recruitment OS, an onboarding platform and an intranet. That has given me a picture of how a SaaS product looks to the person using it and to the person building it. I learn new systems quickly and like to find out how they can be used in practice.",
+        "sv": "Jag har varit avancerad användare av rekryteringssystemen Teamtailor och Workbuster. I ett IT-konsultbolag ledde jag införandet av Teamtailor och utformade arbetsflödena i systemet, så att kollegorna kunde arbeta i det från start. Jag använder AI dagligen och bygger egna verktyg med Claude Code, bland annat Recruitment OS, en onboardingplattform och ett intranät. Det har gett mig en bild av hur en SaaS-produkt ser ut för den som använder den och för den som bygger den. Jag lär mig nya system snabbt och tar gärna reda på hur de kan användas i praktiken."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" }
+      ]
+    },
+    {
+      "title": {
+        "en": "The customer's voice in product development",
+        "sv": "Kundens röst i produktutvecklingen"
+      },
+      "quote": {
+        "en": "Act as the voice of the customer and feed insights into product development and the roadmap.",
+        "sv": "Vara kundens röst och föra in insikter i produktutvecklingen och roadmapen."
+      },
+      "body": {
+        "en": "I have tested Recruitment OS in a real organisation's recruitment process. I collected feedback from the people who used it and improved the tool based on what they told me. That gave me practice in turning what users say into concrete changes in a product. As an education manager I worked in a similar way with the labour market and matched the content of the programmes to what the companies needed.",
+        "sv": "Jag har testat Recruitment OS i en verklig organisations rekryteringsprocess. Jag samlade in feedback från dem som använde verktyget och förbättrade det utifrån det de berättade. Det gav mig vana att omsätta det användare säger i konkreta förändringar i en produkt. Som utbildningsledare arbetade jag på ett liknande sätt med arbetsmarknaden och matchade utbildningarnas innehåll mot det företagen behövde."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Working across functions",
+        "sv": "Samarbete över funktioner"
+      },
+      "quote": {
+        "en": "Work well in cross-functional teams, together with Sales, Product, Marketing and other teams.",
+        "sv": "Arbeta väl i tvärfunktionella team, tillsammans med Sales, Product, Marketing och andra team."
+      },
+      "body": {
+        "en": "In an IT consultancy I was part of the management team. There I worked with colleagues across the company on an internal LMS, a career programme for junior talent and the framework for systematic work environment management. As an education manager I ran the programmes' steering group work and built partnerships with companies and external stakeholders. In recruitment I coordinated the communication between the client and the candidate through every process.",
+        "sv": "I ett IT-konsultbolag ingick jag i ledningsgruppen. Där arbetade jag med kollegor i hela bolaget med ett internt LMS, ett karriärprogram för juniora talanger och ramverket för det systematiska arbetsmiljöarbetet. Som utbildningsledare drev jag utbildningarnas ledningsgruppsarbete och byggde partnerskap med företag och externa intressenter. I rekryteringen koordinerade jag kommunikationen mellan kund och kandidat genom varje process."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Follow-up against targets and external requirements",
+        "sv": "Uppföljning mot mål och krav utifrån"
+      },
+      "quote": {
+        "en": "Track success metrics and customer goals. Comfortable in a regulated, detail-oriented domain.",
+        "sv": "Följa upp framgångsmått och kundens mål. Trygg i en reglerad och detaljorienterad miljö."
+      },
+      "body": {
+        "en": "Higher vocational education is state-funded and comes with clear requirements from the responsible authority. As an education manager I drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education. I handled the admission of students and am a Certified Education Manager, a certification issued by the same agency. In an IT consultancy I worked with employment contracts and terminations under Swedish employment law, and I developed the framework for the company's systematic work environment management.",
+        "sv": "Yrkeshögskolan är statligt finansierad och har tydliga krav från ansvarig myndighet. Som utbildningsledare drev jag utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan. Jag höll i antagningen av studerande och är certifierad utbildningsledare genom samma myndighet. I ett IT-konsultbolag arbetade jag med anställningsavtal och uppsägningar enligt LAS, och jag tog fram ramverket för bolagets systematiska arbetsmiljöarbete."
+      },
+      "roles": [
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "A commercial eye",
+        "sv": "Ett kommersiellt öga"
+      },
+      "quote": {
+        "en": "Partner with Sales on renewals, upsell and cross-sell opportunities.",
+        "sv": "Samarbeta med Sales kring förnyelser, merförsäljning och korsförsäljning."
+      },
+      "body": {
+        "en": "I have sold services in my roles since 2020, about five years in total. Earlier, in store sales at a telecom operator, I worked against sales targets. I have carried out market analyses and taught a vocational higher education class in sales. In a Customer Success role I want to use that experience to see where a customer could get more out of the product, and to bring Sales in at the right time.",
+        "sv": "Jag har sålt tjänster i mina roller sedan 2020, totalt ca 5 år. Tidigare, i butiksförsäljning hos en telekomoperatör, arbetade jag mot säljmål. Jag har gjort marknadsanalyser och undervisat en YH-klass i försäljning. I en Customer Success-roll vill jag använda den erfarenheten för att se var en kund kan få ut mer av produkten, och för att ta in Sales vid rätt tillfälle."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Communication and presentation",
+        "sv": "Kommunikation och presentation"
+      },
+      "quote": {
+        "en": "Strong communication, presentation and stakeholder management skills.",
+        "sv": "God förmåga inom kommunikation, presentation och intressenthantering."
+      },
+      "body": {
+        "en": "I have held trainings and workshops for internal and external participants, among them training in gamification methodology. I have represented companies at trade fairs and customer events, for example as master of ceremonies. As a course developer I wrote and improved course material and planned conferences focused on participant value. In my recruitment roles I kept an ongoing dialogue with managers and candidates and reported back throughout each process. I write and present in both English and Swedish.",
+        "sv": "Jag har hållit utbildningar och workshops för interna och externa deltagare, bland annat utbildning i gamification-metodik. Jag har representerat bolag på mässor och kundevent, till exempel som konferencier. Som kursutvecklare skrev och förbättrade jag kursmaterial och planerade konferenser med fokus på deltagarvärde. I mina rekryteringsroller förde jag en löpande dialog med chefer och kandidater och återkopplade genom hela processen. Jag skriver och presenterar på både engelska och svenska."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Course Developer", "sv": "Kursutvecklare" },
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" }
+      ]
+    }
+  ],
+
+  "built": [
+    {
+      "group": "ai",
+      "icon": [
+        "M3 4h18v16H3z",
+        "M3 9h18",
+        "M8 9v11"
+      ],
+      "title": {
+        "en": "An intranet for internal information",
+        "sv": "Ett intranät för intern information"
+      },
+      "text": {
+        "en": "An intranet I have built, where internal information is gathered in one place and is easy to find.",
+        "sv": "Ett intranät som jag har byggt, där intern information samlas på ett ställe och är lätt att hitta."
+      }
+    }
+  ],
+
+  "text": {
+    ".nav-links li:nth-child(2) a": { "en": "How I match", "sv": "Hur jag matchar" },
+    ".nav-mobile a:nth-child(2)": { "en": "How I match", "sv": "Hur jag matchar" },
+
+    "#top .meta-row > span:last-child": {
+      "en": "Client-facing consulting roles since 2020",
+      "sv": "Kundnära konsultroller sedan 2020"
+    },
+    "#top .stat-num": [
+      { "en": "5 yrs", "sv": "5 år" },
+      "100",
+      { "en": "BSc", "sv": "Kand." }
+    ],
+    "#top .stat-label": [
+      { "en": "Client-facing consulting, as an advisor to managers at the client", "sv": "Kundnära konsultarbete, som rådgivare till chefer hos kunden" },
+      { "en": "Students I coached and guided ahead of working life", "sv": "Studerande som jag coachade och vägledde inför arbetslivet" },
+      { "en": "Behavioural science, with a focus on IT environments", "sv": "Beteendevetenskap med inriktning mot IT-miljöer" }
+    ],
+
+    ".ask-title": {
+      "en": "Ask about my experience of client work and training",
+      "sv": "Fråga om min erfarenhet av kundarbete och utbildning"
+    },
+    "#ask-chips .ask-chip": [
+      { "en": "How has he onboarded and trained people?", "sv": "Hur har han introducerat och utbildat människor?" },
+      { "en": "What has his client work looked like?", "sv": "Hur har hans kundarbete sett ut?" },
+      { "en": "How does he work with technology and AI?", "sv": "Hur arbetar han med teknik och AI?" }
+    ],
+
+    "#about .sec-title": { "en": "Close to the people I work for", "sv": "Nära dem jag arbetar för" },
+    "#about .about-quote": {
+      "en": "I like helping people get started with something new and get value from it.",
+      "sv": "Jag tycker om att hjälpa människor att komma igång med något nytt och få ut värde av det."
+    },
+    "#about .about-body": [
+      {
+        "en": "I studied behavioural science at Umeå University, with a focus on how people and groups act in IT environments. After graduating I became an education manager at a vocational college in IT, where I led programmes and supported the students on their way into the industry.",
+        "sv": "Jag läste beteendevetenskap vid Umeå universitet, med inriktning mot hur människor och grupper agerar i IT-miljöer. Efter examen blev jag utbildningsledare på en yrkeshögskola inom IT, där jag ledde utbildningar och stöttade de studerande på deras väg in i branschen."
+      },
+      {
+        "en": "Since 2020 I have mostly worked in consulting companies in Gothenburg, in roles where I advised managers at the clients and stayed close to them throughout each assignment. In between I spent almost a year developing course content at a Nordic HR tech company.",
+        "sv": "Sedan 2020 har jag främst arbetat i konsultbolag i Göteborg, i roller där jag var rådgivare till chefer hos kunderna och höll nära kontakt med dem genom varje uppdrag. Däremellan utvecklade jag kursinnehåll i knappt ett år i ett nordiskt HR-techbolag."
+      },
+      {
+        "en": "I have long been interested in technology and build my own tools with AI when something in the work can be done better. I get into new areas quickly. I started out in restaurants and telecom and have since moved into recruitment and into building software of my own.",
+        "sv": "Jag har länge intresserat mig för teknik och bygger egna verktyg med AI när något i arbetet kan göras bättre. Jag sätter mig snabbt in i nya områden. Jag började inom restaurang och telekom och har sedan gått vidare till rekrytering och till att bygga egen mjukvara."
+      }
+    ],
+    "#about .brings-list li": [
+      { "en": "Helping customers get started and see value early", "sv": "Att hjälpa kunder att komma igång och se värde tidigt" },
+      { "en": "Onboarding and training adapted to the people taking part", "sv": "Onboarding och utbildning anpassad efter deltagarna" },
+      { "en": "Long-term relationships with the people I work for", "sv": "Långsiktiga relationer med dem jag arbetar för" },
+      { "en": "Bringing what customers say back to the people who build the product", "sv": "Att föra det kunderna säger vidare till dem som bygger produkten" },
+      { "en": "Learning new products and technology", "sv": "Att lära mig nya produkter och ny teknik" }
+    ],
+
+    "#built .sec-lead": {
+      "en": "The first section shows what I built with colleagues at work, among them a structured onboarding and the workflows in a recruitment system. The second shows tools I have built on my own, with the training and onboarding tools first.",
+      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat en strukturerad onboarding och arbetsflödena i ett rekryteringssystem. Den andra visar verktyg jag har byggt på egen hand, med verktygen för utbildning och onboarding först."
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(1) .built-sum": {
+      "en": "Turns a requirement profile into structured interview material, so that managers recruiting for the same role assess the same things. Tested in a real organisation's recruitment process and improved from the users' feedback.",
+      "sv": "Gör om en kravprofil till ett strukturerat intervjuunderlag, så att chefer som rekryterar till samma roll bedömer samma saker. Testat i en verklig organisations rekryteringsprocess och förbättrat utifrån användarnas feedback."
+    },
+
+    "#experience .sec-lead": {
+      "en": "All my positions have been in Gothenburg. Under each role, the client work and the work with onboarding and training come first.",
+      "sv": "Samtliga tjänster har varit i Göteborg. Under varje roll står kundarbetet och arbetet med onboarding och utbildning först."
+    },
+    "#experience .job:nth-of-type(1) .job-bullets li": [
+      { "en": "Advised hiring managers at the clients on recruitment processes, timelines and candidate evaluation", "sv": "Rådgav kundernas rekryterande chefer kring rekryteringsprocesser, tidplaner och kandidatutvärdering" },
+      { "en": "Coordinated and structured interview processes, including scheduling, preparation and stakeholder communication", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+      { "en": "Acted as main point of contact for candidates, ensuring a professional and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell och engagerande kandidatupplevelse" },
+      { "en": "Managed full-cycle recruitment processes, from needs analysis to final selection, across multiple roles", "sv": "Drev fullständiga rekryteringsprocesser, från behovsanalys till slutligt urval, över flera olika roller" },
+      { "en": "Worked continuously in ATS systems to manage candidate data and ensure accuracy throughout the process", "sv": "Arbetade löpande i ATS-system för att hantera kandidatdata och säkerställa korrekthet genom hela processen" },
+      { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+    ],
+    "#experience .job:nth-of-type(2) .job-bullets li": [
+      { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+      { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+      { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" },
+      { "en": "Integrated market insights and research into training content", "sv": "Integrerade marknadsinsikter och forskning i utbildningsinnehållet" },
+      { "en": "Planned and ran conferences focused on participant value", "sv": "Planerade och genomförde konferenser med fokus på deltagarvärde" }
+    ],
+    "#experience .job:nth-of-type(3) .job-desc": {
+      "en": "Advisor to the clients' managers in the recruitment and matching of IT consultants, alongside ongoing support for the consultants.",
+      "sv": "Rådgivare till kundernas chefer vid rekrytering och matchning av IT-konsulter, med löpande stöd till konsulterna."
+    },
+    "#experience .job:nth-of-type(3) .job-bullets li": [
+      { "en": "Advised the clients' hiring managers on competence and candidate assessment", "sv": "Rådgav kundernas rekryterande chefer kring kompetens och bedömning av kandidater" },
+      { "en": "Coordinated communication between clients and candidates throughout the hiring process", "sv": "Koordinerade kommunikationen mellan kunder och kandidater genom hela rekryteringsprocessen" },
+      { "en": "Designed structured onboarding processes to improve engagement and retention", "sv": "Utformade strukturerade onboardingprocesser för att öka engagemang och retention" },
+      { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" },
+      { "en": "Managed recruitment processes for IT consultants, ensuring accurate competence matching", "sv": "Drev rekryteringsprocesser för IT-konsulter och säkerställde träffsäker kompetensmatchning" },
+      { "en": "Managed multiple parallel processes in a fast-paced environment", "sv": "Hanterade flera parallella processer i en snabbrörlig miljö" }
+    ],
+    "#experience .job:nth-of-type(4) .job-desc": {
+      "en": "Part of the management team at an IT consultancy, responsible for talent acquisition and with HR-related responsibility for a consultant group of 15+ people.",
+      "sv": "Del av ledningsgruppen i ett IT-konsultbolag, ansvarig för talent acquisition och med HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+    },
+    "#experience .job:nth-of-type(4) .job-bullets li": [
+      { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+      { "en": "Scheduled and delivered training internally and externally", "sv": "Schemalade och höll utbildningar internt och externt" },
+      { "en": "Created internal workshops and learning sessions, including gamification methodology training", "sv": "Skapade interna workshops och lärandetillfällen, inklusive utbildning i gamification-metodik" },
+      { "en": "Led the introduction of Teamtailor and designed the recruitment workflows", "sv": "Ledde införandet av Teamtailor och utformade rekryteringens arbetsflöden" },
+      { "en": "Helped shape and run an internal Learning Management System (LMS)", "sv": "Var med och utformade och förvaltade ett internt Learning Management System (LMS)" },
+      { "en": "Helped build a career development programme aimed at supporting junior talent into the IT industry", "sv": "Var med och byggde ett karriärutvecklingsprogram för att stötta juniora talanger in i IT-branschen" },
+      { "en": "Planned the consultants' schedules around their assignments", "sv": "Planerade konsulternas scheman utifrån deras uppdrag" },
+      { "en": "Managed recruitment processes end to end, from screening and interviewing to onboarding of new employees", "sv": "Drev rekryteringsprocesser från början till slut, från screening och intervjuer till onboarding av nyanställda" },
+      { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" }
+    ],
+    "#experience .job:nth-of-type(5) .job-bullets li": [
+      { "en": "Responsible for a class of 30 students", "sv": "Ansvarade för en klass på 30 studerande" },
+      { "en": "Coached and guided 100 students in their transition into working life", "sv": "Coachade och vägledde 100 studerande i övergången till arbetslivet" },
+      { "en": "Drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education", "sv": "Drev utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan" },
+      { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+      { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+      { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" },
+      { "en": "Scheduled the programmes' training courses", "sv": "Schemalade utbildningarnas kurser" },
+      { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+      { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+      { "en": "Improved internal communication flows and developed LMS structure", "sv": "Förbättrade interna kommunikationsflöden och utvecklade LMS-struktur" }
+    ],
+
+    "#education .sec-title": { "en": "Education", "sv": "Utbildning" },
+    "#education .edu-card .edu-desc": [
+      {
+        "en": "A bachelor's degree in behavioural science, 180 credits, about how people and groups function in organisations, with a focus on IT environments.",
+        "sv": "Kandidatexamen i beteendevetenskap, 180 hp, om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer."
+      },
+      {
+        "en": "Certification in education management for vocational higher education, issued by the Swedish National Agency for Higher Vocational Education, focused on pedagogical planning and course design.",
+        "sv": "Certifiering i utbildningsledning för yrkeshögskolan, utfärdad av Myndigheten för yrkeshögskolan, med fokus på pedagogisk planering och kursupplägg."
+      }
+    ],
+    "#education .callout-label": { "en": "Behavioural science", "sv": "Beteendevetenskap" },
+    "#education .callout-title": { "en": "People and technology", "sv": "Människor och teknik" },
+    "#education .callout-text": {
+      "en": "The programme looked at people and groups in IT environments. I have drawn on it when planning onboarding and training for people who are new to something.",
+      "sv": "Utbildningen handlade om människor och grupper i IT-miljöer. Jag har haft nytta av den när jag har planerat onboarding och utbildning för människor som är nya inför något."
+    },
+    "#education .tool-group:nth-of-type(1) .pill": [
+      { "en": "Communication", "sv": "Kommunikation" },
+      "Learning & Development",
+      { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
+      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
+      { "en": "Project Management", "sv": "Projektledning" },
+      { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+      "Learning Management Systems (LMS)",
+      "Gamification",
+      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+      { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+      "HR",
+      "People & Culture",
+      "Employer Branding",
+      { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" }
+    ],
+    "#education .tool-group:nth-of-type(3) .pill": [
+      { "en": "Close to customers over time", "sv": "Nära kunder över tid" },
+      { "en": "Advisory to managers and decision-makers", "sv": "Rådgivande mot chefer och beslutsfattare" },
+      { "en": "Pedagogical, helps people get started", "sv": "Pedagogisk, hjälper människor att komma igång" },
+      { "en": "Follows up against set goals", "sv": "Följer upp mot uppsatta mål" },
+      { "en": "Brings user feedback into the product", "sv": "För in användarnas feedback i produkten" },
+      { "en": "Quick to learn new technology", "sv": "Snabb att lära mig ny teknik" },
+      { "en": "AI-native day to day", "sv": "AI-native i vardagen" }
+    ],
+
+    "#personal .sec-title": { "en": "The person behind the application", "sv": "Personen bakom ansökan" },
+    "#personal .sec-lead": { "en": "A little about who I am outside work.", "sv": "Lite om vem jag är utanför jobbet." },
+
+    "#contact .contact-facts span": [
+      { "en": "Location: Gothenburg", "sv": "Ort: Göteborg" },
+      { "en": "Languages: Swedish & English", "sv": "Språk: svenska & engelska" },
+      { "en": "Education: BSc. Behavioural Science", "sv": "Utbildning: kand. beteendevetenskap" }
+    ]
+  },
+
+  "cv": {
+    "linkPage": true,
+    "text": {
+      ".edu-card .edu-desc": [
+        {
+          "en": "Bachelor's degree, 180 credits, about how people and groups function in organisations, with a focus on IT environments.",
+          "sv": "Kandidatexamen, 180 hp, om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer."
+        },
+        {
+          "en": "Certification in education management for vocational higher education, focused on pedagogical planning and course design.",
+          "sv": "Certifiering i utbildningsledning för yrkeshögskolan, med fokus på pedagogisk planering och kursupplägg."
+        }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Expertisområden\"]) .pill": [
+        { "en": "Communication", "sv": "Kommunikation" },
+        "Learning & Development",
+        { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
+        { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
+        { "en": "Project Management", "sv": "Projektledning" },
+        { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+        "Learning Management Systems (LMS)",
+        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+        { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+        "HR",
+        "People & Culture",
+        "Employer Branding"
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
+        { "en": "Close to customers over time", "sv": "Nära kunder över tid" },
+        { "en": "Advisory to managers and decision-makers", "sv": "Rådgivande mot chefer och beslutsfattare" },
+        { "en": "Pedagogical, helps people get started", "sv": "Pedagogisk, hjälper människor att komma igång" },
+        { "en": "Follows up against set goals", "sv": "Följer upp mot uppsatta mål" },
+        { "en": "Brings user feedback into the product", "sv": "För in användarnas feedback i produkten" },
+        { "en": "Quick to learn new technology", "sv": "Snabb att lära mig ny teknik" },
+        { "en": "AI-native day to day", "sv": "AI-native i vardagen" }
+      ],
+      ".job:nth-of-type(1) .job-bullets li": [
+        { "en": "Advised hiring managers at the clients on recruitment processes, timelines and candidate evaluation", "sv": "Rådgav kundernas rekryterande chefer kring rekryteringsprocesser, tidplaner och kandidatutvärdering" },
+        { "en": "Coordinated and structured interview processes, including scheduling, preparation and stakeholder communication", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+        { "en": "Acted as main point of contact for candidates, ensuring a professional and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell och engagerande kandidatupplevelse" },
+        { "en": "Managed full-cycle recruitment processes, from needs analysis to final selection, across multiple roles", "sv": "Drev fullständiga rekryteringsprocesser, från behovsanalys till slutligt urval, över flera olika roller" },
+        { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+      ],
+      ".job:nth-of-type(2) .job-bullets li": [
+        { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+        { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+        { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" },
+        { "en": "Integrated market insights and research into training content", "sv": "Integrerade marknadsinsikter och forskning i utbildningsinnehållet" }
+      ],
+      ".job:nth-of-type(3) .job-desc": {
+        "en": "Advisor to the clients' managers in the recruitment and matching of IT consultants, alongside ongoing support for the consultants.",
+        "sv": "Rådgivare till kundernas chefer vid rekrytering och matchning av IT-konsulter, med löpande stöd till konsulterna."
+      },
+      ".job:nth-of-type(3) .job-bullets li": [
+        { "en": "Advised the clients' hiring managers on competence and candidate assessment", "sv": "Rådgav kundernas rekryterande chefer kring kompetens och bedömning av kandidater" },
+        { "en": "Coordinated communication between clients and candidates throughout the hiring process", "sv": "Koordinerade kommunikationen mellan kunder och kandidater genom hela rekryteringsprocessen" },
+        { "en": "Designed structured onboarding processes to improve engagement and retention", "sv": "Utformade strukturerade onboardingprocesser för att öka engagemang och retention" },
+        { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" }
+      ],
+      ".job:nth-of-type(4) .job-desc": {
+        "en": "Part of the management team at an IT consultancy, responsible for talent acquisition and with HR-related responsibility for a consultant group of 15+ people.",
+        "sv": "Del av ledningsgruppen i ett IT-konsultbolag, ansvarig för talent acquisition och med HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+      },
+      ".job:nth-of-type(4) .job-bullets li": [
+        { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+        { "en": "Scheduled and delivered training internally and externally", "sv": "Schemalade och höll utbildningar internt och externt" },
+        { "en": "Created internal workshops and learning sessions, including gamification methodology training", "sv": "Skapade interna workshops och lärandetillfällen, inklusive utbildning i gamification-metodik" },
+        { "en": "Led the introduction of Teamtailor and designed the recruitment workflows", "sv": "Ledde införandet av Teamtailor och utformade rekryteringens arbetsflöden" },
+        { "en": "Helped shape and run an internal Learning Management System (LMS)", "sv": "Var med och utformade och förvaltade ett internt Learning Management System (LMS)" },
+        { "en": "Planned the consultants' schedules around their assignments", "sv": "Planerade konsulternas scheman utifrån deras uppdrag" },
+        { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" }
+      ],
+      ".job:nth-of-type(5) .job-bullets li": [
+        { "en": "Responsible for a class of 30 students", "sv": "Ansvarade för en klass på 30 studerande" },
+        { "en": "Coached and guided 100 students in their transition into working life", "sv": "Coachade och vägledde 100 studerande i övergången till arbetslivet" },
+        { "en": "Drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education", "sv": "Drev utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan" },
+        { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+        { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" },
+        { "en": "Scheduled the programmes' training courses", "sv": "Schemalade utbildningarnas kurser" }
+      ]
+    }
+  }
+}

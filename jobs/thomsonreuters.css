@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+
+/* Thomson Reuters — Customer Success Manager, e-invoicing (ONESOURCE Pagero)
+   Gothenburg, JREQ205845
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /thomsonreuters and by cv.html?job=thomsonreuters, from the head
+   script, so the page is drawn in these colours from the first frame.
+
+   The palette follows Thomson Reuters' identity on thomsonreuters.com:
+     #d64000  TR orange, the working colour     #b33600  orange, pressed
+     #212223  near-black, their dark bands and footer
+     #404040  dark grey body text               #666666  mid grey
+     #f5f5f5  light grey bands                  #ffffff  paper
+
+   Their type is Knowledge, which is not public. It is named first so it is
+   used where installed, then Source Sans 3, which is close in proportion,
+   then Arial. Corners are square or nearly so, and headings carry a short
+   orange rule, which is borrowed for the section titles here.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:            #ffffff;
+  --bg2:           #f5f5f5;
+  --bg3:           #e9e9e9;
+  --white:         #ffffff;
+
+  --border:        rgba(33,34,35,0.14);
+  --border-light:  rgba(33,34,35,0.08);
+  --border-strong: rgba(33,34,35,0.30);
+
+  --ink:           #212223;
+  --ink-mid:       #404040;
+  --ink-light:     #666666;
+  --ink-dim:       #8c8c8c;
+
+  /* The orange holds 4.6:1 on white, enough behind body text and on filled
+     buttons. The hover goes deeper. */
+  --amber:         #d64000;
+  --amber-light:   #b33600;
+
+  --accent-rgb:    214,64,0;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        255,255,255;
+
+  --shadow:        0 2px 6px rgba(33,34,35,0.08), 0 1px 3px rgba(33,34,35,0.05);
+  --shadow-sm:     0 1px 3px rgba(33,34,35,0.07);
+  --shadow-lg:     0 8px 34px rgba(33,34,35,0.12);
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(255,255,255,0.96) 0%,
+    rgba(245,245,245,0.93) 45%,
+    rgba(240,226,218,0.88) 75%,
+    rgba(230,200,184,0.84) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d64000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --radius:      4px;
+  --radius-lg:   6px;
+  --radius-pill: 999px;
+
+  --serif: 'Knowledge', 'Source Sans 3', Arial, Helvetica, sans-serif;
+  --sans:  'Knowledge', 'Source Sans 3', Arial, Helvetica, sans-serif;
+}
+
+.hero-name,
+.cv-name    { font-weight: 700; letter-spacing: -0.015em; }
+.sec-title,
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title { font-weight: 700; }
+
+/* The short orange rule under headings, as on their own pages. */
+.sec-title::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 0.6rem;
+  background: #d64000;
+}
+
+.nav { box-shadow: inset 0 -3px 0 #d64000; }
+
+.brand-dot {
+  background: #d64000;
+  box-shadow: none;
+}
+
+.timeline::before {
+  background: linear-gradient(to bottom, #d64000, rgba(33,34,35,0.25) 65%, transparent);
+}
+.job::before { border-color: #d64000; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   "How I match", on their near-black, with orange marks
+   ───────────────────────────────────────────────────────────────────────── */
+#match {
+  background: #212223;
+  border-top: 1px solid #212223;
+}
+#match .eyebrow   { color: #ff7a3d; }
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.75); }
+
+#match .card {
+  background: #ffffff;
+  border-color: rgba(255,255,255,0.10);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.30);
+}
+#match .point { border-top: 4px solid #d64000; }
+#match .point-num { color: #d64000; }
+
+/* Role for Growth (base card 8), the onboarding platform (base card 6) and
+   Recruitment OS (base card 1) lead the "built on my own" grid; the intranet
+   (the pack's card, appended as 9) follows. The featured cards sit at -1. */
+#built .built-grid:last-of-type .built-card:nth-of-type(8) { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9) { order: -2; }
+
+footer, .footer {
+  background: #212223;
+  color: rgba(255,255,255,0.80);
+}
+footer a, .footer a { color: #ffffff; }
+
+@media print {
+  .sec-title::after { display: none; }
+}
