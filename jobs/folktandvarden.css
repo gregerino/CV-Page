@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+
+/* Folktandvården Västra Götaland — HR-konsult med inriktning rekrytering
+   HR-enheten, Regionens Hus, Göteborg (ref. 2026/7203)
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /folktandvarden and by cv.html?job=folktandvarden, from the head
+   script, so the page is drawn in these colours from the first frame.
+
+   The palette is Västra Götalandsregionen's visual identity as Folktandvården
+   uses it on folktandvarden.vgregion.se:
+     #005b89  VGR blue, the working colour     #064b70  blue, pressed
+     #37474f  slate, their footer and dark bands
+     #121212  near-black headings               #6b5b55  warm grey-brown
+     #faf9f9  paper                             #f3f0ef  warm stone
+     #feb5a2  soft coral, the one warm note
+
+   Their type is VGR Sans, which is not public. It is named first so it is
+   used where installed, then Source Sans 3, which is close in proportion,
+   then Verdana, their own fallback. Corners are generously rounded (10px on
+   controls, 20px on cards), and the footer carries one large rounded corner
+   at the top right. That corner is borrowed for the "How I match" band.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:            #faf9f9;
+  --bg2:           #f3f0ef;
+  --bg3:           #e7e1df;
+  --white:         #ffffff;
+
+  --border:        rgba(0,91,137,0.18);
+  --border-light:  rgba(0,91,137,0.10);
+  --border-strong: rgba(55,71,79,0.30);
+
+  --ink:           #121212;
+  --ink-mid:       #37474f;
+  --ink-light:     #5b6870;
+  --ink-dim:       #8a9399;
+
+  /* VGR blue holds contrast behind body text and on filled buttons. The
+     hover goes deeper, the way their own buttons do. */
+  --amber:         #005b89;
+  --amber-light:   #064b70;
+
+  --accent-rgb:    0,91,137;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        250,249,249;
+
+  --shadow:        0 2px 6px rgba(18,18,18,0.08), 0 1px 3px rgba(18,18,18,0.05);
+  --shadow-sm:     0 1px 3px rgba(18,18,18,0.07);
+  --shadow-lg:     0 8px 34px rgba(18,18,18,0.10);
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(250,249,249,0.96) 0%,
+    rgba(243,240,239,0.93) 40%,
+    rgba(215,228,236,0.88) 70%,
+    rgba(173,200,214,0.84) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23005b89' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --radius:      10px;
+  --radius-lg:   20px;
+  --radius-pill: 999px;
+
+  --serif: 'VGR Sans', 'Source Sans 3', Verdana, Geneva, sans-serif;
+  --sans:  'VGR Sans', 'Source Sans 3', Verdana, Geneva, sans-serif;
+}
+
+/* Their headings are bold 700 with no tracking tricks. */
+.hero-name,
+.cv-name    { font-weight: 700; letter-spacing: -0.01em; }
+.sec-title,
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title { font-weight: 700; }
+
+.nav { box-shadow: inset 0 -2px 0 #005b89; }
+
+/* The coral is kept to the brand mark, where it needs no contrast. */
+.brand-dot {
+  background: #feb5a2;
+  box-shadow: 0 0 0 1px rgba(0,91,137,0.30);
+}
+
+.timeline::before {
+  background: linear-gradient(to bottom, #005b89, rgba(55,71,79,0.30) 65%, transparent);
+}
+.job::before { border-color: #005b89; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   "How I match", on their slate, with the footer's rounded top-right corner
+   ───────────────────────────────────────────────────────────────────────── */
+#match {
+  background: #37474f;
+  border-top: 1px solid #37474f;
+  border-top-right-radius: 3.75rem;
+}
+#match .eyebrow   { color: #feb5a2; }
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.75); }
+
+#match .card {
+  background: #ffffff;
+  border-color: rgba(255,255,255,0.12);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+}
+#match .point { border-left: 4px solid #005b89; }
+#match .point-num { color: #005b89; }
+
+/* Recruitment OS, the onboarding platform (base card 6) and the intranet
+   (the pack's card, appended as 9) lead the "built on my own" grid. The
+   featured cards sit at order -1. */
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9) { order: -2; }
+
+/* The footer in their slate, as on folktandvarden.vgregion.se. */
+footer, .footer {
+  background: #37474f;
+  color: rgba(255,255,255,0.80);
+  border-top-right-radius: 3.75rem;
+}
+footer a, .footer a { color: #ffffff; }
+
+@media print {
+  #match, footer, .footer { border-radius: 0; }
+}
