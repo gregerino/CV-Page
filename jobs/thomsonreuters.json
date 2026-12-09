@@ -375,20 +375,22 @@
       "sv": "Utbildningen handlade om människor och grupper i IT-miljöer. Jag har haft nytta av den när jag har planerat onboarding och utbildning för människor som är nya inför något."
     },
     "#education .tool-group:nth-of-type(1) .pill": [
+      { "en": "Client relationships", "sv": "Kundrelationer" },
+      "Onboarding",
+      { "en": "Training & workshops", "sv": "Utbildning & workshops" },
       { "en": "Communication", "sv": "Kommunikation" },
+      { "en": "Stakeholder management", "sv": "Intressenthantering" },
+      { "en": "Behavioural science", "sv": "Beteendevetenskap" },
       "Learning & Development",
       { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
-      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
       { "en": "Project Management", "sv": "Projektledning" },
+      { "en": "Sales of services", "sv": "Tjänsteförsäljning" },
       { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
       "Learning Management Systems (LMS)",
       "Gamification",
-      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
-      { "en": "Competence supply", "sv": "Kompetensförsörjning" },
-      "HR",
-      "People & Culture",
-      "Employer Branding",
-      { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" }
+      "HR"
     ],
     "#education .tool-group:nth-of-type(3) .pill": [
       { "en": "Close to customers over time", "sv": "Nära kunder över tid" },
@@ -424,18 +426,18 @@
         }
       ],
       ".cv-card:has(.tool-label[data-sv=\"Expertisområden\"]) .pill": [
+        { "en": "Client relationships", "sv": "Kundrelationer" },
+        "Onboarding",
+        { "en": "Training & workshops", "sv": "Utbildning & workshops" },
         { "en": "Communication", "sv": "Kommunikation" },
+        { "en": "Stakeholder management", "sv": "Intressenthantering" },
+        { "en": "Behavioural science", "sv": "Beteendevetenskap" },
         "Learning & Development",
         { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
-        { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
         { "en": "Project Management", "sv": "Projektledning" },
+        { "en": "Sales of services", "sv": "Tjänsteförsäljning" },
         { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
-        "Learning Management Systems (LMS)",
-        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
-        { "en": "Competence supply", "sv": "Kompetensförsörjning" },
-        "HR",
-        "People & Culture",
-        "Employer Branding"
+        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" }
       ],
       ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
         { "en": "Close to customers over time", "sv": "Nära kunder över tid" },
