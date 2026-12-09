@@ -1,0 +1,445 @@
+{
+  "company": "Göteborgs Stad",
+  "roleName": "HR-specialist rekryteringspartner",
+
+  "eyebrow": {
+    "en": "Application · HR Specialist, recruitment partner · Göteborgs Stad, Preschool Administration",
+    "sv": "Ansökan · HR-specialist rekryteringspartner · Göteborgs Stad, förskoleförvaltningen"
+  },
+  "role": {
+    "en": "Competency-based recruitment and advice to hiring managers",
+    "sv": "Kompetensbaserad rekrytering och rådgivning till chefer"
+  },
+  "lead": {
+    "en": "Recruiter with about five years of experience of recruitment through the whole process, from needs analysis and requirement profile to interviews, assessment and hiring. I have worked closely with hiring managers as an advisor and sounding board, and I enjoy both supporting and challenging them in their assessments so that decisions are well founded. My background in behavioural science shapes how I work with competency-based recruitment, structured interviews and equal assessments. I have also built my own AI tools for interview material and competency analysis, with a focus on making the processes clearer and more legally sound for both managers and candidates.",
+    "sv": "Rekryterare med cirka fem års erfarenhet av rekrytering genom hela processen, från behovsanalys och kravprofil till intervjuer, bedömning och anställning. Jag har arbetat nära rekryterande chefer som rådgivare och bollplank, och trivs med att både stötta och utmana i bedömningar så att besluten blir väl underbyggda. Min grund i beteendevetenskap präglar hur jag arbetar med kompetensbaserad rekrytering, strukturerade intervjuer och likvärdiga bedömningar. Jag har också byggt egna AI-verktyg för intervjuunderlag och kompetensanalys, med fokus på att göra processerna tydligare och mer rättssäkra för både chefer och kandidater."
+  },
+  "cta": {
+    "en": "See how my experience matches the role",
+    "sv": "Se hur min erfarenhet matchar rollen"
+  },
+
+  "matchEyebrow": { "en": "How I match", "sv": "Hur jag matchar" },
+  "matchTitle": {
+    "en": "What the role asks for",
+    "sv": "Det rollen efterfrågar"
+  },
+  "matchLead": {
+    "en": "Below are the requirements, merits and tasks in the ad, together with my experience in each area. The two requirements come first.",
+    "sv": "Nedan följer annonsens krav, meriter och arbetsuppgifter, tillsammans med min erfarenhet inom respektive område. De två kraven står först."
+  },
+
+  "points": [
+    {
+      "title": {
+        "en": "Bachelor's degree in behavioural science, 180 credits",
+        "sv": "Kandidatexamen i beteendevetenskap, 180 hp"
+      },
+      "quote": {
+        "en": "A university degree with an HR focus of at least 180 credits.",
+        "sv": "Högskole- eller universitetsexamen med HR-inriktning om minst 180 hp."
+      },
+      "body": {
+        "en": "I hold a bachelor's degree in behavioural science, 180 credits, from Umeå University (2016–2019). The programme dealt with how people and groups function in organisations, with a focus on IT environments. Behavioural science is the foundation for how I view assessment and competency-based recruitment. Since graduating I have worked with recruitment and HR for about five years, and before that as an education manager at a vocational college.",
+        "sv": "Jag har en kandidatexamen i beteendevetenskap, 180 hp, från Umeå universitet (2016–2019). Utbildningen behandlade hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer. Beteendevetenskapen är grunden för hur jag ser på bedömning och kompetensbaserad rekrytering. Efter examen har jag arbetat med rekrytering och HR i ca 5 år, och dessförinnan som utbildningsledare på en yrkeshögskola."
+      }
+    },
+    {
+      "title": {
+        "en": "Operational support to managers through the whole recruitment",
+        "sv": "Operativt stöd till chefer genom hela rekryteringen"
+      },
+      "quote": {
+        "en": "Experience of giving operational support to managers throughout the recruitment process, preferably competency-based.",
+        "sv": "Erfarenhet av att ge operativt stöd till chefer genom hela rekryteringsprocessen, gärna kompetensbaserad."
+      },
+      "body": {
+        "en": "I have been an advisor to hiring managers at three companies and run the process from needs analysis to hire. The needs analysis was done together with the manager, and from it we produced the requirement profile. Based on the profile I wrote the ad and made the selection. I led the interviews and took references ahead of the decision. I have set salaries when recruiting consultants, and acted as the intermediary between candidate and employer in salary negotiations.",
+        "sv": "Jag har varit rådgivare åt rekryterande chefer i tre bolag och drivit processen från behovsanalys till anställning. Behovsanalysen gjorde jag tillsammans med chefen, och utifrån den tog vi fram kravprofilen. Med kravprofilen som grund skrev jag annonsen och gjorde urvalet. Jag höll i intervjuerna och tog referenser inför beslut. Jag har lönesatt konsulter vid rekrytering och varit mellanhand mellan kandidat och arbetsgivare i löneförhandlingen."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Coaching and challenging managers in their assessments",
+        "sv": "Coacha och utmana chefer i deras bedömningar"
+      },
+      "quote": {
+        "en": "You coach and challenge managers in the recruitment process.",
+        "sv": "Du coachar och utmanar chefer i rekryteringsprocessen."
+      },
+      "body": {
+        "en": "During each recruitment I kept an ongoing dialogue with the manager and advised on process, timeline and the assessment of candidates. I support the manager in the decision and dare to challenge their assessments when needed. That can mean asking how an impression from the interview relates to the requirement profile, or raising a candidate who risks being screened out too early. The aim is a decision that is well founded and can be explained afterwards.",
+        "sv": "Under rekryteringarna förde jag en löpande dialog med chefen och rådgav kring process, tidplan och bedömning av kandidaterna. Jag stöttar chefen i beslutet och vågar utmana i bedömningarna när det behövs. Det kan handla om att fråga hur ett intryck från intervjun hänger ihop med kravprofilen, eller att lyfta en kandidat som riskerar att sorteras bort för tidigt. Målet är ett beslut som är väl underbyggt och går att motivera i efterhand."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Competency-based recruitment and equal assessment",
+        "sv": "Kompetensbaserad rekrytering och likvärdig bedömning"
+      },
+      "quote": {
+        "en": "Contribute to developing legally sound and equal recruitment processes.",
+        "sv": "Bidra till att utveckla rättssäkra och likvärdiga rekryteringsprocesser."
+      },
+      "body": {
+        "en": "I work competency-based and start from a requirement profile that the manager and I agree on. The interviews are structured, so that every candidate gets the same questions and is assessed against the competencies the role requires. As a complement I have used work-psychology tests from Assessio. In Recruitment OS I built a competency library so that managers recruiting for the same role start from the same definitions of each competency. That gives the candidates a more legally sound and equal process.",
+        "sv": "Jag arbetar kompetensbaserat och utgår från en kravprofil som chefen och jag är överens om. Intervjuerna är strukturerade, så att alla kandidater får samma frågor och bedöms mot de kompetenser rollen kräver. Som komplement har jag använt arbetspsykologiska tester från Assessio. I Recruitment OS byggde jag ett kompetensbibliotek, så att chefer som rekryterar till samma roll utgår från samma definitioner av varje kompetens. Det ger kandidaterna en mer rättssäker och likvärdig process."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Generative AI as a support for equal assessment",
+        "sv": "Generativ AI som stöd för likvärdiga bedömningar"
+      },
+      "quote": {
+        "en": "Merit: experience of working methods with generative AI.",
+        "sv": "Meriterande: erfarenhet av arbetssätt med generativ AI."
+      },
+      "body": {
+        "en": "I use generative AI every day and have built my own tools to support recruitment. One of them produces interview material from the requirement profile, with questions and assessment templates linked to each competency. It makes it easier for the manager to prepare the interview and to compare candidates on an equal basis. I have tested the tool in a real recruitment process. The assessment and the decision always stay with the manager.",
+        "sv": "Jag använder generativ AI dagligen och har byggt egna verktyg som stöd i rekryteringen. Ett av dem tar fram intervjuunderlag utifrån kravprofilen, med frågor och bedömningsmallar kopplade till varje kompetens. Det gör det lättare för chefen att förbereda intervjun och att jämföra kandidaterna på ett likvärdigt sätt. Jag har testat verktyget i en verklig rekryteringsprocess. Bedömningen och beslutet ligger alltid hos chefen."
+      }
+    },
+    {
+      "title": {
+        "en": "Labour law and LAS",
+        "sv": "Arbetsrätt och LAS"
+      },
+      "quote": {
+        "en": "Merit: experience of supporting managers in labour law matters.",
+        "sv": "Meriterande: erfarenhet av arbetsrättsligt stöd."
+      },
+      "body": {
+        "en": "At an IT consultancy I had HR-related responsibility for a consultant group of 15+ people. There I worked with employment contracts and terminations under LAS, the Swedish Employment Protection Act. LAS also sets the frame for redeployment and the right of priority to re-employment, and I bring that knowledge into the internal matching the role includes.",
+        "sv": "I ett IT-konsultbolag hade jag HR-relaterat ansvar för en konsultgrupp på 15+ personer. Där arbetade jag med anställningsavtal och uppsägningar utifrån LAS. Lagen ligger till grund för omställning och företrädesrätt, och den kunskapen tar jag med mig in i den interna matchning som ingår i rollen."
+      },
+      "roles": [
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Follow-up, structure and documentation",
+        "sv": "Uppföljning, struktur och dokumentation"
+      },
+      "quote": {
+        "en": "Follow up and analyse the recruitments, and handle documentation and administration.",
+        "sv": "Följa upp och analysera rekryteringarna, samt hantera dokumentation och administration."
+      },
+      "body": {
+        "en": "I have worked continuously in the ATS systems Teamtailor and Workbuster and kept candidate data and documentation accurate throughout the process. At an IT consultancy I led the introduction of Teamtailor and designed the workflows for how a recruitment should run. As an education manager I drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education. As a recruitment consultant I contributed to improving the recruitment workflows and ensuring structured processes.",
+        "sv": "Jag har arbetat löpande i ATS-systemen Teamtailor och Workbuster och hållit kandidatdata och dokumentation korrekt genom hela processen. I ett IT-konsultbolag ledde jag införandet av Teamtailor och utformade arbetsflödena för hur en rekrytering skulle gå till. Som utbildningsledare drev jag utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan. Som rekryteringskonsult bidrog jag till att förbättra rekryteringsflödena och säkerställa strukturerade processer."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" },
+        { "en": "Education Manager / ICT Manager", "sv": "Utbildningsledare / ICT-ansvarig" }
+      ]
+    },
+    {
+      "title": {
+        "en": "Secure in the role, with integrity and judgement",
+        "sv": "Trygg i rollen, med integritet och gott omdöme"
+      },
+      "quote": {
+        "en": "You are structured, with high professional integrity and the courage to stand by your judgement.",
+        "sv": "Du är strukturerad, har hög professionell integritet och mod att stå för dina bedömningar."
+      },
+      "body": {
+        "en": "I am used to driving several recruitments in parallel on my own and prioritising between them. As a recruiter I was the candidates' main point of contact and ensured a professional candidate experience. In my work with contracts and HR matters I have handled sensitive information with discretion. I work closely with colleagues and managers, and I have held internal workshops to share ways of working.",
+        "sv": "Jag är van att driva flera rekryteringar parallellt på egen hand och prioritera mellan dem. Som rekryterare var jag kandidaternas huvudsakliga kontaktperson och säkerställde en professionell kandidatupplevelse. I arbetet med avtal och personalfrågor har jag hanterat känslig information med diskretion. Jag samarbetar nära kollegor och chefer, och jag har hållit interna workshops för att dela arbetssätt."
+      },
+      "roles": [
+        { "en": "Recruitment Consultant", "sv": "Rekryteringskonsult" },
+        { "en": "Business Manager", "sv": "Affärsansvarig" },
+        { "en": "Talent Acquisition Lead / Consultant Manager", "sv": "Talent Acquisition Lead / Konsultansvarig" }
+      ]
+    }
+  ],
+
+  "text": {
+    ".nav-links li:nth-child(2) a": { "en": "How I match", "sv": "Hur jag matchar" },
+    ".nav-mobile a:nth-child(2)": { "en": "How I match", "sv": "Hur jag matchar" },
+
+    "#top .meta-row > span:last-child": {
+      "en": "Recruitment and HR since 2020",
+      "sv": "Rekrytering och HR sedan 2020"
+    },
+    "#top .stat-num": [
+      { "en": "180", "sv": "180 hp" },
+      { "en": "5 yrs", "sv": "5 år" },
+      "AI"
+    ],
+    "#top .stat-label": [
+      { "en": "Credits, bachelor's degree in behavioural science, Umeå University", "sv": "Kandidatexamen i beteendevetenskap, Umeå universitet" },
+      { "en": "Recruitment as an advisor to hiring managers", "sv": "Rekrytering som rådgivare till rekryterande chefer" },
+      { "en": "Own tools that help managers assess on equal terms", "sv": "Egna verktyg som hjälper chefer att bedöma likvärdigt" }
+    ],
+
+    ".ask-title": {
+      "en": "Ask about my experience of recruitment",
+      "sv": "Fråga om min erfarenhet av rekrytering"
+    },
+    "#ask-chips .ask-chip": [
+      { "en": "How has he supported hiring managers?", "sv": "Hur har han stöttat rekryterande chefer?" },
+      { "en": "How does he work with competency-based recruitment?", "sv": "Hur arbetar han med kompetensbaserad rekrytering?" },
+      { "en": "How does he use AI in recruitment?", "sv": "Hur använder han AI i rekryteringen?" }
+    ],
+
+    "#about .sec-title": { "en": "A support for managers in recruitment", "sv": "Ett stöd för chefer i rekryteringen" },
+    "#about .about-quote": {
+      "en": "I want recruitment to be equal for the candidates and a secure support for the manager.",
+      "sv": "Jag vill att rekryteringen ska vara likvärdig för kandidaterna och ett tryggt stöd för chefen."
+    },
+    "#about .about-body": [
+      {
+        "en": "I studied behavioural science at Umeå University and then started as an education manager at a vocational college in IT. There I recruited trainers for the programmes and coached 100 students ahead of working life.",
+        "sv": "Jag läste beteendevetenskap vid Umeå universitet och började sedan som utbildningsledare på en yrkeshögskola inom IT. Där rekryterade jag utbildare till utbildningarna och coachade 100 studerande inför arbetslivet."
+      },
+      {
+        "en": "Since 2020 I have worked with recruitment and HR at consulting and recruitment companies in Gothenburg. I have run recruitments for many different managers, and in every assignment I have started from a clear requirement profile and a structured assessment.",
+        "sv": "Sedan 2020 har jag arbetat med rekrytering och HR i konsult- och rekryteringsbolag i Göteborg. Jag har drivit rekryteringar åt många olika chefer, och i varje uppdrag har jag utgått från en tydlig kravprofil och en strukturerad bedömning."
+      },
+      {
+        "en": "I have long been interested in AI and build my own tools when something in the work can be done better. Now I am looking for a role where I can support the preschool managers in recruiting the educators the service needs.",
+        "sv": "Jag har länge intresserat mig för AI och bygger egna verktyg när något i arbetet kan göras bättre. Nu söker jag mig till en roll där jag kan stötta förskolans chefer i att rekrytera de pedagoger verksamheten behöver."
+      }
+    ],
+    "#about .brings-list li": [
+      { "en": "Recruitment with a structured and equal assessment", "sv": "Rekrytering med en strukturerad och likvärdig bedömning" },
+      { "en": "Being a support and sounding board for managers", "sv": "Att vara ett stöd och bollplank för chefer" },
+      { "en": "Competency-based recruitment", "sv": "Kompetensbaserad rekrytering" },
+      { "en": "Legally sound processes for managers and candidates", "sv": "Rättssäkra processer för chefer och kandidater" },
+      { "en": "Using AI as a support in HR work", "sv": "Att använda AI som stöd i HR-arbetet" }
+    ],
+
+    "#built .sec-lead": {
+      "en": "The first section shows what I built with colleagues at work, among them the workflows in the recruitment system and a structured onboarding. The second shows tools I have built on my own with AI, with Recruitment OS first.",
+      "sv": "Den första delen visar det jag byggde med kollegor på jobbet, bland annat arbetsflödena i rekryteringssystemet och en strukturerad onboarding. Den andra visar verktyg jag har byggt på egen hand med AI, med Recruitment OS först."
+    },
+    "#built .built-grid:last-of-type .built-card:nth-of-type(1) .built-sum": {
+      "en": "Produces interview material, competency analysis and assessment templates from the requirement profile, so that managers assess candidates on equal terms. Tested in a real recruitment process.",
+      "sv": "Tar fram intervjuunderlag, kompetensanalys och bedömningsmallar utifrån kravprofilen, så att chefer bedömer kandidaterna likvärdigt. Testat i en verklig rekryteringsprocess."
+    },
+
+    "#experience .sec-lead": {
+      "en": "All my positions have been in Gothenburg. Under each role, the tasks closest to recruitment and advice to hiring managers come first.",
+      "sv": "Samtliga tjänster har varit i Göteborg. Under varje roll står de uppgifter som ligger närmast rekrytering och rådgivning till chefer först."
+    },
+    "#experience .job:nth-of-type(1) .job-bullets li": [
+      { "en": "Advisor to hiring managers through the whole recruitment process, from needs analysis to hire", "sv": "Rådgivare till rekryterande chefer genom hela rekryteringsprocessen, från behovsanalys till anställning" },
+      { "en": "Competency-based recruitment with requirement profiles, structured interviews and work-psychology tests (Assessio)", "sv": "Kompetensbaserad rekrytering med kravprofiler, strukturerade intervjuer och arbetspsykologiska tester (Assessio)" },
+      { "en": "Managed full-cycle recruitment processes across multiple roles, varying from developers to engineers", "sv": "Drev fullständiga rekryteringsprocesser över flera olika roller, från utvecklare till ingenjörer" },
+      { "en": "Coordinated and structured interview processes, including scheduling, preparation and stakeholder communication", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+      { "en": "Acted as main point of contact for candidates, ensuring a professional and engaging candidate experience", "sv": "Var kandidaternas huvudsakliga kontaktperson och säkerställde en professionell och engagerande kandidatupplevelse" },
+      { "en": "Worked continuously in ATS systems to manage candidate data and ensure accuracy throughout the process", "sv": "Arbetade löpande i ATS-system för att hantera kandidatdata och säkerställa korrekthet genom hela processen" },
+      { "en": "Wrote and published job ads based on client needs, ensuring clarity and relevance", "sv": "Skrev och publicerade jobbannonser utifrån kundens behov, med fokus på tydlighet och relevans" },
+      { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+    ],
+    "#experience .job:nth-of-type(2) .job-bullets li": [
+      { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+      { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+      { "en": "Ensured content was up to date and aligned with current HR trends and needs", "sv": "Säkerställde att innehållet var aktuellt och i linje med nuvarande HR-trender och behov" },
+      { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" },
+      { "en": "Planned and ran conferences focused on participant value", "sv": "Planerade och genomförde konferenser med fokus på deltagarvärde" }
+    ],
+    "#experience .job:nth-of-type(3) .job-bullets li": [
+      { "en": "Advisor to the clients' hiring managers through the recruitment, on competence and candidate assessment", "sv": "Rådgivare till kundernas rekryterande chefer genom rekryteringen, kring kompetens och bedömning av kandidater" },
+      { "en": "Managed recruitment processes for IT consultants, ensuring accurate competence matching", "sv": "Drev rekryteringsprocesser för IT-konsulter och säkerställde träffsäker kompetensmatchning" },
+      { "en": "Coordinated communication between clients and candidates throughout the hiring process", "sv": "Koordinerade kommunikationen mellan kunder och kandidater genom hela rekryteringsprocessen" },
+      { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" },
+      { "en": "Designed structured onboarding processes to improve engagement and retention", "sv": "Utformade strukturerade onboardingprocesser för att öka engagemang och retention" },
+      { "en": "Managed multiple parallel processes in a fast-paced environment", "sv": "Hanterade flera parallella processer i en snabbrörlig miljö" }
+    ],
+    "#experience .job:nth-of-type(4) .job-desc": {
+      "en": "Responsible for recruitment at an IT consultancy, with HR-related responsibility for a consultant group of 15+ people.",
+      "sv": "Ansvarig för rekryteringen i ett IT-konsultbolag, med HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+    },
+    "#experience .job:nth-of-type(4) .job-bullets li": [
+      { "en": "Advisor to the company's hiring managers, and ran recruitment processes from screening and interviews to onboarding", "sv": "Rådgivare till bolagets rekryterande chefer, och drev rekryteringsprocesser från screening och intervjuer till onboarding" },
+      { "en": "Worked with employment contracts and terminations under LAS", "sv": "Arbetade med anställningsavtal och uppsägningar utifrån LAS" },
+      { "en": "Led the introduction of Teamtailor and designed the recruitment workflows", "sv": "Ledde införandet av Teamtailor och utformade rekryteringens arbetsflöden" },
+      { "en": "Held development reviews with the consultants in a group of 15+ people", "sv": "Höll utvecklingssamtal med konsulterna i en grupp på 15+ personer" },
+      { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+      { "en": "Planned the consultants' schedules around their assignments", "sv": "Planerade konsulternas scheman utifrån deras uppdrag" },
+      { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" },
+      { "en": "Scheduled and delivered training internally and externally", "sv": "Schemalade och höll utbildningar internt och externt" },
+      { "en": "Helped shape an internal Learning Management System (LMS) from the start", "sv": "Var med från start och utformade ett internt Learning Management System (LMS)" }
+    ],
+    "#experience .job:nth-of-type(5) .job-bullets li": [
+      { "en": "Drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education", "sv": "Drev utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan" },
+      { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+      { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+      { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+      { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+      { "en": "Coached and guided 100 students in their transition into working life", "sv": "Coachade och vägledde 100 studerande i övergången till arbetslivet" },
+      { "en": "Scheduled the programmes' training courses", "sv": "Schemalade utbildningarnas kurser" },
+      { "en": "Led and developed education programmes in close collaboration with the labour market", "sv": "Ledde och utvecklade utbildningsprogram i nära samarbete med arbetsmarknaden" },
+      { "en": "Built and maintained partnerships with companies and external stakeholders", "sv": "Byggde och underhöll partnerskap med företag och externa intressenter" }
+    ],
+
+    "#education .sec-title": { "en": "Education and skills", "sv": "Utbildning och kompetens" },
+    "#education .edu-card .edu-desc": [
+      {
+        "en": "Bachelor's degree in behavioural science, 180 credits, Umeå University. About how people and groups function in organisations, with a focus on IT environments.",
+        "sv": "Kandidatexamen i beteendevetenskap, 180 hp, Umeå universitet. Om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer."
+      },
+      {
+        "en": "Certification in education management for vocational higher education, issued by the Swedish National Agency for Higher Vocational Education, focused on pedagogical planning and course design.",
+        "sv": "Certifiering i utbildningsledning för yrkeshögskolan, utfärdad av Myndigheten för yrkeshögskolan, med fokus på pedagogisk planering och kursupplägg."
+      }
+    ],
+    "#education .callout-label": { "en": "Behavioural science", "sv": "Beteendevetenskap" },
+    "#education .callout-title": { "en": "The foundation for how I assess", "sv": "Grunden för hur jag bedömer" },
+    "#education .callout-text": {
+      "en": "The degree dealt with how people and groups function in organisations. I draw on it when I build requirement profiles and structure interviews around the competencies a role requires.",
+      "sv": "Utbildningen handlade om hur människor och grupper fungerar i organisationer. Den kunskapen använder jag när jag tar fram kravprofiler och strukturerar intervjuer kring de kompetenser en roll kräver."
+    },
+    "#education .tool-group:nth-of-type(1) .pill": [
+      { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+      { "en": "Competency-based recruitment", "sv": "Kompetensbaserad rekrytering" },
+      { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" },
+      "HR",
+      { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+      { "en": "Communication", "sv": "Kommunikation" },
+      "People & Culture",
+      "Employer Branding",
+      { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+      { "en": "Project Management", "sv": "Projektledning" },
+      "Learning & Development",
+      { "en": "Instructional design & Course Development", "sv": "Instruktionsdesign & kursutveckling" },
+      { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" },
+      "Learning Management Systems (LMS)",
+      "Gamification"
+    ],
+    "#education .tool-group:nth-of-type(2) .pill": [
+      "Teamtailor",
+      "Workbuster",
+      "Assessio",
+      "Claude Code",
+      "Office 365",
+      "Slack",
+      "Monday.com",
+      "Canva",
+      "Winningtemp"
+    ],
+    "#education .tool-group:nth-of-type(3) .pill": [
+      { "en": "Advisory to managers and stakeholders", "sv": "Rådgivande mot chefer och intressenter" },
+      { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" },
+      { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+      { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
+      { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
+      { "en": "Builds from zero", "sv": "Bygger från noll" }
+    ],
+
+    "#personal .sec-title": { "en": "The person behind the application", "sv": "Personen bakom ansökan" },
+    "#personal .sec-lead": { "en": "A little about who I am outside work.", "sv": "Lite om vem jag är utanför jobbet." },
+
+    "#contact .contact-facts span": [
+      { "en": "Location: Gothenburg", "sv": "Ort: Göteborg" },
+      { "en": "Languages: Swedish & English", "sv": "Språk: svenska & engelska" },
+      { "en": "Education: BSc. Behavioural Science, 180 credits", "sv": "Utbildning: kand. beteendevetenskap, 180 hp" }
+    ]
+  },
+
+  "cv": {
+    "linkPage": true,
+    "text": {
+      ".edu-card .edu-desc": [
+        {
+          "en": "Bachelor's degree in behavioural science, 180 credits, about how people and groups function in organisations, with a focus on IT environments.",
+          "sv": "Kandidatexamen i beteendevetenskap, 180 hp, om hur människor och grupper fungerar i organisationer, med inriktning mot IT-miljöer."
+        },
+        {
+          "en": "Certification in education management for vocational higher education, focused on pedagogical planning and course design.",
+          "sv": "Certifiering i utbildningsledning för yrkeshögskolan, med fokus på pedagogisk planering och kursupplägg."
+        }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Expertisområden\"]) .pill": [
+        { "en": "Recruitment & selection", "sv": "Rekrytering & urval" },
+        { "en": "Competency-based recruitment", "sv": "Kompetensbaserad rekrytering" },
+        { "en": "Swedish labour law", "sv": "Svensk arbetsrätt" },
+        "HR",
+        { "en": "Competence supply", "sv": "Kompetensförsörjning" },
+        { "en": "Communication", "sv": "Kommunikation" },
+        "People & Culture",
+        "Employer Branding",
+        { "en": "Leadership & coaching", "sv": "Ledarskap & coachning" },
+        { "en": "Project Management", "sv": "Projektledning" },
+        "Learning & Development",
+        { "en": "Pedagogy & didactics", "sv": "Pedagogik & didaktik" }
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"System & verktyg\"]) .pill": [
+        "Teamtailor",
+        "Workbuster",
+        "Assessio",
+        "Claude Code",
+        "Office 365",
+        "Slack",
+        "Monday.com",
+        "Canva"
+      ],
+      ".cv-card:has(.tool-label[data-sv=\"Så arbetar jag\"]) .pill": [
+        { "en": "Advisory to managers and stakeholders", "sv": "Rådgivande mot chefer och intressenter" },
+        { "en": "Structured and process-driven", "sv": "Strukturerad och processdriven" },
+        { "en": "AI-native day to day", "sv": "AI-native i vardagen" },
+        { "en": "Comfortable with many parallel processes", "sv": "Trygg med många parallella processer" },
+        { "en": "Pedagogical, teaches what I build", "sv": "Pedagogisk, lär ut det jag bygger" },
+        { "en": "Builds from zero", "sv": "Bygger från noll" }
+      ],
+      ".job:nth-of-type(1) .job-bullets li": [
+        { "en": "Advisor to hiring managers through the whole recruitment process, from needs analysis to hire", "sv": "Rådgivare till rekryterande chefer genom hela rekryteringsprocessen, från behovsanalys till anställning" },
+        { "en": "Competency-based recruitment with requirement profiles, structured interviews and work-psychology tests (Assessio)", "sv": "Kompetensbaserad rekrytering med kravprofiler, strukturerade intervjuer och arbetspsykologiska tester (Assessio)" },
+        { "en": "Coordinated and structured interview processes, including scheduling, preparation and stakeholder communication", "sv": "Koordinerade och strukturerade intervjuprocesser, inklusive schemaläggning, förberedelser och kommunikation med intressenter" },
+        { "en": "Worked continuously in ATS systems to manage candidate data and ensure accuracy throughout the process", "sv": "Arbetade löpande i ATS-system för att hantera kandidatdata och säkerställa korrekthet genom hela processen" },
+        { "en": "Contributed to improving recruitment workflows and ensuring structured processes", "sv": "Bidrog till att förbättra rekryteringsflöden och säkerställa strukturerade processer" }
+      ],
+      ".job:nth-of-type(2) .job-bullets li": [
+        { "en": "Developed and improved courses within HR and Learning & Development", "sv": "Utvecklade och förbättrade kurser inom HR och Learning & Development" },
+        { "en": "Collaborated with subject matter experts to create relevant and high-quality training", "sv": "Samarbetade med ämnesexperter för att skapa relevant utbildning av hög kvalitet" },
+        { "en": "Improved course materials and pedagogical structures", "sv": "Förbättrade kursmaterial och pedagogiska strukturer" }
+      ],
+      ".job:nth-of-type(3) .job-bullets li": [
+        { "en": "Advisor to the clients' hiring managers through the recruitment, on competence and candidate assessment", "sv": "Rådgivare till kundernas rekryterande chefer genom rekryteringen, kring kompetens och bedömning av kandidater" },
+        { "en": "Managed recruitment processes for IT consultants, ensuring accurate competence matching", "sv": "Drev rekryteringsprocesser för IT-konsulter och säkerställde träffsäker kompetensmatchning" },
+        { "en": "Provided HR-related support and maintained ongoing contact with consultants", "sv": "Gav HR-relaterat stöd och hade löpande kontakt med konsulterna" },
+        { "en": "Managed multiple parallel processes in a fast-paced environment", "sv": "Hanterade flera parallella processer i en snabbrörlig miljö" }
+      ],
+      ".job:nth-of-type(4) .job-desc": {
+        "en": "Responsible for recruitment at an IT consultancy, with HR-related responsibility for a consultant group of 15+ people.",
+        "sv": "Ansvarig för rekryteringen i ett IT-konsultbolag, med HR-relaterat ansvar för en konsultgrupp på 15+ personer."
+      },
+      ".job:nth-of-type(4) .job-bullets li": [
+        { "en": "Advisor to the company's hiring managers, and ran recruitment processes from screening and interviews to onboarding", "sv": "Rådgivare till bolagets rekryterande chefer, och drev rekryteringsprocesser från screening och intervjuer till onboarding" },
+        { "en": "Worked with employment contracts and terminations under LAS", "sv": "Arbetade med anställningsavtal och uppsägningar utifrån LAS" },
+        { "en": "Led the introduction of Teamtailor and designed the recruitment workflows", "sv": "Ledde införandet av Teamtailor och utformade rekryteringens arbetsflöden" },
+        { "en": "Held development reviews with the consultants in a group of 15+ people", "sv": "Höll utvecklingssamtal med konsulterna i en grupp på 15+ personer" },
+        { "en": "Designed and executed a structured onboarding framework for new hires", "sv": "Utformade och genomförde ett strukturerat onboardingramverk för nyanställda" },
+        { "en": "Developed and built the framework for the company's systematic work environment management (SAM)", "sv": "Tog fram och byggde ramverket för bolagets systematiska arbetsmiljöarbete (SAM)" }
+      ],
+      ".job:nth-of-type(5) .job-bullets li": [
+        { "en": "Drove the programmes towards set targets and followed up the results with the Swedish National Agency for Higher Vocational Education", "sv": "Drev utbildningarna mot uppsatta resultatmål och följde upp resultaten gentemot Myndigheten för yrkeshögskolan" },
+        { "en": "Recruited consultants as trainers for the programmes I was responsible for, and ensured relevant competence", "sv": "Rekryterade in konsulter som utbildare till de utbildningar jag ansvarade för och säkerställde relevant kompetens" },
+        { "en": "Worked with competence supply by matching education to market needs", "sv": "Arbetade med kompetensförsörjning genom att matcha utbildning mot marknadens behov" },
+        { "en": "Handled the admission of students", "sv": "Höll i antagningen av studerande" },
+        { "en": "Ran the programmes' steering group work", "sv": "Drev utbildningarnas ledningsgruppsarbete" },
+        { "en": "Coached and guided 100 students in their transition into working life", "sv": "Coachade och vägledde 100 studerande i övergången till arbetslivet" }
+      ]
+    }
+  }
+}
