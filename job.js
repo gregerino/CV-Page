@@ -171,7 +171,17 @@
       if (role) role.parentNode.insertBefore(text('p', 'cv-profile', job.lead), role.nextSibling);
     }
 
-    if (Array.isArray(job.jobs) && job.jobs.length) addJobs(job.jobs);
+    // The CV already lists some older roles the start page leaves out (the
+    // telecom job), so a pack role whose company is on the CV is skipped
+    // here; `cv.text` retunes the CV's own entry instead.
+    if (Array.isArray(job.jobs) && job.jobs.length) {
+      var onCv = Array.prototype.map.call(
+        document.querySelectorAll('.cv-main .job-company'),
+        function (p) { return p.textContent; }
+      ).join('|');
+      var extra = job.jobs.filter(function (j) { return onCv.indexOf(j.company) === -1; });
+      if (extra.length) addJobs(extra);
+    }
     if (job.cv && job.cv.text) applyText(job.cv.text);
 
     // With `cv.linkPage`, the site link in the sidebar leads to this
