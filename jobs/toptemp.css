@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* Toptemp — Rekryterare, Göteborg (posting 6346)
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /toptemp and by cv.html?job=toptemp, from the head script, so the
+   page is drawn in these colours from the first frame.
+
+   The palette is read off toptemp.se:
+     #f1e2d1  sand, the hero band on their job pages   #fae9d9  light sand
+     #bac2a4  sage, the panel with the job facts       #234923  forest green
+     #222222  body text                                #000000  buttons
+     #f6f6f6  light grey bands
+
+   Their headings are set in Playfair Display over Montserrat body copy, and
+   their buttons are black, bold and square. The forest green is the working
+   accent here; the sage panel becomes the "How I match" band.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:            #fdf8f3;
+  --bg2:           #f6ece0;
+  --bg3:           #ecdcc9;
+  --white:         #ffffff;
+
+  --border:        rgba(34,34,34,0.13);
+  --border-light:  rgba(34,34,34,0.07);
+  --border-strong: rgba(34,34,34,0.30);
+
+  --ink:           #111111;
+  --ink-mid:       #222222;
+  --ink-light:     #545454;
+  --ink-dim:       #888888;
+
+  /* The forest green holds about 10:1 on the light sand. The hover lifts
+     it to the lighter green from their site. */
+  --amber:         #234923;
+  --amber-light:   #2c622c;
+
+  --accent-rgb:    35,73,35;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        253,248,243;
+
+  --shadow:        0 2px 8px rgba(34,34,34,0.06), 0 1px 3px rgba(34,34,34,0.04);
+  --shadow-sm:     0 1px 3px rgba(34,34,34,0.06);
+  --shadow-lg:     0 10px 34px rgba(34,34,34,0.12);
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(253,248,243,0.96) 0%,
+    rgba(250,233,217,0.93) 45%,
+    rgba(241,226,209,0.90) 75%,
+    rgba(186,194,164,0.82) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23234923' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  /* Square corners, as on their site. */
+  --radius:      0px;
+  --radius-lg:   0px;
+  --radius-pill: 0px;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans:  'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.hero-name,
+.cv-name    { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; }
+.sec-title,
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title { font-family: var(--serif); font-weight: 700; }
+
+/* Black, bold, square buttons, the way Toptemp's "Ansök nu" is drawn. */
+.btn-primary {
+  background: #000000;
+  border-color: #000000;
+  color: #ffffff;
+  font-weight: 700;
+}
+.btn-primary:hover {
+  background: #234923;
+  border-color: #234923;
+}
+
+.nav { box-shadow: inset 0 -2px 0 #234923; }
+
+.brand-dot {
+  background: #234923;
+  box-shadow: none;
+}
+
+.timeline::before {
+  background: linear-gradient(to bottom, #234923, rgba(34,34,34,0.22) 65%, transparent);
+}
+.job::before { border-color: #234923; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   "How I match", on the sage band from their job page, with white cards
+   ───────────────────────────────────────────────────────────────────────── */
+#match {
+  background: #bac2a4;
+  border-top: 1px solid #bac2a4;
+}
+#match .eyebrow   { color: #234923; }
+#match .sec-title { color: #111111; }
+#match .sec-lead  { color: #222222; }
+
+#match .card {
+  background: #ffffff;
+  border-color: rgba(35,73,35,0.12);
+  box-shadow: 0 8px 26px rgba(35,73,35,0.16);
+}
+#match .point { border-top: 3px solid #234923; }
+#match .point-num { color: #234923; }
+
+/* Engineering leads the "Roles I've recruited for" card, since Toptemp
+   staffs the energy sector. */
+.roles-group:nth-of-type(4) { order: -1; }
+
+/* Onboarding (base card 3) and the ATS workflows (base card 4) lead the
+   "built at work" grid, since the ad follows the candidate to the start of
+   the assignment. Recruitment OS already leads the "built on my own" grid. */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: -2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: -1; }
+
+footer, .footer {
+  background: #111111;
+  color: rgba(255,255,255,0.80);
+}
+footer a, .footer a { color: #ffffff; }
+
+@media print {
+  #match { background: #ffffff; }
+}
