@@ -1,0 +1,276 @@
+/* Migrationsverket — Kompetensutvecklare
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /migrationsverket and by cv.html?job=migrationsverket, from the
+   head script, so the page is drawn in these colours from the first frame.
+
+   The palette is read off migrationsverket.se (computed styles, Dec 2026):
+     #b90835  their crimson: the boxed headline bands on the start page
+     #8b1327  the darker crimson it deepens to
+     #143c50  the dark petrol of every filled button
+     #202330  the near-black of their h2s
+     #f2f2f2  the light grey the page sits on
+     #eaf2f6  the pale blue of their info panels
+     #d5e5ed  the slightly deeper blue of the same panels
+     #f8ca00  the yellow of the crown in the logo
+
+   Their identity is a light grey page with square white cards, Inter
+   throughout, headlines set in white on crimson boxes, and square petrol
+   buttons. Only tokens are set here, plus rules at the bottom. The layout
+   is the base page's, unchanged.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --bg:            #f2f2f2;
+  --bg2:           #ffffff;
+  --bg3:           #eaf2f6;
+  --white:         #ffffff;
+
+  --border:        #dcdcdc;
+  --border-light:  #e7e7e7;
+  --border-strong: #b8b8b8;
+
+  --ink:           #1e1e1c;
+  --ink-mid:       #353535;
+  --ink-light:     #545454;
+  --ink-dim:       #6e6e6e;
+
+  --amber:         #143c50;
+  --amber-light:   #1f5670;
+
+  --accent-rgb:    20,60,80;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        242,242,242;
+
+  --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
+  --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
+  --shadow-lg:     0 10px 32px rgba(30,30,28,0.14);
+
+  /* Everything on their site is square. */
+  --radius:        0px;
+  --radius-lg:     0px;
+  --radius-pill:   0px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(242,242,242,0.97) 0%,
+    rgba(242,242,242,0.94) 40%,
+    rgba(234,242,246,0.90) 70%,
+    rgba(213,229,237,0.86) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b90835' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  /* Inter is all of their type, labels included. */
+  --serif: 'Inter', Arial, system-ui, sans-serif;
+  --sans:  'Inter', Arial, system-ui, sans-serif;
+  --mono:  'Inter', Arial, system-ui, sans-serif;
+}
+
+/* Headings in Inter bold, near-black, as on their pages. */
+.hero-name,
+.cv-name,
+.sec-title { font-weight: 700; letter-spacing: -0.015em; color: #1e1e1c; }
+.hero-role { font-style: normal; font-weight: 500; color: #353535; }
+
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-weight: 600; color: #202330; }
+
+/* The signature of their start page: a headline set in white on a crimson
+   box. Here it marks the small eyebrow labels above each section. */
+.eyebrow {
+  display: inline-block;
+  padding: 0.28em 0.6em;
+  background: #b90835;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+.tool-label,
+.built-sub {
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: #545454;
+}
+
+/* Their header is plain white with a thin line under it. */
+.nav {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 1px solid #dcdcdc;
+}
+/* The yellow of the crown in their logo. */
+.brand-dot { background: #f8ca00; border-radius: 0; box-shadow: 0 0 0 1px #1e1e1c; }
+.brand { color: #1e1e1c; font-weight: 600; }
+.brand em { font-style: normal; color: #b90835; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Buttons as on migrationsverket.se
+   ─────────────────────────────────────────────────────────────────────────
+   Primary: square, filled petrol with white text. Secondary: white with a
+   petrol border. Both deepen on hover.
+   ───────────────────────────────────────────────────────────────────────── */
+.btn { font-weight: 500; letter-spacing: 0; border-radius: 0; }
+.btn-primary {
+  background: #143c50;
+  border: 2px solid #143c50;
+  color: #ffffff;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #0c2836; border-color: #0c2836; color: #ffffff; box-shadow: none; }
+.btn-ghost {
+  background: #ffffff;
+  border: 2px solid #143c50;
+  color: #143c50;
+}
+.btn-ghost:hover { background: #eaf2f6; color: #143c50; border-color: #143c50; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #143c50; }
+
+/* Flat, square white cards on the grey page. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #e7e7e7;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #dcdcdc; color: #353535; }
+
+.built-icon { background: #eaf2f6; border: 1px solid #d5e5ed; }
+.built-icon svg { stroke: #143c50; }
+.built-link { color: #143c50; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+.built-link:hover { color: #b90835; }
+
+.timeline::before {
+  background: linear-gradient(to bottom, #b90835, rgba(185,8,53,0.2) 60%, transparent);
+}
+.job::before { border-color: #b90835; }
+
+.stat-num { color: #b90835; font-weight: 700; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   "How I match", on their petrol
+   ─────────────────────────────────────────────────────────────────────────
+   The section the page exists for gets a full petrol band with white
+   cards, each with a crimson edge down its left.
+   ───────────────────────────────────────────────────────────────────────── */
+#match {
+  background: #143c50;
+  border-top: 1px solid #143c50;
+}
+#match + .band { border-top: 1px solid #dcdcdc; }
+
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.86); }
+
+#match .card {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+}
+#match .point { border-left: 4px solid #b90835; }
+#match .point-rule { background: #b90835; }
+#match .point-num { color: #b90835; }
+#match .point-quote { color: #545454; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Built: learning first
+   ─────────────────────────────────────────────────────────────────────────
+   Reordered visually, so every card keeps its own link.
+     At work:   course content within HR (the DOM's last card, which spans
+                the full width), internal LMS, career programme, onboarding,
+                ATS workflows
+     On my own: the featured cards sit at order -1 in the base; here they
+                go my LMS, Role for Growth, onboarding platform, Recruitment
+                OS, the agentic layer
+   ───────────────────────────────────────────────────────────────────────── */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: 1; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(2) { order: 2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: 3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: 4; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: 5; }
+
+#built .built-grid:last-of-type .built-card:nth-of-type(9) { order: -6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8) { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2) { order: -2; }
+
+/* The two learning tools get a crimson top edge. */
+#built .built-grid:last-of-type .built-card:nth-of-type(9),
+#built .built-grid:last-of-type .built-card:nth-of-type(8) {
+  border-top: 3px solid #b90835;
+}
+
+/* Learning pills first, on their pale blue. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
+#education .tool-group:nth-of-type(3) .pill:first-child {
+  background: #eaf2f6;
+  border-color: #a7bed0;
+  color: #143c50;
+  font-weight: 500;
+}
+
+/* The callout as one of their pale blue info panels. */
+#education .callout {
+  background: #eaf2f6;
+  border: 1px solid #d5e5ed;
+  border-left: 4px solid #143c50;
+}
+
+/* Contact facts as a square white box with a crimson edge. */
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-left: 4px solid #b90835;
+  color: #353535;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #1e1e1c;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+/* Their footer is a dark band. */
+.site-footer {
+  background: #1e1e1c;
+  border-top: 4px solid #b90835;
+}
+.site-footer p { color: rgba(255,255,255,0.88); font-size: 0.85rem; letter-spacing: 0.01em; }
+.site-footer a { color: #ffffff; font-weight: 500; }
+.site-footer a:hover { color: #f8ca00; }
+
+/* The PDF prints on white: the eyebrow keeps its crimson box, the bands go
+   white. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+}
+
+/* The tiles hard-code their own rounding; square them like everything else
+   on migrationsverket.se. */
+.card,
+.tile,
+.ask-chip,
+.ask-fab,
+.built-icon,
+.job,
+.point { border-radius: 0 !important; }
