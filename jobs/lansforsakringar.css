@@ -1,0 +1,271 @@
+/* Länsförsäkringar Mäklarservice — Utbildningskoordinator
+   ═══════════════════════════════════════════════════════════════════════════
+   Loaded by /lansforsakringar and by cv.html?job=lansforsakringar, from the
+   head script, so the page is drawn in these colours from the first frame.
+
+   The palette follows lansforsakringar.se (Dec 2026):
+     #00427a  the navy of their headings, links and top bar
+     #005aa0  the lighter blue of the filled buttons
+     #e1eff6  the pale blue behind their hero
+     #f5f5f5  the light grey the page sits on
+     #e30613  the red square in the logo, used sparingly
+     #292929  their body text
+
+   Their identity is a serif headline in navy over IBM Plex Sans, white cards
+   with a thin grey border and slightly rounded corners, and flat blue
+   buttons. LF Rubrik is their own typeface, so Source Serif 4 stands in.
+   Only tokens are set here, plus rules at the bottom. The layout is the base
+   page's, unchanged.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+
+:root {
+  --bg:            #f5f5f5;
+  --bg2:           #ffffff;
+  --bg3:           #e1eff6;
+  --white:         #ffffff;
+
+  --border:        #dcdcdc;
+  --border-light:  #e7e7e7;
+  --border-strong: #b8b8b8;
+
+  --ink:           #292929;
+  --ink-mid:       #353535;
+  --ink-light:     #545454;
+  --ink-dim:       #6e6e6e;
+
+  --amber:         #00427a;
+  --amber-light:   #005aa0;
+
+  --accent-rgb:    0,66,122;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        245,245,245;
+
+  --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
+  --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
+  --shadow-lg:     0 10px 32px rgba(30,30,28,0.14);
+
+  /* Slightly rounded corners, as on their cards and buttons. */
+  --radius:        6px;
+  --radius-lg:     8px;
+  --radius-pill:   4px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(245,245,245,0.97) 0%,
+    rgba(245,245,245,0.94) 40%,
+    rgba(225,239,246,0.90) 70%,
+    rgba(197,223,236,0.86) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23005aa0' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans:  'IBM Plex Sans', system-ui, sans-serif;
+  --mono:  'IBM Plex Sans', system-ui, sans-serif;
+}
+
+/* Headlines in a navy serif, as in their hero. */
+.hero-name,
+.cv-name,
+.sec-title { font-weight: 600; letter-spacing: -0.01em; color: #00427a; }
+.hero-role { font-style: normal; font-weight: 500; color: #353535; }
+
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-family: var(--sans); font-weight: 600; color: #00427a; }
+
+/* Small section labels in their blue, marked with the red square of the logo. */
+.eyebrow {
+  color: #005aa0;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.6em;
+  background: #e30613;
+}
+#match .eyebrow { color: #ffffff; }
+.tool-label,
+.built-sub {
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: #545454;
+}
+
+/* Their header is white under a navy bar. */
+.nav {
+  border-top: 4px solid #00427a;
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 1px solid #dcdcdc;
+}
+/* The logo: a red square in a navy one. */
+.brand-dot { background: #e30613; border-radius: 0; box-shadow: 0 0 0 3px #00427a; }
+.brand { color: #00427a; font-weight: 600; }
+.brand em { font-style: normal; color: #00427a; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Buttons as on lansforsakringar.se
+   ─────────────────────────────────────────────────────────────────────────
+   Primary: filled blue with white text. Secondary: white with a navy border. Both deepen on hover.
+   ───────────────────────────────────────────────────────────────────────── */
+.btn { font-weight: 600; letter-spacing: 0; border-radius: 4px; }
+.btn-primary {
+  background: #005aa0;
+  border: 2px solid #005aa0;
+  color: #ffffff;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #002f5a; border-color: #002f5a; color: #ffffff; box-shadow: none; }
+.btn-ghost {
+  background: #ffffff;
+  border: 2px solid #00427a;
+  color: #00427a;
+}
+.btn-ghost:hover { background: #e1eff6; color: #00427a; border-color: #00427a; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #00427a; }
+
+/* Flat white cards on the grey page. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #e7e7e7;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #dcdcdc; color: #353535; }
+
+.built-icon { background: #e1eff6; border: 1px solid #c5dfec; }
+.built-icon svg { stroke: #00427a; }
+.built-link { color: #00427a; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+.built-link:hover { color: #005aa0; }
+
+.timeline::before {
+  background: linear-gradient(to bottom, #005aa0, rgba(0,90,160,0.2) 60%, transparent);
+}
+.job::before { border-color: #005aa0; }
+
+.stat-num { color: #00427a; font-weight: 600; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   "How I match", on their navy
+   ─────────────────────────────────────────────────────────────────────────
+   The section the page exists for gets a full navy band with white
+   cards.
+   ───────────────────────────────────────────────────────────────────────── */
+#match {
+  background: #00427a;
+  border-top: 1px solid #00427a;
+}
+#match + .band { border-top: 1px solid #dcdcdc; }
+
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.86); }
+
+#match .card {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+}
+#match .point-rule { background: #e30613; }
+#match .point-num { color: #00427a; }
+#match .point-quote { color: #545454; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Built: training first
+   ─────────────────────────────────────────────────────────────────────────
+   Reordered visually, so every card keeps its own link.
+     At work:   course content within HR (the DOM's last card, which spans
+                the full width), internal LMS, career programme, onboarding,
+                ATS workflows
+     On my own: my LMS, Role for Growth, onboarding platform, intranet,
+                Recruitment OS, the agentic layer
+   ───────────────────────────────────────────────────────────────────────── */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: 1; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(2) { order: 2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: 3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: 4; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: 5; }
+
+#built .built-grid:last-of-type .built-card:nth-of-type(9)  { order: -7; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8)  { order: -6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6)  { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(10) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1)  { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2)  { order: -2; }
+
+/* Learning pills first, on their pale blue. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
+#education .tool-group:nth-of-type(3) .pill:first-child {
+  background: #e1eff6;
+  border-color: #9cc3d9;
+  color: #00427a;
+  font-weight: 500;
+}
+
+/* The callout as one of their pale blue info panels. */
+#education .callout {
+  background: #e1eff6;
+  border: 1px solid #c5dfec;
+  border-left: 4px solid #00427a;
+}
+
+/* Contact facts as a white box with a blue edge. */
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-left: 4px solid #005aa0;
+  color: #353535;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #292929;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+/* The footer in the navy of their top bar. */
+.site-footer {
+  background: #00427a;
+  border-top: 0;
+}
+.site-footer p { color: rgba(255,255,255,0.88); font-size: 0.85rem; letter-spacing: 0.01em; }
+.site-footer a { color: #ffffff; font-weight: 500; }
+.site-footer a:hover { color: #ffffff; }
+
+/* The popup's close button stays readable over the navy section. */
+:root .dialog-close { background: #ffffff; color: #00427a; }
+:root .dialog-close svg { stroke: #00427a; }
+
+/* "How I work" pills in navy rather than near-black. */
+:root .pill--accent { background: #00427a; border-color: #00427a; color: #ffffff; }
+
+/* The PDF prints on white, and the consultancy role starts on page two so
+   its heading stays with its tasks. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+  :root .cv-card .pill--accent { background: #00427a; border-color: #00427a; color: #ffffff; }
+  .cv-main .job:nth-of-type(4) { break-before: page; }
+}
