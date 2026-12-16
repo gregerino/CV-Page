@@ -183,6 +183,7 @@
       if (extra.length) addJobs(extra);
     }
     if (job.cv && job.cv.text) applyText(job.cv.text);
+    if (job.cv && job.cv.tools) addCvTools(job.cv.tools);
 
     // With `cv.linkPage`, the site link in the sidebar leads to this
     // application's page instead of the start page.
@@ -203,6 +204,24 @@
     document.head.appendChild(robots);
 
     if (window.CVLang) window.CVLang.refresh();
+  }
+
+  // `cv.tools`: a sidebar box for Marcus's own tools and methods, right after
+  // the areas of expertise. The base CV has no such box, so only a pack that
+  // brings one shows it. Takes `title` and `items`, each a `title` and `text`.
+  function addCvTools(tools) {
+    var first = document.querySelector('.cv-side .cv-card:has(.pill-row)');
+    if (!first || !Array.isArray(tools.items) || !tools.items.length) return;
+
+    var card = el('div', 'card cv-card cv-tools');
+    card.appendChild(text('p', 'tool-label', tools.title));
+    tools.items.forEach(function (item) {
+      var entry = el('article', 'edu-card');
+      entry.appendChild(text('h3', 'edu-degree', item.title));
+      entry.appendChild(text('p', 'edu-desc', item.text));
+      card.appendChild(entry);
+    });
+    first.parentNode.insertBefore(card, first.nextSibling);
   }
 
   // Every PDF link leads to this application's CV, in the language the page

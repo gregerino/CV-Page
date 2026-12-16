@@ -137,6 +137,10 @@ can be rewritten with `cv.text`, keyed by selector on `cv.html` the way
 the CV's sidebar leads to `marcushultberg.dev/<slug>` instead of the start
 page.
 
+`cv.tools` adds a box to the CV's sidebar, after the areas of expertise, for
+tools and methods Marcus has built on his own: a `title` and a list of `items`,
+each with a `title` and a `text`. See `icabanken.json`.
+
 Every PDF link on the job page and its CV leads to that CV printed, in
 `pdf/<slug>/` — `CV Marcus Hultberg.pdf`, or `CV Marcus Hultberg (sv).pdf`
 when the page is read in Swedish — never to the base CV. Build it with
