@@ -13,6 +13,9 @@
 
   var STORAGE_KEY = 'cv-lang';
 
+  // Both are written by build_cv_pdf.sh: run it bare and with "sv".
+  var PDF = { en: 'CV Marcus Hultberg.pdf', sv: 'CV Marcus Hultberg (sv).pdf' };
+
   // ?lang=sv or ?lang=en picks the language for this visit without storing
   // it; build_cv_pdf.sh uses it to print the Swedish CV.
   var forced = new URLSearchParams(location.search).get('lang');
@@ -46,6 +49,12 @@
     document.querySelectorAll('[data-sv-ph]').forEach(function (el) {
       var en = cache(el, 'data-en-ph', el.placeholder);
       el.placeholder = lang === 'sv' ? el.getAttribute('data-sv-ph') : en;
+    });
+
+    // The base CV is one PDF per language. Application pages point their
+    // links at pdf/<slug>/ instead (linkPdf in job.js), so they don't match.
+    document.querySelectorAll('a[href="' + PDF.en + '"], a[href="' + PDF.sv + '"]').forEach(function (a) {
+      a.setAttribute('href', PDF[lang]);
     });
 
     document.querySelectorAll('.lang-toggle').forEach(function (b) {
