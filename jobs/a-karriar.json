@@ -941,6 +941,10 @@
         {
           "en": "Wrote job ads and contacted candidates proactively",
           "sv": "Skrev jobbannonser och kontaktade kandidater proaktivt"
+        },
+        {
+          "en": "Reason for leaving: made redundant due to shortage of work",
+          "sv": "Anledning till avslut: uppsagd på grund av arbetsbrist"
         }
       ],
       ".job:nth-of-type(2) .job-desc": {
@@ -997,6 +1001,10 @@
         {
           "en": "Handled several parallel processes in a fast-moving environment",
           "sv": "Hanterade flera parallella processer i en snabbrörlig miljö"
+        },
+        {
+          "en": "Reason for leaving: made redundant due to shortage of work",
+          "sv": "Anledning till avslut: uppsagd på grund av arbetsbrist"
         }
       ],
       ".job:nth-of-type(4) .job-desc": {
@@ -1087,6 +1095,10 @@
         {
           "en": "Sold to and advised customers in store, working towards sales targets",
           "sv": "Sålde till och rådgav kunder i butik, med arbete mot säljmål"
+        },
+        {
+          "en": "Reason for leaving: studies",
+          "sv": "Anledning till avslut: studier"
         }
       ],
       ".tool-label[data-sv=\"Så arbetar jag\"]": {

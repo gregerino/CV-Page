@@ -223,6 +223,19 @@
 /* Montserrat is wide, so the paired contact buttons are set a little smaller. */
 #contact .btn { font-size: 0.78rem; padding-left: 0.6rem; padding-right: 0.6rem; }
 
+/* On the CV, the reason for leaving closes the list as a line of its own. */
+.cv-main .job:nth-of-type(1) .job-bullets li:last-child,
+.cv-main .job:nth-of-type(3) .job-bullets li:last-child,
+.cv-main .job:nth-of-type(6) .job-bullets li:last-child {
+  margin-top: 0.4rem;
+  padding-left: 0;
+  font-weight: 500;
+  color: #333333;
+}
+.cv-main .job:nth-of-type(1) .job-bullets li:last-child::before,
+.cv-main .job:nth-of-type(3) .job-bullets li:last-child::before,
+.cv-main .job:nth-of-type(6) .job-bullets li:last-child::before { content: none; }
+
 @media print {
   :root .cv-main { border: 0; box-shadow: none; }
   :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
