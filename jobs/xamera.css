@@ -1,0 +1,247 @@
+/* Xamera — Recruitment Business Manager
+   Loaded by /xamera and by cv.html?job=xamera, from the head script, so the
+   page is drawn in these colours from the first frame.
+
+   The palette follows Xamera's career site (Dec 2026):
+     #3f3f3f  their graphite, for text, headlines and the "How I match" section
+     #fff091  their pale yellow, on buttons (with graphite text) and small marks
+     #5e5100  their dark olive, the yellow's readable partner on white
+   Space Grotesk throughout, as on their site. */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg:            #ffffff;
+  --bg2:           #f7f7f4;
+  --bg3:           #fffbe0;
+  --white:         #ffffff;
+
+  --border:        #dedede;
+  --border-light:  #ebebeb;
+  --border-strong: #bdbdbd;
+
+  --ink:           #2b2b2b;
+  --ink-mid:       #3f3f3f;
+  --ink-light:     #5a5a5a;
+  --ink-dim:       #727272;
+
+  --amber:         #3f3f3f;
+  --amber-light:   #5e5100;
+
+  --accent-rgb:    63,63,63;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        255,255,255;
+
+  --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
+  --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
+  --shadow-lg:     0 10px 32px rgba(30,30,28,0.14);
+
+  --radius:        8px;
+  --radius-lg:     12px;
+  --radius-pill:   25px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(255,255,255,0.97) 0%,
+    rgba(255,255,255,0.94) 40%,
+    rgba(255,251,224,0.90) 70%,
+    rgba(255,240,145,0.80) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235e5100' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Space Grotesk', system-ui, sans-serif;
+  --sans:  'Space Grotesk', system-ui, sans-serif;
+  --mono:  'Space Grotesk', system-ui, sans-serif;
+}
+
+/* Space Grotesk headlines in graphite, at medium weight as on their site. */
+.hero-name,
+.cv-name,
+.sec-title { font-family: var(--serif); font-weight: 500; letter-spacing: -0.02em; color: #2b2b2b; }
+.hero-role { font-style: normal; font-weight: 500; color: #3f3f3f; }
+
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-family: var(--serif); font-weight: 600; color: #2b2b2b; }
+
+/* Small section labels in olive, marked with a yellow square. */
+.eyebrow {
+  color: #5e5100;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  margin-right: 0.6em;
+  background: #fff091;
+  border: 1px solid #5e5100;
+}
+#match .eyebrow { color: #fff091; }
+#match .eyebrow::before { border-color: #fff091; }
+.tool-label,
+.built-sub {
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: #5a5a5a;
+}
+
+/* A white header under a bar in their yellow. */
+.nav {
+  border-top: 5px solid #fff091;
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+  box-shadow: 0 1px 0 #e4e4e4;
+}
+.brand-dot { background: #fff091; box-shadow: 0 0 0 1px #5e5100; }
+.brand { color: #2b2b2b; font-weight: 600; }
+.brand em { font-style: normal; color: #2b2b2b; }
+
+/* Buttons as on Xamera's site: yellow with graphite text. */
+.btn { font-weight: 500; letter-spacing: 0; border-radius: 30px; }
+.btn-primary {
+  background: #fff091;
+  border: 2px solid #fff091;
+  color: #3f3f3f;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #3f3f3f; border-color: #3f3f3f; color: #fff091; box-shadow: none; }
+.btn-ghost {
+  background: #ffffff;
+  border: 2px solid #3f3f3f;
+  color: #3f3f3f;
+}
+.btn-ghost:hover { background: #fffbe0; color: #3f3f3f; border-color: #3f3f3f; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #3f3f3f; }
+
+/* Flat white cards. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #e4e4e4;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #dedede; color: #3f3f3f; }
+
+.built-icon { background: #fffbe0; border: 1px solid #f0e07a; }
+.built-icon svg { stroke: #3f3f3f; }
+.built-link { color: #3f3f3f; font-weight: 500; text-decoration: underline; text-decoration-color: #e6d65c; text-underline-offset: 3px; }
+.built-link:hover { color: #5e5100; }
+
+.timeline::before {
+  background: linear-gradient(to bottom, #5e5100, rgba(94,81,0,0.2) 60%, transparent);
+}
+.job::before { border-color: #5e5100; background: #fff091; }
+
+.stat-num { color: #2b2b2b; font-weight: 600; box-shadow: inset 0 -0.35em 0 #fff091; display: inline-block; }
+
+/* "How I match" on their graphite, with white cards. */
+#match {
+  background: #3f3f3f;
+  border-top: 1px solid #3f3f3f;
+}
+#match + .band { border-top: 1px solid #dedede; }
+
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.86); }
+
+#match .card {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+#match .point-rule { background: #fff091; height: 4px; }
+#match .point-num { color: #5e5100; }
+#match .point-quote { color: #5a5a5a; }
+
+/* Built: recruitment and consultants first. Reordered visually, so every
+   card keeps its own link.
+     At work:   onboarding, career programme, recruitment system workflows
+     On my own: Recruitment OS, agentic layer, onboarding platform */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: -3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: -2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: -1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2) { order: -2; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: -1; }
+
+/* The three pills that carry the role, on pale yellow. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
+#education .tool-group:nth-of-type(3) .pill:first-child {
+  background: #fffbe0;
+  border-color: #e6d65c;
+  color: #2b2b2b;
+  font-weight: 500;
+}
+
+/* The callout as a pale yellow panel. */
+#education .callout {
+  background: #fffbe0;
+  border: 1px solid #f0e07a;
+  border-left: 4px solid #3f3f3f;
+}
+
+/* Contact facts as a white box with a yellow edge. */
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e4e4e4;
+  border-left: 4px solid #fff091;
+  color: #3f3f3f;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: #2b2b2b;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+/* The footer in graphite, with yellow links. */
+.site-footer {
+  background: #3f3f3f;
+  border-top: 0;
+}
+.site-footer p { color: rgba(255,255,255,0.88); font-size: 0.85rem; letter-spacing: 0.01em; }
+.site-footer a { color: #fff091; font-weight: 500; }
+.site-footer a:hover { color: #ffffff; }
+
+/* The popup's close button stays readable over the graphite section. */
+:root .dialog-close { background: #ffffff; color: #3f3f3f; }
+:root .dialog-close svg { stroke: #3f3f3f; }
+
+/* "How I work" pills in graphite. */
+:root .pill--accent { background: #3f3f3f; border-color: #3f3f3f; color: #ffffff; }
+
+/* The PDF prints on white, without the frame round the roles. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+  :root .cv-main { border: 0; border-radius: 0; }
+  :root .cv-card { border-color: #e2e2e2; }
+  :root .cv-card .pill--accent { background: #3f3f3f; border-color: #3f3f3f; color: #ffffff; }
+  .stat-num { box-shadow: none; }
+  .cv-side .cv-photo { width: 20mm; height: 20mm; margin-bottom: 2.5mm; }
+  .cv-side .cv-tools .edu-card { margin-bottom: 2mm; }
+  .cv-side .cv-tools .edu-card:last-child { margin-bottom: 0; }
+  .cv-side .cv-tools .edu-desc { margin-top: 0.5mm; }
+  .cv-main .job { break-inside: avoid; padding-bottom: 2.8mm; margin-bottom: 0; }
+}
