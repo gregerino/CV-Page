@@ -1,0 +1,265 @@
+/* Platzer — HR-partner
+   Loaded by /platzer and by cv.html?job=platzer, from the head script, so the
+   page is drawn in these colours from the first frame.
+
+   The palette follows their career site (karriar.platzer.se, Dec 2026):
+     #4b1928  their burgundy, for headlines, buttons and "How I match"
+     #fffaf0  their cream, for the page
+     #ff7668  their coral, for small marks only
+   Segoe UI (system font elsewhere) and fully rounded buttons, as on their site. */
+
+:root {
+  --bg:            #fffaf0;
+  --bg2:           #ffffff;
+  --bg3:           #fff3e3;
+  --white:         #ffffff;
+
+  --border:        #eadfd2;
+  --border-light:  #f1e8dc;
+  --border-strong: #cdbcae;
+
+  --ink:           #252525;
+  --ink-mid:       #3d3335;
+  --ink-light:     #544a4b;
+  --ink-dim:       #75686a;
+
+  --amber:         #4b1928;
+  --amber-light:   #7a3347;
+
+  --accent-rgb:    75,25,40;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        255,250,240;
+
+  --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
+  --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
+  --shadow-lg:     0 10px 32px rgba(30,30,28,0.14);
+
+  --radius:        12px;
+  --radius-lg:     16px;
+  --radius-pill:   40px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(255,250,240,0.97) 0%,
+    rgba(255,250,240,0.94) 40%,
+    rgba(255,243,227,0.90) 70%,
+    rgba(250,222,206,0.86) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234b1928' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --sans:  'Segoe UI', system-ui, -apple-system, sans-serif;
+  --mono:  'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Segoe UI headlines in their burgundy. */
+.hero-name,
+.cv-name,
+.sec-title { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; color: #4b1928; }
+.hero-role { font-style: normal; font-weight: 500; color: #3d3335; }
+
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-family: var(--serif); font-weight: 700; color: #4b1928; }
+
+/* Small section labels in burgundy, marked with a coral dot. */
+.eyebrow {
+  color: #7a3347;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  margin-right: 0.6em;
+  background: #ff7668;
+}
+#match .eyebrow { color: #ffb3a8; }
+#match .eyebrow::before { background: #ffb3a8; }
+.tool-label,
+.built-sub {
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: #544a4b;
+}
+
+/* White header under a burgundy bar. */
+.nav {
+  border-top: 4px solid;
+  border-image: linear-gradient(90deg, #4b1928, #7a3347 55%, #ff7668) 1;
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+  box-shadow: 0 1px 0 #eadfd2;
+}
+.brand-dot { background: #ff7668; }
+.brand { color: #4b1928; font-weight: 600; }
+.brand em { font-style: normal; color: #4b1928; }
+
+/* Buttons as on their site: fully rounded burgundy with white text. */
+.btn { font-weight: 600; letter-spacing: 0; border-radius: 40px; }
+.btn-primary {
+  background: #4b1928;
+  border: 2px solid #4b1928;
+  color: #ffffff;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #7a3347; border-color: #7a3347; color: #ffffff; box-shadow: none; }
+.btn-ghost {
+  background: #ffffff;
+  border: 2px solid #4b1928;
+  color: #4b1928;
+}
+.btn-ghost:hover { background: #fff3e3; color: #4b1928; border-color: #4b1928; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #4b1928; }
+
+/* Flat white cards on the cream page. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #f1e8dc;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #eadfd2; color: #3d3335; }
+
+.built-icon { background: #fff3e3; border: 1px solid #f0dcc8; }
+.built-icon svg { stroke: #4b1928; }
+.built-link { color: #4b1928; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
+.built-link:hover { color: #7a3347; }
+
+.timeline::before {
+  background: linear-gradient(to bottom, #7a3347, rgba(122,51,71,0.2) 60%, transparent);
+}
+.job::before { border-color: #7a3347; }
+
+.stat-num { color: #4b1928; font-weight: 600; }
+
+/* "How I match" on their burgundy, with white cards. */
+#match {
+  background: #4b1928;
+  border-top: 1px solid #4b1928;
+}
+#match + .band { border-top: 1px solid #eadfd2; }
+
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.86); }
+
+#match .card {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+}
+#match .point-rule { background: #ff7668; }
+#match .point-num { color: #4b1928; }
+#match .point-quote { color: #544a4b; }
+
+/* Built: closest to the role first. Reordered visually, so every card keeps its own link.
+     At work:   onboarding, career programme, HR courses, LMS, recruitment system
+     On my own: Recruitment OS, intranet, onboarding platform, agentic layer */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: -3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(1) { order: -2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: -1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9) { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2) { order: -3; }
+
+/* The intranet is the last card but shown second, so it keeps to one column
+   beside Recruitment OS instead of spanning the row. */
+#built .built-grid:last-of-type > .built-card:last-child { grid-column: auto; }
+
+/* Links under a project's name, in the tile as well as in the popup. In the
+   tile they sit above the button that covers the card. */
+.built-card .built-link--title { align-self: flex-start; justify-self: start; margin-top: 0; margin-bottom: 0.8rem; }
+.bento > :is(#top, #built) > .wrap .built-card .built-link--title {
+  display: inline-flex;
+  position: relative;
+  z-index: 3;
+  margin: 0.15rem 0 0;
+  padding-bottom: 0;
+  font-size: 0.74rem;
+}
+.bento > :is(#top, #built) > .wrap .built-card:has(.built-link--title) .built-icon { grid-row: 1 / span 3; }
+
+/* HR pills first, on pale cream. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
+#education .tool-group:nth-of-type(3) .pill:first-child {
+  background: #fff3e3;
+  border-color: #d9b3a6;
+  color: #4b1928;
+  font-weight: 500;
+}
+
+/* The callout as a cream panel. */
+#education .callout {
+  background: #fff3e3;
+  border: 1px solid #f0dcc8;
+  border-left: 4px solid #4b1928;
+}
+
+/* Contact facts as a white box with a burgundy edge. */
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #f1e8dc;
+  border-left: 4px solid #7a3347;
+  color: #3d3335;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #252525;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+/* The footer in burgundy. */
+.site-footer {
+  background: #4b1928;
+  border-top: 0;
+}
+.site-footer p { color: rgba(255,255,255,0.88); font-size: 0.85rem; letter-spacing: 0.01em; }
+.site-footer a { color: #ffffff; font-weight: 500; }
+.site-footer a:hover { color: #ffffff; }
+
+/* The popup's close button stays readable over the burgundy section. */
+:root .dialog-close { background: #ffffff; color: #4b1928; }
+:root .dialog-close svg { stroke: #4b1928; }
+
+/* "How I work" pills in burgundy. */
+:root .pill--accent { background: #4b1928; border-color: #4b1928; color: #ffffff; }
+
+/* The PDF prints on white, without the frame round the roles. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+  :root .cv-main { border: 0; border-radius: 0; }
+  :root .cv-card { border-color: #e2e2e2; }
+  :root .cv-card .pill--accent { background: #4b1928; border-color: #4b1928; color: #ffffff; }
+  .cv-side .cv-photo { width: 20mm; height: 20mm; margin-bottom: 2.5mm; }
+  .cv-side .cv-tools .edu-card { margin-bottom: 2mm; }
+  .cv-side .cv-tools .edu-card:last-child { margin-bottom: 0; }
+  .cv-side .cv-tools .edu-desc { margin-top: 0.5mm; }
+  .cv-main .job { break-inside: avoid; padding-bottom: 2.8mm; margin-bottom: 0; }
+  /* The consultancy role with the HR responsibility starts on page one. */
+  .cv-main .job:nth-of-type(4) { break-inside: auto; }
+  .cv-main .job:nth-of-type(4) .job-bullets li { break-inside: avoid; }
+}

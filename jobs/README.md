@@ -45,12 +45,14 @@ keeps working. A plain string is used for both languages.
 | `roles` | Replaces the "Roles I've recruited for" card in Experience — see below |
 | `rolesStat` | The number (1–3) of a stat under the hero that opens the "Roles I've recruited for" card in a popup, e.g. a "20+ job titles" stat |
 | `built` | Extra cards in "What I've built": each takes `title`, `text`, an optional `group` (`"ai"`, the default, or `"work"`) and an optional `icon` (a list of SVG path strings, 24×24). They are added after the base cards |
+| `builtLinks` | Links right under the name of a project card: each takes `card` (the card's selector), `href` and `label`. Replaces the link the card already has. See `platzer.json` |
 | `jobs` | Extra roles at the end of the Experience timeline, for older work that belongs on one application only: each takes `title`, `date`, `company` and optionally `place` (e.g. `{"en": "· Gothenburg", "sv": "· Göteborg"}`), `about`, `desc` and `bullets` |
 
 Each entry in `points` takes `title`, `quote` and `body`. `quote` is the
 requirement lifted from the ad; `body` is the evidence that you already do it.
 An optional `roles` array lists the job titles from Experience that the
 evidence comes from; it is shown as a row of pills at the foot of the card.
+An optional `link` (`href` and `label`) is shown under the body.
 
 The base page has a "Roles I've recruited for" card in Experience, above the
 timeline, so every pack shows it. A pack that needs a different selection can

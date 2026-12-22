@@ -124,6 +124,7 @@
     if (Array.isArray(job.points) && job.points.length) buildPoints(job.points);
     if (job.roles && Array.isArray(job.roles.groups)) buildRoles(job.roles);
     if (Array.isArray(job.built) && job.built.length) addBuilt(job.built);
+    if (Array.isArray(job.builtLinks)) linkBuilt(job.builtLinks);
     if (Array.isArray(job.jobs) && job.jobs.length) addJobs(job.jobs);
 
     if (job.text) applyText(job.text);
@@ -264,6 +265,12 @@
       body.appendChild(text('h3', 'point-title', p.title));
       if (p.quote) body.appendChild(text('p', 'point-quote', p.quote));
       if (p.body) body.appendChild(text('p', 'point-body', p.body));
+      // Styled as part of the body, so the tile hides it with the rest.
+      if (p.link) {
+        var more = el('div', 'point-body');
+        more.appendChild(link(p.link));
+        body.appendChild(more);
+      }
 
       // The roles the evidence comes from, as job titles from Experience.
       if (Array.isArray(p.roles) && p.roles.length) {
@@ -349,6 +356,21 @@
     if (window.CVSite) window.CVSite.watchReveals(document.querySelector('#built'));
   }
 
+  // Links right under the name of a project card. `card` is the card's
+  // selector; a link the card already has is replaced, not doubled.
+  function linkBuilt(links) {
+    links.forEach(function (l) {
+      var card = document.querySelector(l.card);
+      var title = card && card.querySelector('.built-title');
+      if (!title) return;
+      var old = card.querySelector('.built-link');
+      if (old) old.parentNode.removeChild(old);
+      var a = link(l);
+      a.classList.add('built-link--title');
+      title.parentNode.insertBefore(a, title.nextSibling);
+    });
+  }
+
   // Extra roles in the Experience timeline, for work that belongs on one
   // application but not on the base page. They are appended after the base
   // roles, so the timeline should stay newest first: a pack only adds roles
@@ -395,6 +417,14 @@
     var node = document.createElement(tag);
     if (className) node.className = className;
     return node;
+  }
+
+  function link(l) {
+    var a = text('a', 'built-link', l.label);
+    a.href = l.href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    return a;
   }
 
   function text(tag, className, value) {
