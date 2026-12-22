@@ -1,0 +1,277 @@
+/* Liseberg — HR Generalist
+   Loaded by /liseberg and by cv.html?job=liseberg, from the head script, so
+   the page is drawn in these colours from the first frame.
+
+   The palette follows their career site (jobb.liseberg.se, Dec 2026):
+     #0c4433  their green, for headlines, buttons and "How I match"
+     #fbf6eb  their cream, for the page
+     #c9a24a  a gold, lighter than their #6b5116, for small marks only
+   Their fonts (Value Serif, Brown) are licensed, so Source Serif 4 and Figtree
+   stand in. Fully rounded buttons, as on their site. */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Figtree:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg:            #fbf6eb;
+  --bg2:           #ffffff;
+  --bg3:           #f3ecd9;
+  --white:         #ffffff;
+
+  --border:        #e2dcc9;
+  --border-light:  #ebe5d5;
+  --border-strong: #b9b8a0;
+
+  --ink:           #16352b;
+  --ink-mid:       #29473d;
+  --ink-light:     #3f5a50;
+  --ink-dim:       #5b6f66;
+
+  --amber:         #0c4433;
+  --amber-light:   #2f6b56;
+
+  --accent-rgb:    12,68,51;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        251,246,235;
+
+  --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
+  --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
+  --shadow-lg:     0 10px 32px rgba(30,30,28,0.14);
+
+  --radius:        12px;
+  --radius-lg:     16px;
+  --radius-pill:   40px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(251,246,235,0.97) 0%,
+    rgba(251,246,235,0.94) 40%,
+    rgba(243,236,217,0.90) 70%,
+    rgba(205,221,207,0.86) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230c4433' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans:  'Figtree', system-ui, -apple-system, sans-serif;
+  --mono:  'Figtree', system-ui, -apple-system, sans-serif;
+}
+
+/* Serif headlines in their green. */
+.hero-name,
+.cv-name,
+.sec-title { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; color: #0c4433; }
+.hero-role { font-style: normal; font-weight: 500; color: #29473d; }
+
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-family: var(--serif); font-weight: 700; color: #0c4433; }
+
+/* Small section labels in green, marked with a gold dot. */
+.eyebrow {
+  color: #2f6b56;
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  margin-right: 0.6em;
+  background: #c9a24a;
+}
+#match .eyebrow { color: #e6cf94; }
+#match .eyebrow::before { background: #e6cf94; }
+.tool-label,
+.built-sub {
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: #3f5a50;
+}
+
+/* White header under a green bar. */
+.nav {
+  border-top: 4px solid;
+  border-image: linear-gradient(90deg, #0c4433, #2f6b56 55%, #c9a24a) 1;
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+  box-shadow: 0 1px 0 #e2dcc9;
+}
+.brand-dot { background: #c9a24a; }
+.brand { color: #0c4433; font-weight: 600; }
+.brand em { font-style: normal; color: #0c4433; }
+
+/* Buttons as on their site: fully rounded green with white text. */
+.btn { font-weight: 600; letter-spacing: 0; border-radius: 40px; }
+.btn-primary {
+  background: #0c4433;
+  border: 2px solid #0c4433;
+  color: #ffffff;
+  box-shadow: none;
+}
+.btn-primary:hover { background: #2f6b56; border-color: #2f6b56; color: #ffffff; box-shadow: none; }
+.btn-ghost {
+  background: #ffffff;
+  border: 2px solid #0c4433;
+  color: #0c4433;
+}
+.btn-ghost:hover { background: #f3ecd9; color: #0c4433; border-color: #0c4433; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0c4433; }
+
+/* Flat white cards on the cream page. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #ebe5d5;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #e2dcc9; color: #29473d; }
+
+.built-icon { background: #f3ecd9; border: 1px solid #e2dcc9; }
+.built-icon svg { stroke: #0c4433; }
+.built-link { color: #0c4433; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
+.built-link:hover { color: #2f6b56; }
+
+.timeline::before {
+  background: linear-gradient(to bottom, #2f6b56, rgba(47,107,86,0.2) 60%, transparent);
+}
+.job::before { border-color: #2f6b56; }
+
+.stat-num { color: #0c4433; font-weight: 600; }
+
+/* "How I match" on their green, with white cards. */
+#match {
+  background: #0c4433;
+  border-top: 1px solid #0c4433;
+}
+#match + .band { border-top: 1px solid #e2dcc9; }
+
+#match .sec-title { color: #ffffff; }
+#match .sec-lead  { color: rgba(255,255,255,0.86); }
+
+#match .card {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+}
+#match .point-rule { background: #c9a24a; }
+#match .point-num { color: #0c4433; }
+#match .point-quote { color: #3f5a50; }
+
+/* Built: closest to the role first. Reordered visually, so every card keeps its own link.
+     At work:   onboarding, recruitment system, LMS, HR courses, career programme
+     On my own: intranet, onboarding platform, Recruitment OS, own LMS, agentic layer */
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: -4; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: -3; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(2) { order: -2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(5) { order: -1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9)  { order: -6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6)  { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1)  { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(10) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2)  { order: -2; }
+
+/* The restaurant years have no employer line. */
+.timeline .job:last-child:nth-of-type(n+6) .job-company:not(:has(span)) { display: none; }
+
+/* The degree is a requirement in the ad, so education comes right after the
+   contact details in the CV. */
+.cv-side > .cv-card { order: 2; }
+.cv-side > .cv-id { order: 0; }
+.cv-side > .cv-card:not(.cv-tools):has(.edu-card) { order: 1; }
+/* "How I work" fits below it on page one of the PDF. */
+.cv-side > .cv-card:has(.pill--accent) { order: 1; }
+
+/* Links under a project's name, in the tile as well as in the popup. In the
+   tile they sit above the button that covers the card. */
+.built-card .built-link--title { align-self: flex-start; justify-self: start; margin-top: 0; margin-bottom: 0.8rem; }
+.bento > :is(#top, #built) > .wrap .built-card .built-link--title {
+  display: inline-flex;
+  position: relative;
+  z-index: 3;
+  margin: 0.15rem 0 0;
+  padding-bottom: 0;
+  font-size: 0.74rem;
+}
+.bento > :is(#top, #built) > .wrap .built-card:has(.built-link--title) .built-icon { grid-row: 1 / span 3; }
+
+/* HR pills first, on pale cream. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
+#education .tool-group:nth-of-type(3) .pill:first-child {
+  background: #f3ecd9;
+  border-color: #a9bfae;
+  color: #0c4433;
+  font-weight: 500;
+}
+
+/* The callout as a cream panel. */
+#education .callout {
+  background: #f3ecd9;
+  border: 1px solid #e2dcc9;
+  border-left: 4px solid #0c4433;
+}
+
+/* Contact facts as a white box with a green edge. */
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #ebe5d5;
+  border-left: 4px solid #2f6b56;
+  color: #29473d;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #16352b;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+/* The footer in green. */
+.site-footer {
+  background: #0c4433;
+  border-top: 0;
+}
+.site-footer p { color: rgba(255,255,255,0.88); font-size: 0.85rem; letter-spacing: 0.01em; }
+.site-footer a { color: #ffffff; font-weight: 500; }
+.site-footer a:hover { color: #ffffff; }
+
+/* The popup's close button stays readable over the green section. */
+:root .dialog-close { background: #ffffff; color: #0c4433; }
+:root .dialog-close svg { stroke: #0c4433; }
+
+/* "How I work" pills in green. */
+:root .pill--accent { background: #0c4433; border-color: #0c4433; color: #ffffff; }
+
+/* The PDF prints on white, without the frame round the roles. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+  :root .cv-main { border: 0; border-radius: 0; }
+  :root .cv-card { border-color: #e2e2e2; }
+  :root .cv-card .pill--accent { background: #0c4433; border-color: #0c4433; color: #ffffff; }
+  .cv-side .cv-photo { width: 20mm; height: 20mm; margin-bottom: 2.5mm; }
+  .cv-side .cv-tools .edu-card { margin-bottom: 2mm; }
+  .cv-side .cv-tools .edu-card:last-child { margin-bottom: 0; }
+  .cv-side .cv-tools .edu-desc { margin-top: 0.5mm; }
+  .cv-main .job { break-inside: avoid; padding-bottom: 2.8mm; margin-bottom: 0; }
+  /* The consultancy role with the HR responsibility starts on page one. */
+  .cv-main .job:nth-of-type(4) { break-inside: auto; }
+  .cv-main .job:nth-of-type(4) .job-bullets li { break-inside: avoid; }
+}
