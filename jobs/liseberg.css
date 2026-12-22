@@ -2,24 +2,25 @@
    Loaded by /liseberg and by cv.html?job=liseberg, from the head script, so
    the page is drawn in these colours from the first frame.
 
-   The palette follows their career site (jobb.liseberg.se, Dec 2026):
+   The palette follows liseberg.se (Dec 2026):
      #0c4433  their green, for headlines, buttons and "How I match"
-     #fbf6eb  their cream, for the page
-     #c9a24a  a gold, lighter than their #6b5116, for small marks only
+     #fff8f8  their pale pink, for the page; #ffecec and #ffd5d6 for panels
+     #ecfff3 mint, #f8f1ff lilac, #fff680 yellow, #d5f0f2 ice blue: tiles and icons
+     #ff5c6f  their coral, for small marks only
    Their fonts (Value Serif, Brown) are licensed, so Source Serif 4 and Figtree
    stand in. Fully rounded buttons, as on their site. */
 
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Figtree:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --bg:            #fbf6eb;
+  --bg:            #fff8f8;
   --bg2:           #ffffff;
-  --bg3:           #f3ecd9;
+  --bg3:           #ffecec;
   --white:         #ffffff;
 
-  --border:        #e2dcc9;
-  --border-light:  #ebe5d5;
-  --border-strong: #b9b8a0;
+  --border:        #f6d9da;
+  --border-light:  #fbe6e6;
+  --border-strong: #d9aabb;
 
   --ink:           #16352b;
   --ink-mid:       #29473d;
@@ -27,11 +28,11 @@
   --ink-dim:       #5b6f66;
 
   --amber:         #0c4433;
-  --amber-light:   #2f6b56;
+  --amber-light:   #377962;
 
   --accent-rgb:    12,68,51;
   --white-rgb:     255,255,255;
-  --bg-rgb:        251,246,235;
+  --bg-rgb:        255,248,248;
 
   --shadow:        0 2px 10px rgba(30,30,28,0.08), 0 1px 3px rgba(30,30,28,0.06);
   --shadow-sm:     0 1px 3px rgba(30,30,28,0.10);
@@ -42,10 +43,10 @@
   --radius-pill:   40px;
 
   --photo-veil: linear-gradient(160deg,
-    rgba(251,246,235,0.97) 0%,
-    rgba(251,246,235,0.94) 40%,
-    rgba(243,236,217,0.90) 70%,
-    rgba(205,221,207,0.86) 100%);
+    rgba(255,248,248,0.97) 0%,
+    rgba(255,248,248,0.94) 40%,
+    rgba(255,236,236,0.90) 70%,
+    rgba(255,213,214,0.86) 100%);
 
   --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230c4433' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
 
@@ -69,9 +70,9 @@
 .job-title,
 .edu-degree { font-family: var(--serif); font-weight: 700; color: #0c4433; }
 
-/* Small section labels in green, marked with a gold dot. */
+/* Small section labels in green, marked with a coral dot. */
 .eyebrow {
-  color: #2f6b56;
+  color: #377962;
   font-weight: 600;
   font-size: 0.82rem;
   letter-spacing: 0.02em;
@@ -83,10 +84,10 @@
   height: 0.55em;
   border-radius: 50%;
   margin-right: 0.6em;
-  background: #c9a24a;
+  background: #ff5c6f;
 }
-#match .eyebrow { color: #e6cf94; }
-#match .eyebrow::before { background: #e6cf94; }
+#match .eyebrow { color: #ffd5d6; }
+#match .eyebrow::before { background: #ffd5d6; }
 .tool-label,
 .built-sub {
   font-weight: 600;
@@ -98,14 +99,14 @@
 /* White header under a green bar. */
 .nav {
   border-top: 4px solid;
-  border-image: linear-gradient(90deg, #0c4433, #2f6b56 55%, #c9a24a) 1;
+  border-image: linear-gradient(90deg, #0c4433, #377962 55%, #ff5c6f) 1;
   background: #ffffff;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   border-bottom: 0;
-  box-shadow: 0 1px 0 #e2dcc9;
+  box-shadow: 0 1px 0 #f6d9da;
 }
-.brand-dot { background: #c9a24a; }
+.brand-dot { background: #ff5c6f; }
 .brand { color: #0c4433; font-weight: 600; }
 .brand em { font-style: normal; color: #0c4433; }
 
@@ -117,35 +118,35 @@
   color: #ffffff;
   box-shadow: none;
 }
-.btn-primary:hover { background: #2f6b56; border-color: #2f6b56; color: #ffffff; box-shadow: none; }
+.btn-primary:hover { background: #377962; border-color: #377962; color: #ffffff; box-shadow: none; }
 .btn-ghost {
   background: #ffffff;
   border: 2px solid #0c4433;
   color: #0c4433;
 }
-.btn-ghost:hover { background: #f3ecd9; color: #0c4433; border-color: #0c4433; }
+.btn-ghost:hover { background: #ffecec; color: #0c4433; border-color: #0c4433; }
 .btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0c4433; }
 
-/* Flat white cards on the cream page. */
+/* Flat white cards on the pale pink page. */
 .card {
   background: #ffffff;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-  border: 1px solid #ebe5d5;
+  border: 1px solid #fbe6e6;
   box-shadow: none;
 }
 .card:hover { box-shadow: var(--shadow-sm); }
-.pill { background: #ffffff; border-color: #e2dcc9; color: #29473d; }
+.pill { background: #ffffff; border-color: #f6d9da; color: #29473d; }
 
-.built-icon { background: #f3ecd9; border: 1px solid #e2dcc9; }
+.built-icon { background: #ffecec; border: 1px solid #f6d9da; }
 .built-icon svg { stroke: #0c4433; }
 .built-link { color: #0c4433; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
-.built-link:hover { color: #2f6b56; }
+.built-link:hover { color: #377962; }
 
 .timeline::before {
-  background: linear-gradient(to bottom, #2f6b56, rgba(47,107,86,0.2) 60%, transparent);
+  background: linear-gradient(to bottom, #377962, rgba(55,121,98,0.2) 60%, transparent);
 }
-.job::before { border-color: #2f6b56; }
+.job::before { border-color: #377962; }
 
 .stat-num { color: #0c4433; font-weight: 600; }
 
@@ -154,7 +155,7 @@
   background: #0c4433;
   border-top: 1px solid #0c4433;
 }
-#match + .band { border-top: 1px solid #e2dcc9; }
+#match + .band { border-top: 1px solid #f6d9da; }
 
 #match .sec-title { color: #ffffff; }
 #match .sec-lead  { color: rgba(255,255,255,0.86); }
@@ -164,7 +165,7 @@
   border-color: #ffffff;
   box-shadow: 0 8px 24px rgba(0,0,0,0.22);
 }
-#match .point-rule { background: #c9a24a; }
+#match .point-rule { background: #ff5c6f; }
 #match .point-num { color: #0c4433; }
 #match .point-quote { color: #3f5a50; }
 
@@ -205,19 +206,19 @@
 }
 .bento > :is(#top, #built) > .wrap .built-card:has(.built-link--title) .built-icon { grid-row: 1 / span 3; }
 
-/* HR pills first, on pale cream. */
+/* HR pills first, on pale pink. */
 #education .tool-group:nth-of-type(1) .pill:nth-child(-n+3),
 #education .tool-group:nth-of-type(3) .pill:first-child {
-  background: #f3ecd9;
-  border-color: #a9bfae;
+  background: #ffecec;
+  border-color: #aacdb8;
   color: #0c4433;
   font-weight: 500;
 }
 
-/* The callout as a cream panel. */
+/* The callout as a pink panel. */
 #education .callout {
-  background: #f3ecd9;
-  border: 1px solid #e2dcc9;
+  background: #ffecec;
+  border: 1px solid #f6d9da;
   border-left: 4px solid #0c4433;
 }
 
@@ -228,8 +229,8 @@
   max-width: 440px;
   padding: 1.4rem 1.6rem 1.5rem;
   background: #ffffff;
-  border: 1px solid #ebe5d5;
-  border-left: 4px solid #2f6b56;
+  border: 1px solid #fbe6e6;
+  border-left: 4px solid #377962;
   color: #29473d;
   font-size: 0.95rem;
   letter-spacing: 0;
@@ -260,11 +261,35 @@
 /* "How I work" pills in green. */
 :root .pill--accent { background: #0c4433; border-color: #0c4433; color: #ffffff; }
 
+/* The start page as liseberg.se: flat tiles, each in one of their pastels. */
+.bento > .tile,
+.bento > #match + .band { border-color: transparent; box-shadow: none; }
+.bento > #built      { background: #ffecec; }
+.bento > #experience { background: #ecfff3; }
+.bento > #education  { background: #f8f1ff; }
+.bento > #experience > .wrap .job:hover { background: #d8f9e3; }
+.bento > #education > .wrap .edu-card { background: #ede0fb; border-color: transparent; }
+
+/* The projects take turns in their colours, on white as in their news cards. */
+.bento > #built > .wrap .built-card { background: #ffffff; border-color: transparent; }
+#built .built-icon { border-color: transparent; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9) .built-icon  { background: #d8f9e3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(6) .built-icon  { background: #fff680; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) .built-icon  { background: #ede0fb; }
+#built .built-grid:last-of-type .built-card:nth-of-type(10) .built-icon { background: #d5f0f2; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2) .built-icon  { background: #ffd5d6; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8) .built-icon  { background: #d8f9e3; }
+
+/* The three facts in a pink panel, as their opening hours. */
+.bento > #top > .wrap .stat-strip { background: #ffd5d6; border: 0; border-radius: 10px; padding: 0.55rem 1rem 0.85rem; }
+.bento > #top .stat { border-color: rgba(12,68,51,0.18); }
+.bento > #top .stat-label { color: #0c4433; }
+
 /* The PDF prints on white, without the frame round the roles. */
 @media print {
   :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
   :root .cv-main { border: 0; border-radius: 0; }
-  :root .cv-card { border-color: #e2e2e2; }
+  :root .cv-side .cv-card { background: #fff2f2 !important; border: 0; }
   :root .cv-card .pill--accent { background: #0c4433; border-color: #0c4433; color: #ffffff; }
   .cv-side .cv-photo { width: 20mm; height: 20mm; margin-bottom: 2.5mm; }
   .cv-side .cv-tools .edu-card { margin-bottom: 2mm; }

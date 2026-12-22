@@ -225,26 +225,32 @@
       "sv": "Hur jag matchar"
     },
     "#top .meta-row > span:last-child": {
-      "en": "BSc. Behavioural Science, 180 credits",
-      "sv": "Kandidatexamen i beteendevetenskap, 180 hp"
+      "en": "BSc. Behavioural Science, 180 credits · Available immediately",
+      "sv": "Kandidatexamen i beteendevetenskap, 180 hp · Tillgänglig direkt"
     },
     "#top .stat-num": [
-      "LAS",
-      "15+",
-      "3"
+      {
+        "en": "4+ years",
+        "sv": "4+ år"
+      },
+      "AI",
+      {
+        "en": "10 years",
+        "sv": "10 år"
+      }
     ],
     "#top .stat-label": [
       {
-        "en": "Employment contracts and terminations in practice",
-        "sv": "Anställningsavtal och uppsägningar i praktiken"
+        "en": "In HR & recruitment",
+        "sv": "Inom HR & rekrytering"
       },
       {
-        "en": "People in the consultant group where I handled personnel matters",
-        "sv": "Personer i konsultgruppen där jag ansvarade för personalfrågor"
+        "en": "I build my own digital HR tools",
+        "sv": "Jag bygger egna digitala HR-verktyg"
       },
       {
-        "en": "Companies where I have been an advisor to managers",
-        "sv": "Bolag där jag har varit rådgivare åt chefer"
+        "en": "In bar and table service, close to the guests",
+        "sv": "I bar och servis, nära gästerna"
       }
     ],
     ".ask-title": {
@@ -468,6 +474,10 @@
       {
         "en": "Education: BSc. Behavioural Science, 180 credits",
         "sv": "Utbildning: kand. beteendevetenskap, 180 hp"
+      },
+      {
+        "en": "Availability: immediately",
+        "sv": "Tillgänglig: direkt"
       }
     ],
     "#experience .sec-lead": {
@@ -935,7 +945,11 @@
           "en": "Certification in education management for vocational higher education.",
           "sv": "Certifiering i utbildningsledning för yrkeshögskolan."
         }
-      ]
+      ],
+      ".cv-contact li:first-child span": {
+        "en": "Gothenburg · Available immediately",
+        "sv": "Göteborg · Tillgänglig direkt"
+      }
     }
   },
   "builtLinks": [
