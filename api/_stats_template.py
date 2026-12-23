@@ -376,7 +376,7 @@ function trendBadge(p) {
 }
 
 /* ---------- visits ---------- */
-const OWN = ['cv-page-mocha.vercel.app', 'marcushultberg.dev', 'localhost'];
+const OWN = ['cv-page-mocha.vercel.app', 'marcushultberg.se', 'marcushultberg.dev', 'localhost'];
 const SHORT = 5;  // seconds; shorter visits are mostly bounces and bots
 let HIDE_SHORT = store(s => s.getItem('stats-hideshort')) !== '0';
 const keepVisit = v => (!HIDE_SHORT || v.dur >= SHORT) && (!OS || v.os === OS);

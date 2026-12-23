@@ -3,7 +3,7 @@
 The base CV at `/` is never edited for an application. To tailor the page for
 a specific job, add one JSON file here and share its slug:
 
-    jobs/picadeli.json   ->   https://marcushultberg.dev/picadeli
+    jobs/picadeli.json   ->   https://marcushultberg.se/picadeli
 
 The slug is the filename: lowercase letters, digits and hyphens only.
 
@@ -136,7 +136,7 @@ end of the timeline. The match section (`matchTitle`, `points`) stays on the
 web page only. Anything else on the CV
 can be rewritten with `cv.text`, keyed by selector on `cv.html` the way
 `text` is on the job page. With `"linkPage": true` in `cv`, the site link in
-the CV's sidebar leads to `marcushultberg.dev/<slug>` instead of the start
+the CV's sidebar leads to `marcushultberg.se/<slug>` instead of the start
 page.
 
 `cv.tools` adds a box to the CV's sidebar, after the areas of expertise, for

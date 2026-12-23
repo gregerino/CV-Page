@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.marcushultberg.dev/sitemap.xml
+Sitemap: https://www.marcushultberg.se/sitemap.xml

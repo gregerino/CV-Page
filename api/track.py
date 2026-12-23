@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 # Traffic from these is our own, not a referral. "www." is stripped before the check.
-OWN_HOSTS = ("cv-page-mocha.vercel.app", "marcushultberg.dev", "localhost")
+OWN_HOSTS = ("cv-page-mocha.vercel.app", "marcushultberg.se", "marcushultberg.dev", "localhost")
 
 UPSTASH_URL = os.environ.get("UPSTASH_REDIS_REST_URL", "")
 UPSTASH_TOKEN = os.environ.get("UPSTASH_REDIS_REST_TOKEN", "")

@@ -189,10 +189,10 @@
     // With `cv.linkPage`, the site link in the sidebar leads to this
     // application's page instead of the start page.
     if (job.cv && job.cv.linkPage) {
-      var site = document.querySelector('a[href="https://www.marcushultberg.dev/"]');
+      var site = document.querySelector('a[href="https://www.marcushultberg.se/"]');
       if (site) {
-        site.setAttribute('href', 'https://www.marcushultberg.dev/' + encodeURIComponent(slug));
-        site.textContent = 'marcushultberg.dev/' + slug;
+        site.setAttribute('href', 'https://www.marcushultberg.se/' + encodeURIComponent(slug));
+        site.textContent = 'marcushultberg.se/' + slug;
       }
     }
 
