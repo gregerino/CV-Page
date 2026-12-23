@@ -1,0 +1,228 @@
+/* Einride — Talent Acquisition Partner, Tech
+   Loaded by /einride and by cv.html?job=einride, from the head script, so
+   the page is drawn in these colours from the first frame.
+
+   The palette follows einride.tech (Dec 2026):
+     #050505  their black, for the header, headlines, buttons and "How I match"
+     #ffffff  the page; #f4f4f4 for panels
+     #00fa00  their signal green, for small marks on black
+     #00a600  the darker green they use on white
+   Their font (Suisse Intl) is licensed, so Inter stands in. Square corners. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg:            #f4f4f4;
+  --bg2:           #ffffff;
+  --bg3:           #ebebeb;
+  --white:         #ffffff;
+
+  --border:        #d9d9d9;
+  --border-light:  #e8e8e8;
+  --border-strong: #999999;
+
+  --ink:           #050505;
+  --ink-mid:       #373737;
+  --ink-light:     #4d4d4d;
+  --ink-dim:       #636363;
+
+  --amber:         #050505;
+  --amber-light:   #373737;
+
+  --accent-rgb:    5,5,5;
+  --white-rgb:     255,255,255;
+  --bg-rgb:        244,244,244;
+
+  --shadow:        0 2px 10px rgba(5,5,5,0.08);
+  --shadow-sm:     0 1px 3px rgba(5,5,5,0.12);
+  --shadow-lg:     0 10px 32px rgba(5,5,5,0.16);
+
+  --radius:        3px;
+  --radius-lg:     4px;
+  --radius-pill:   3px;
+
+  --photo-veil: linear-gradient(160deg,
+    rgba(255,255,255,0.97) 0%,
+    rgba(255,255,255,0.94) 40%,
+    rgba(244,244,244,0.90) 70%,
+    rgba(235,235,235,0.86) 100%);
+
+  --icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300a600' stroke-width='3.5' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+
+  --serif: 'Inter', system-ui, -apple-system, sans-serif;
+  --sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --mono:  'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Light, tight headlines, as on their site. */
+.hero-name,
+.cv-name,
+.sec-title { font-weight: 500; letter-spacing: -0.035em; color: #050505; }
+.hero-role { font-style: normal; font-weight: 500; color: #373737; }
+.point-title,
+.ask-title,
+.callout-title,
+.personal-title,
+.built-title,
+.roles-title,
+.job-title,
+.edu-degree { font-weight: 600; letter-spacing: -0.01em; color: #050505; }
+
+/* Small labels with a green square, like the "Live" mark in their menu. */
+.eyebrow {
+  color: #373737;
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.6em;
+  background: #00a600;
+}
+#match .eyebrow { color: #ffffff; }
+#match .eyebrow::before { background: #00fa00; }
+.tool-label,
+.built-sub,
+.built-cat { font-weight: 500; font-size: 0.78rem; letter-spacing: 0; text-transform: none; color: #4d4d4d; }
+
+/* Black header with white text: the tokens turn inside it. */
+.nav,
+.nav-mobile {
+  --ink: #ffffff;
+  --ink-mid: rgba(255,255,255,0.86);
+  --ink-light: rgba(255,255,255,0.8);
+  --ink-dim: rgba(255,255,255,0.72);
+  --amber: #ffffff;
+  --amber-light: #ffffff;
+  --accent-rgb: 255,255,255;
+  --border: rgba(255,255,255,0.28);
+  --border-light: rgba(255,255,255,0.18);
+  --bg: #050505;
+  --bg2: #050505;
+  --white: #050505;
+  background: #050505;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+}
+.brand { color: #ffffff; font-weight: 500; }
+.brand em { font-style: normal; color: #ffffff; }
+.brand-dot { background: #00fa00; border-radius: 0; box-shadow: none; }
+
+.nav .lang-toggle { background: transparent; border-color: rgba(255,255,255,0.5); color: #ffffff; }
+.nav .lang-toggle:hover { background: #ffffff; color: #050505; }
+
+.btn { font-weight: 500; letter-spacing: 0; border-radius: 3px; }
+.btn-primary { background: #050505; border: 1px solid #050505; color: #ffffff; box-shadow: none; }
+.btn-primary:hover { background: #373737; border-color: #373737; color: #ffffff; box-shadow: none; }
+main .btn-ghost { background: #ffffff; border: 1px solid #050505; color: #050505; }
+main .btn-ghost:hover { background: #ebebeb; border-color: #050505; color: #050505; }
+.btn:focus-visible { outline: none; box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #00a600; }
+
+/* Flat white cards. */
+.card {
+  background: #ffffff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1px solid #e8e8e8;
+  box-shadow: none;
+}
+.card:hover { box-shadow: var(--shadow-sm); }
+.pill { background: #ffffff; border-color: #d9d9d9; color: #373737; }
+:root .pill--accent { background: #050505; border-color: #050505; color: #ffffff; }
+
+.built-icon { background: #050505; border: 0; }
+.built-icon svg { stroke: #ffffff; }
+.built-link { color: #050505; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0; }
+.built-link:hover { color: #007a00; }
+
+.timeline::before { background: #d9d9d9; }
+.job::before { border-color: #050505; background: #ffffff; border-radius: 0; }
+.job:first-child::before { background: #00a600; border-color: #00a600; }
+.stat-num { color: #050505; font-weight: 500; letter-spacing: -0.03em; }
+
+/* "How I match" on black, with white cards. */
+#match { background: #050505; border-top: 1px solid #050505; }
+#match + .band { border-top: 1px solid #d9d9d9; }
+#match .sec-title { color: #ffffff; }
+#match .sec-lead { color: rgba(255,255,255,0.84); }
+#match .card { background: #ffffff; border-color: #ffffff; box-shadow: none; }
+#match .point-rule { background: #00a600; }
+#match .point-num { color: #050505; }
+#match .point-quote { color: #4d4d4d; }
+
+/* Built: sourcing first, then Recruitment OS. Reordered visually, so every
+   card keeps its own link. The gamified and team development projects go
+   last, and stay off the start tile.
+     At work:   recruitment system workflows, onboarding, the rest
+     On my own: sourcing tool, Recruitment OS, agentic layer, the rest */
+/* His own tools come before the work group, as on the base page. */
+#built .sec-head { order: 0; }
+#built .built-sub:nth-of-type(2) { order: 1; margin-top: 0; }
+#built .built-grid:last-of-type { order: 2; }
+#built .built-sub:nth-of-type(1) { order: 3; margin-top: 2.8rem; }
+#built .built-grid:not(:last-of-type) { order: 4; }
+#built .sec-actions { order: 5; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(4) { order: -2; }
+#built .built-grid:not(:last-of-type) .built-card:nth-of-type(3) { order: -1; }
+#built .built-grid:last-of-type .built-card:nth-of-type(9) { order: -5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(1) { order: -4; }
+#built .built-grid:last-of-type .built-card:nth-of-type(2) { order: -3; }
+#built .built-grid:last-of-type .built-card:nth-of-type(3) { order: 5; }
+#built .built-grid:last-of-type .built-card:nth-of-type(8) { order: 6; }
+.bento > #built > .wrap .built-grid:last-of-type .built-card:nth-of-type(8) { display: none; }
+
+/* The pills that carry the role, in black. */
+#education .tool-group:nth-of-type(1) .pill:nth-child(-n+4) {
+  background: #050505;
+  border-color: #050505;
+  color: #ffffff;
+}
+
+#education .callout { background: #f4f4f4; border: 0; border-left: 4px solid #00a600; }
+
+#contact .contact-facts {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 440px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-left: 4px solid #00a600;
+  color: #373737;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+#contact .contact-facts::before {
+  content: 'Good to know';
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: #050505;
+  margin-bottom: 0.3rem;
+}
+:root:lang(sv) #contact .contact-facts::before { content: 'Bra att veta'; }
+#contact .contact-facts span { font-weight: 400; }
+
+.site-footer { background: #050505; border-top: 0; }
+.site-footer p { color: rgba(255,255,255,0.84); font-size: 0.85rem; letter-spacing: 0; }
+.site-footer a { color: #ffffff; font-weight: 500; }
+.site-footer a:hover { color: #00fa00; }
+
+:root .dialog-close { background: #ffffff; color: #050505; }
+:root .dialog-close svg { stroke: #050505; }
+
+/* The PDF prints on white. */
+@media print {
+  :root { --bg: #ffffff; --bg2: #ffffff; --bg3: #ffffff; }
+  :root .cv-main { border: 0; border-radius: 0; }
+  :root .cv-side .cv-card { background: #f4f4f4 !important; border: 0; }
+  .cv-main .job { break-inside: avoid; }
+  /* The talent acquisition lead role starts on page one. */
+  .cv-main .job:nth-of-type(4) { break-inside: auto; }
+  .cv-main .job:nth-of-type(4) .job-bullets li { break-inside: avoid; }
+}
